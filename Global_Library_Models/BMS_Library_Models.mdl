@@ -1,0 +1,5018 @@
+Library {
+  Name			  "BMS_Library_Models"
+  Version		  8.3
+  MdlSubVersion		  0
+  SavedCharacterEncoding  "GBK"
+  PostLoadFcn		  "clc;"
+  LibraryType		  "BlockLibrary"
+  SaveDefaultBlockParams  on
+  ScopeRefreshTime	  0.035000
+  OverrideScopeRefreshTime on
+  DisableAllScopes	  off
+  FPTRunName		  "Run 1"
+  MaxMDLFileLineLength	  120
+  Object {
+    $PropName		    "BdWindowsInfo"
+    $ObjectID		    1
+    $ClassName		    "Simulink.BDWindowsInfo"
+    Object {
+      $PropName		      "WindowsInfo"
+      $ObjectID		      2
+      $ClassName	      "Simulink.WindowInfo"
+      IsActive		      [1]
+      Location		      [-2.0, 0.0, 1316.0, 780.0]
+      Object {
+	$PropName		"ModelBrowserInfo"
+	$ObjectID		3
+	$ClassName		"Simulink.ModelBrowserInfo"
+	Visible			[0]
+	DockPosition		"Left"
+	Width			[50]
+	Height			[50]
+	Filter			[9]
+      }
+      Object {
+	$PropName		"ExplorerBarInfo"
+	$ObjectID		4
+	$ClassName		"Simulink.ExplorerBarInfo"
+	Visible			[1]
+      }
+      Object {
+	$PropName		"EditorsInfo"
+	$ObjectID		5
+	$ClassName		"Simulink.EditorInfo"
+	IsActive		[1]
+	ViewObjType		"SimulinkTopLevel"
+	LoadSaveID		"0"
+	Extents			[1266.0, 614.0]
+	ZoomFactor		[1.0]
+	Offset			[0.0, 0.0]
+      }
+    }
+  }
+  Created		  "Wed Nov 04 11:38:26 2015"
+  Creator		  "david.fang"
+  UpdateHistory		  "UpdateHistoryNever"
+  ModifiedByFormat	  "%<Auto>"
+  LastModifiedBy	  "david.fang"
+  ModifiedDateFormat	  "%<Auto>"
+  LastModifiedDate	  "Wed Jul 27 09:50:28 2016"
+  RTWModifiedTimeStamp	  391513823
+  ModelVersionFormat	  "1.%<AutoIncrement:197>"
+  ConfigurationManager	  "none"
+  SampleTimeColors	  off
+  SampleTimeAnnotations	  off
+  LibraryLinkDisplay	  "all"
+  WideLines		  off
+  ShowLineDimensions	  off
+  ShowPortDataTypes	  off
+  ShowDesignRanges	  off
+  ShowLoopsOnError	  on
+  IgnoreBidirectionalLines off
+  ShowStorageClass	  off
+  ShowTestPointIcons	  on
+  ShowSignalResolutionIcons on
+  ShowViewerIcons	  on
+  SortedOrder		  off
+  ExecutionContextIcon	  off
+  ShowLinearizationAnnotations on
+  BlockNameDataTip	  off
+  BlockParametersDataTip  off
+  BlockDescriptionStringDataTip	off
+  ToolBar		  on
+  StatusBar		  on
+  BrowserShowLibraryLinks off
+  BrowserLookUnderMasks	  off
+  SimulationMode	  "normal"
+  PauseTimes		  "5"
+  NumberOfSteps		  1
+  SnapshotBufferSize	  10
+  SnapshotInterval	  10
+  NumberOfLastSnapshots	  0
+  LinearizationMsg	  "none"
+  Profile		  off
+  ParamWorkspaceSource	  "MATLABWorkspace"
+  RecordCoverage	  off
+  CovSaveName		  "covdata"
+  CovMetricSettings	  "dw"
+  CovNameIncrementing	  off
+  CovHtmlReporting	  on
+  CovForceBlockReductionOff on
+  CovEnableCumulative	  on
+  covSaveCumulativeToWorkspaceVar on
+  CovSaveSingleToWorkspaceVar on
+  CovCumulativeReport	  off
+  CovReportOnPause	  on
+  CovModelRefEnable	  "Off"
+  CovExternalEMLEnable	  off
+  CovSFcnEnable		  off
+  CovBoundaryAbsTol	  0.000010
+  CovBoundaryRelTol	  0.010000
+  ExtModeBatchMode	  off
+  ExtModeEnableFloating	  on
+  ExtModeTrigType	  "manual"
+  ExtModeTrigMode	  "normal"
+  ExtModeTrigPort	  "1"
+  ExtModeTrigElement	  "any"
+  ExtModeTrigDuration	  1000
+  ExtModeTrigDurationFloating "auto"
+  ExtModeTrigHoldOff	  0
+  ExtModeTrigDelay	  0
+  ExtModeTrigDirection	  "rising"
+  ExtModeTrigLevel	  0
+  ExtModeArchiveMode	  "off"
+  ExtModeAutoIncOneShot	  off
+  ExtModeIncDirWhenArm	  off
+  ExtModeAddSuffixToVar	  off
+  ExtModeWriteAllDataToWs off
+  ExtModeArmWhenConnect	  on
+  ExtModeSkipDownloadWhenConnect off
+  ExtModeLogAll		  on
+  ExtModeAutoUpdateStatusClock on
+  ShowModelReferenceBlockVersion off
+  ShowModelReferenceBlockIO off
+  Array {
+    Type		    "Handle"
+    Dimension		    1
+    Simulink.ConfigSet {
+      $ObjectID		      6
+      Version		      "1.14.2"
+      Array {
+	Type			"Handle"
+	Dimension		9
+	Simulink.SolverCC {
+	  $ObjectID		  7
+	  Version		  "1.14.2"
+	  StartTime		  "0.0"
+	  StopTime		  "10.0"
+	  AbsTol		  "auto"
+	  FixedStep		  "auto"
+	  InitialStep		  "auto"
+	  MaxNumMinSteps	  "-1"
+	  MaxOrder		  5
+	  ZcThreshold		  "auto"
+	  ConsecutiveZCsStepRelTol "10*128*eps"
+	  MaxConsecutiveZCs	  "1000"
+	  ExtrapolationOrder	  4
+	  NumberNewtonIterations  1
+	  MaxStep		  "auto"
+	  MinStep		  "auto"
+	  MaxConsecutiveMinStep	  "1"
+	  RelTol		  "1e-3"
+	  SolverMode		  "Auto"
+	  EnableConcurrentExecution off
+	  ConcurrentTasks	  off
+	  Solver		  "ode45"
+	  SolverName		  "ode45"
+	  SolverJacobianMethodControl "auto"
+	  ShapePreserveControl	  "DisableAll"
+	  ZeroCrossControl	  "UseLocalSettings"
+	  ZeroCrossAlgorithm	  "Nonadaptive"
+	  AlgebraicLoopSolver	  "TrustRegion"
+	  SolverResetMethod	  "Fast"
+	  PositivePriorityOrder	  off
+	  AutoInsertRateTranBlk	  off
+	  SampleTimeConstraint	  "Unconstrained"
+	  InsertRTBMode		  "Whenever possible"
+	}
+	Simulink.DataIOCC {
+	  $ObjectID		  8
+	  Version		  "1.14.2"
+	  Decimation		  "1"
+	  ExternalInput		  "[t, u]"
+	  FinalStateName	  "xFinal"
+	  InitialState		  "xInitial"
+	  LimitDataPoints	  on
+	  MaxDataPoints		  "1000"
+	  LoadExternalInput	  off
+	  LoadInitialState	  off
+	  SaveFinalState	  off
+	  SaveCompleteFinalSimState off
+	  SaveFormat		  "Array"
+	  SignalLoggingSaveFormat "Dataset"
+	  SaveOutput		  on
+	  SaveState		  off
+	  SignalLogging		  on
+	  DSMLogging		  on
+	  InspectSignalLogs	  off
+	  VisualizeSimOutput	  on
+	  SaveTime		  on
+	  ReturnWorkspaceOutputs  off
+	  StateSaveName		  "xout"
+	  TimeSaveName		  "tout"
+	  OutputSaveName	  "yout"
+	  SignalLoggingName	  "logsout"
+	  DSMLoggingName	  "dsmout"
+	  OutputOption		  "RefineOutputTimes"
+	  OutputTimes		  "[]"
+	  ReturnWorkspaceOutputsName "out"
+	  Refine		  "1"
+	}
+	Simulink.OptimizationCC {
+	  $ObjectID		  9
+	  Version		  "1.14.2"
+	  Array {
+	    Type		    "Cell"
+	    Dimension		    8
+	    Cell		    "BooleansAsBitfields"
+	    Cell		    "PassReuseOutputArgsAs"
+	    Cell		    "PassReuseOutputArgsThreshold"
+	    Cell		    "ZeroExternalMemoryAtStartup"
+	    Cell		    "ZeroInternalMemoryAtStartup"
+	    Cell		    "OptimizeModelRefInitCode"
+	    Cell		    "NoFixptDivByZeroProtection"
+	    Cell		    "UseSpecifiedMinMax"
+	    PropName		    "DisabledProps"
+	  }
+	  BlockReduction	  on
+	  BooleanDataType	  on
+	  ConditionallyExecuteInputs on
+	  InlineParams		  off
+	  UseIntDivNetSlope	  off
+	  UseFloatMulNetSlope	  off
+	  DefaultUnderspecifiedDataType	"double"
+	  UseSpecifiedMinMax	  off
+	  InlineInvariantSignals  off
+	  OptimizeBlockIOStorage  on
+	  BufferReuse		  on
+	  EnhancedBackFolding	  off
+	  CachingGlobalReferences off
+	  GlobalBufferReuse	  on
+	  StrengthReduction	  off
+	  ExpressionFolding	  on
+	  BooleansAsBitfields	  off
+	  BitfieldContainerType	  "uint_T"
+	  EnableMemcpy		  on
+	  MemcpyThreshold	  64
+	  PassReuseOutputArgsAs	  "Structure reference"
+	  ExpressionDepthLimit	  128
+	  FoldNonRolledExpr	  on
+	  LocalBlockOutputs	  on
+	  RollThreshold		  5
+	  SystemCodeInlineAuto	  off
+	  StateBitsets		  off
+	  DataBitsets		  off
+	  ActiveStateOutputEnumStorageType "Native Integer"
+	  UseTempVars		  off
+	  ZeroExternalMemoryAtStartup on
+	  ZeroInternalMemoryAtStartup on
+	  InitFltsAndDblsToZero	  off
+	  NoFixptDivByZeroProtection off
+	  EfficientFloat2IntCast  off
+	  EfficientMapNaN2IntZero on
+	  OptimizeModelRefInitCode off
+	  LifeSpan		  "inf"
+	  MaxStackSize		  "Inherit from target"
+	  BufferReusableBoundary  on
+	  SimCompilerOptimization "Off"
+	  AccelVerboseBuild	  off
+	  ParallelExecutionInRapidAccelerator on
+	}
+	Simulink.DebuggingCC {
+	  $ObjectID		  10
+	  Version		  "1.14.2"
+	  RTPrefix		  "error"
+	  ConsistencyChecking	  "none"
+	  ArrayBoundsChecking	  "none"
+	  SignalInfNanChecking	  "none"
+	  SignalRangeChecking	  "none"
+	  ReadBeforeWriteMsg	  "UseLocalSettings"
+	  WriteAfterWriteMsg	  "UseLocalSettings"
+	  WriteAfterReadMsg	  "UseLocalSettings"
+	  AlgebraicLoopMsg	  "warning"
+	  ArtificialAlgebraicLoopMsg "warning"
+	  SaveWithDisabledLinksMsg "warning"
+	  SaveWithParameterizedLinksMsg	"warning"
+	  CheckSSInitialOutputMsg on
+	  UnderspecifiedInitializationDetection	"Simplified"
+	  MergeDetectMultiDrivingBlocksExec "none"
+	  CheckExecutionContextPreStartOutputMsg off
+	  CheckExecutionContextRuntimeOutputMsg	off
+	  SignalResolutionControl "UseLocalSettings"
+	  BlockPriorityViolationMsg "warning"
+	  MinStepSizeMsg	  "warning"
+	  TimeAdjustmentMsg	  "none"
+	  MaxConsecutiveZCsMsg	  "error"
+	  MaskedZcDiagnostic	  "warning"
+	  IgnoredZcDiagnostic	  "warning"
+	  SolverPrmCheckMsg	  "warning"
+	  InheritedTsInSrcMsg	  "warning"
+	  DiscreteInheritContinuousMsg "warning"
+	  MultiTaskDSMMsg	  "error"
+	  MultiTaskCondExecSysMsg "error"
+	  MultiTaskRateTransMsg	  "error"
+	  SingleTaskRateTransMsg  "none"
+	  TasksWithSamePriorityMsg "warning"
+	  SigSpecEnsureSampleTimeMsg "warning"
+	  CheckMatrixSingularityMsg "none"
+	  IntegerOverflowMsg	  "warning"
+	  Int32ToFloatConvMsg	  "warning"
+	  ParameterDowncastMsg	  "error"
+	  ParameterOverflowMsg	  "error"
+	  ParameterUnderflowMsg	  "none"
+	  ParameterPrecisionLossMsg "warning"
+	  ParameterTunabilityLossMsg "warning"
+	  FixptConstUnderflowMsg  "none"
+	  FixptConstOverflowMsg	  "none"
+	  FixptConstPrecisionLossMsg "none"
+	  UnderSpecifiedDataTypeMsg "none"
+	  UnnecessaryDatatypeConvMsg "none"
+	  VectorMatrixConversionMsg "none"
+	  InvalidFcnCallConnMsg	  "error"
+	  FcnCallInpInsideContextMsg "EnableAllAsError"
+	  SignalLabelMismatchMsg  "none"
+	  UnconnectedInputMsg	  "warning"
+	  UnconnectedOutputMsg	  "warning"
+	  UnconnectedLineMsg	  "warning"
+	  SFcnCompatibilityMsg	  "none"
+	  FrameProcessingCompatibilityMsg "warning"
+	  UniqueDataStoreMsg	  "none"
+	  BusObjectLabelMismatch  "warning"
+	  RootOutportRequireBusObject "warning"
+	  AssertControl		  "UseLocalSettings"
+	  EnableOverflowDetection off
+	  ModelReferenceIOMsg	  "none"
+	  ModelReferenceMultiInstanceNormalModeStructChecksumCheck "error"
+	  ModelReferenceVersionMismatchMessage "none"
+	  ModelReferenceIOMismatchMessage "none"
+	  ModelReferenceCSMismatchMessage "none"
+	  UnknownTsInhSupMsg	  "warning"
+	  ModelReferenceDataLoggingMessage "warning"
+	  ModelReferenceSymbolNameMessage "warning"
+	  ModelReferenceExtraNoncontSigs "error"
+	  StateNameClashWarn	  "none"
+	  SimStateInterfaceChecksumMismatchMsg "warning"
+	  SimStateOlderReleaseMsg "error"
+	  InitInArrayFormatMsg	  "warning"
+	  StrictBusMsg		  "ErrorLevel1"
+	  BusNameAdapt		  "WarnAndRepair"
+	  NonBusSignalsTreatedAsBus "none"
+	  LoggingUnavailableSignals "error"
+	  BlockIODiagnostic	  "none"
+	  SFUnusedDataAndEventsDiag "warning"
+	  SFUnexpectedBacktrackingDiag "warning"
+	  SFInvalidInputDataAccessInChartInitDiag "warning"
+	  SFNoUnconditionalDefaultTransitionDiag "warning"
+	  SFTransitionOutsideNaturalParentDiag "warning"
+	  SFUnconditionalTransitionShadowingDiag "warning"
+	  SFUndirectedBroadcastEventsDiag "warning"
+	  SFTransitionActionBeforeConditionDiag	"warning"
+	}
+	Simulink.HardwareCC {
+	  $ObjectID		  11
+	  Version		  "1.14.2"
+	  ProdBitPerChar	  8
+	  ProdBitPerShort	  16
+	  ProdBitPerInt		  32
+	  ProdBitPerLong	  32
+	  ProdBitPerLongLong	  64
+	  ProdBitPerFloat	  32
+	  ProdBitPerDouble	  64
+	  ProdBitPerPointer	  32
+	  ProdLargestAtomicInteger "Char"
+	  ProdLargestAtomicFloat  "None"
+	  ProdIntDivRoundTo	  "Undefined"
+	  ProdEndianess		  "Unspecified"
+	  ProdWordSize		  32
+	  ProdShiftRightIntArith  on
+	  ProdLongLongMode	  off
+	  ProdHWDeviceType	  "32-bit Generic"
+	  TargetBitPerChar	  8
+	  TargetBitPerShort	  16
+	  TargetBitPerInt	  32
+	  TargetBitPerLong	  32
+	  TargetBitPerLongLong	  64
+	  TargetBitPerFloat	  32
+	  TargetBitPerDouble	  64
+	  TargetBitPerPointer	  32
+	  TargetLargestAtomicInteger "Char"
+	  TargetLargestAtomicFloat "None"
+	  TargetShiftRightIntArith on
+	  TargetLongLongMode	  off
+	  TargetIntDivRoundTo	  "Undefined"
+	  TargetEndianess	  "Unspecified"
+	  TargetWordSize	  32
+	  TargetTypeEmulationWarnSuppressLevel 0
+	  TargetPreprocMaxBitsSint 32
+	  TargetPreprocMaxBitsUint 32
+	  TargetHWDeviceType	  "Specified"
+	  TargetUnknown		  off
+	  ProdEqTarget		  on
+	}
+	Simulink.ModelReferenceCC {
+	  $ObjectID		  12
+	  Version		  "1.14.2"
+	  UpdateModelReferenceTargets "IfOutOfDateOrStructuralChange"
+	  CheckModelReferenceTargetMessage "error"
+	  EnableParallelModelReferenceBuilds off
+	  ParallelModelReferenceErrorOnInvalidPool on
+	  ParallelModelReferenceMATLABWorkerInit "None"
+	  ModelReferenceNumInstancesAllowed "Multi"
+	  PropagateVarSize	  "Infer from blocks in model"
+	  ModelReferencePassRootInputsByReference on
+	  ModelReferenceMinAlgLoopOccurrences off
+	  PropagateSignalLabelsOutOfModel off
+	  SupportModelReferenceSimTargetCustomCode off
+	}
+	Simulink.SFSimCC {
+	  $ObjectID		  13
+	  Version		  "1.14.2"
+	  SFSimEnableDebug	  on
+	  SFSimOverflowDetection  on
+	  SFSimEcho		  on
+	  SimBlas		  on
+	  SimCtrlC		  on
+	  SimExtrinsic		  on
+	  SimIntegrity		  on
+	  SimUseLocalCustomCode	  off
+	  SimParseCustomCode	  on
+	  SimBuildMode		  "sf_incremental_build"
+	  SimGenImportedTypeDefs  off
+	}
+	Simulink.RTWCC {
+	  $BackupClass		  "Simulink.RTWCC"
+	  $ObjectID		  14
+	  Version		  "1.14.2"
+	  Array {
+	    Type		    "Cell"
+	    Dimension		    15
+	    Cell		    "IncludeHyperlinkInReport"
+	    Cell		    "GenerateTraceInfo"
+	    Cell		    "GenerateTraceReport"
+	    Cell		    "GenerateTraceReportSl"
+	    Cell		    "GenerateTraceReportSf"
+	    Cell		    "GenerateTraceReportEml"
+	    Cell		    "PortableWordSizes"
+	    Cell		    "GenerateWebview"
+	    Cell		    "GenerateCodeMetricsReport"
+	    Cell		    "GenerateCodeReplacementReport"
+	    Cell		    "GenerateErtSFunction"
+	    Cell		    "CreateSILPILBlock"
+	    Cell		    "CodeExecutionProfiling"
+	    Cell		    "CodeProfilingSaveOptions"
+	    Cell		    "CodeProfilingInstrumentation"
+	    PropName		    "DisabledProps"
+	  }
+	  SystemTargetFile	  "grt.tlc"
+	  TLCOptions		  ""
+	  GenCodeOnly		  off
+	  MakeCommand		  "make_rtw"
+	  GenerateMakefile	  on
+	  PackageGeneratedCodeAndArtifacts off
+	  PackageName		  ""
+	  TemplateMakefile	  "grt_default_tmf"
+	  PostCodeGenCommand	  ""
+	  Description		  ""
+	  GenerateReport	  off
+	  SaveLog		  off
+	  RTWVerbose		  on
+	  RetainRTWFile		  off
+	  ProfileTLC		  off
+	  TLCDebug		  off
+	  TLCCoverage		  off
+	  TLCAssert		  off
+	  ProcessScriptMode	  "Default"
+	  ConfigurationMode	  "Optimized"
+	  ProcessScript		  ""
+	  ConfigurationScript	  ""
+	  ConfigAtBuild		  off
+	  RTWUseLocalCustomCode	  off
+	  RTWUseSimCustomCode	  off
+	  CustomSourceCode	  ""
+	  CustomHeaderCode	  ""
+	  CustomInclude		  ""
+	  CustomSource		  ""
+	  CustomLibrary		  ""
+	  CustomInitializer	  ""
+	  CustomTerminator	  ""
+	  Toolchain		  "Automatically locate an installed toolchain"
+	  BuildConfiguration	  "Faster Builds"
+	  IncludeHyperlinkInReport off
+	  LaunchReport		  off
+	  PortableWordSizes	  off
+	  CreateSILPILBlock	  "None"
+	  CodeExecutionProfiling  off
+	  CodeExecutionProfileVariable "executionProfile"
+	  CodeProfilingSaveOptions "SummaryOnly"
+	  CodeProfilingInstrumentation off
+	  SILDebugging		  off
+	  TargetLang		  "C"
+	  IncludeBusHierarchyInRTWFileBlockHierarchyMap	off
+	  IncludeERTFirstTime	  off
+	  GenerateTraceInfo	  off
+	  GenerateTraceReport	  off
+	  GenerateTraceReportSl	  off
+	  GenerateTraceReportSf	  off
+	  GenerateTraceReportEml  off
+	  GenerateCodeInfo	  off
+	  GenerateWebview	  off
+	  GenerateCodeMetricsReport off
+	  GenerateCodeReplacementReport	off
+	  RTWCompilerOptimization "Off"
+	  RTWCustomCompilerOptimizations ""
+	  CheckMdlBeforeBuild	  "Off"
+	  CustomRebuildMode	  "OnUpdate"
+	  DataInitializer	  ""
+	  SharedConstantsCachingThreshold 1024
+	  Array {
+	    Type		    "Handle"
+	    Dimension		    2
+	    Simulink.CodeAppCC {
+	      $ObjectID		      15
+	      Version		      "1.14.2"
+	      Array {
+		Type			"Cell"
+		Dimension		23
+		Cell			"IgnoreCustomStorageClasses"
+		Cell			"IgnoreTestpoints"
+		Cell			"InsertBlockDesc"
+		Cell			"InsertPolySpaceComments"
+		Cell			"SFDataObjDesc"
+		Cell			"MATLABFcnDesc"
+		Cell			"SimulinkDataObjDesc"
+		Cell			"DefineNamingRule"
+		Cell			"SignalNamingRule"
+		Cell			"ParamNamingRule"
+		Cell			"InternalIdentifier"
+		Cell			"InlinedPrmAccess"
+		Cell			"CustomSymbolStr"
+		Cell			"CustomSymbolStrGlobalVar"
+		Cell			"CustomSymbolStrType"
+		Cell			"CustomSymbolStrField"
+		Cell			"CustomSymbolStrFcn"
+		Cell			"CustomSymbolStrFcnArg"
+		Cell			"CustomSymbolStrBlkIO"
+		Cell			"CustomSymbolStrTmpVar"
+		Cell			"CustomSymbolStrMacro"
+		Cell			"CustomSymbolStrUtil"
+		Cell			"ReqsInCode"
+		PropName		"DisabledProps"
+	      }
+	      ForceParamTrailComments off
+	      GenerateComments	      on
+	      CommentStyle	      "Auto"
+	      IgnoreCustomStorageClasses on
+	      IgnoreTestpoints	      off
+	      IncHierarchyInIds	      off
+	      MaxIdLength	      31
+	      PreserveName	      off
+	      PreserveNameWithParent  off
+	      ShowEliminatedStatement off
+	      OperatorAnnotations     off
+	      IncAutoGenComments      off
+	      SimulinkDataObjDesc     off
+	      SFDataObjDesc	      off
+	      MATLABFcnDesc	      off
+	      IncDataTypeInIds	      off
+	      MangleLength	      1
+	      CustomSymbolStrGlobalVar "$R$N$M"
+	      CustomSymbolStrType     "$N$R$M_T"
+	      CustomSymbolStrField    "$N$M"
+	      CustomSymbolStrFcn      "$R$N$M$F"
+	      CustomSymbolStrFcnArg   "rt$I$N$M"
+	      CustomSymbolStrBlkIO    "rtb_$N$M"
+	      CustomSymbolStrTmpVar   "$N$M"
+	      CustomSymbolStrMacro    "$R$N$M"
+	      CustomSymbolStrUtil     "$N$C"
+	      DefineNamingRule	      "None"
+	      ParamNamingRule	      "None"
+	      SignalNamingRule	      "None"
+	      InsertBlockDesc	      off
+	      InsertPolySpaceComments off
+	      SimulinkBlockComments   on
+	      MATLABSourceComments    off
+	      EnableCustomComments    off
+	      InternalIdentifier      "Shortened"
+	      InlinedPrmAccess	      "Literals"
+	      ReqsInCode	      off
+	      UseSimReservedNames     off
+	    }
+	    Simulink.GRTTargetCC {
+	      $BackupClass	      "Simulink.TargetCC"
+	      $ObjectID		      16
+	      Version		      "1.14.2"
+	      Array {
+		Type			"Cell"
+		Dimension		14
+		Cell			"GeneratePreprocessorConditionals"
+		Cell			"IncludeMdlTerminateFcn"
+		Cell			"CombineOutputUpdateFcns"
+		Cell			"SuppressErrorStatus"
+		Cell			"ERTCustomFileBanners"
+		Cell			"GenerateSampleERTMain"
+		Cell			"GenerateTestInterfaces"
+		Cell			"ModelStepFunctionPrototypeControlCompliant"
+		Cell			"GenerateAllocFcn"
+		Cell			"PurelyIntegerCode"
+		Cell			"SupportComplex"
+		Cell			"SupportAbsoluteTime"
+		Cell			"SupportContinuousTime"
+		Cell			"SupportNonInlinedSFcns"
+		PropName		"DisabledProps"
+	      }
+	      TargetFcnLib	      "ansi_tfl_table_tmw.mat"
+	      TargetLibSuffix	      ""
+	      TargetPreCompLibLocation ""
+	      GenFloatMathFcnCalls    "NOT IN USE"
+	      TargetLangStandard      "C89/C90 (ANSI)"
+	      CodeReplacementLibrary  "None"
+	      UtilityFuncGeneration   "Auto"
+	      ERTMultiwordTypeDef     "System defined"
+	      ERTMultiwordLength      256
+	      MultiwordLength	      2048
+	      GenerateFullHeader      on
+	      GenerateSampleERTMain   off
+	      GenerateTestInterfaces  off
+	      ModelReferenceCompliant on
+	      ParMdlRefBuildCompliant on
+	      CompOptLevelCompliant   on
+	      ConcurrentExecutionCompliant on
+	      IncludeMdlTerminateFcn  on
+	      GeneratePreprocessorConditionals "Disable all"
+	      CombineOutputUpdateFcns on
+	      CombineSignalStateStructs	off
+	      SuppressErrorStatus     off
+	      ERTFirstTimeCompliant   off
+	      IncludeFileDelimiter    "Auto"
+	      ERTCustomFileBanners    off
+	      SupportAbsoluteTime     on
+	      LogVarNameModifier      "rt_"
+	      MatFileLogging	      on
+	      MultiInstanceERTCode    off
+	      CodeInterfacePackaging  "Nonreusable function"
+	      SupportNonFinite	      on
+	      SupportComplex	      on
+	      PurelyIntegerCode	      off
+	      SupportContinuousTime   on
+	      SupportNonInlinedSFcns  on
+	      SupportVariableSizeSignals off
+	      EnableShiftOperators    on
+	      ParenthesesLevel	      "Nominal"
+	      MATLABClassNameForMDSCustomization "Simulink.SoftwareTarget.GRTCustomization"
+	      ModelStepFunctionPrototypeControlCompliant off
+	      CPPClassGenCompliant    on
+	      AutosarCompliant	      off
+	      GRTInterface	      off
+	      GenerateAllocFcn	      off
+	      UseMalloc		      off
+	      ExtMode		      off
+	      ExtModeStaticAlloc      off
+	      ExtModeTesting	      off
+	      ExtModeStaticAllocSize  1000000
+	      ExtModeTransport	      0
+	      ExtModeMexFile	      "ext_comm"
+	      ExtModeIntrfLevel	      "Level1"
+	      RTWCAPISignals	      off
+	      RTWCAPIParams	      off
+	      RTWCAPIStates	      off
+	      RTWCAPIRootIO	      off
+	      GenerateASAP2	      off
+	      MultiInstanceErrorCode  "Error"
+	    }
+	    PropName		    "Components"
+	  }
+	}
+	hdlcoderui.hdlcc {
+	  $ObjectID		  17
+	  Version		  "1.14.2"
+	  Description		  "HDL Coder custom configuration component"
+	  Name			  "HDL Coder"
+	  Array {
+	    Type		    "Cell"
+	    Dimension		    1
+	    Cell		    " "
+	    PropName		    "HDLConfigFile"
+	  }
+	  HDLCActiveTab		  "0"
+	}
+	PropName		"Components"
+      }
+      Name		      "Configuration"
+      CurrentDlgPage	      "Solver"
+      ConfigPrmDlgPosition     [ 143, 64, 1223, 704 ] 
+    }
+    PropName		    "ConfigurationSets"
+  }
+  ExplicitPartitioning	  off
+  BlockDefaults {
+    ForegroundColor	    "black"
+    BackgroundColor	    "white"
+    DropShadow		    off
+    NamePlacement	    "normal"
+    FontName		    "Helvetica"
+    FontSize		    10
+    FontWeight		    "normal"
+    FontAngle		    "normal"
+    ShowName		    on
+    BlockRotation	    0
+    BlockMirror		    off
+  }
+  AnnotationDefaults {
+    HorizontalAlignment	    "center"
+    VerticalAlignment	    "middle"
+    ForegroundColor	    "black"
+    BackgroundColor	    "white"
+    DropShadow		    off
+    FontName		    "Helvetica"
+    FontSize		    10
+    FontWeight		    "normal"
+    FontAngle		    "normal"
+    UseDisplayTextAsClickCallback off
+  }
+  LineDefaults {
+    FontName		    "Helvetica"
+    FontSize		    9
+    FontWeight		    "normal"
+    FontAngle		    "normal"
+  }
+  MaskDefaults {
+    SelfModifiable	    "off"
+    IconFrame		    "on"
+    IconOpaque		    "on"
+    RunInitForIconRedraw    "off"
+    IconRotate		    "none"
+    PortRotate		    "default"
+    IconUnits		    "autoscale"
+  }
+  MaskParameterDefaults {
+    Evaluate		    "on"
+    Tunable		    "on"
+    NeverSave		    "off"
+    Internal		    "off"
+    ReadOnly		    "off"
+    Enabled		    "on"
+    Visible		    "on"
+    ToolTip		    "on"
+  }
+  BlockParameterDefaults {
+    Block {
+      BlockType		      Constant
+      Value		      "1"
+      VectorParams1D	      on
+      SamplingMode	      "Sample based"
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: Inherit from 'Constant value'"
+      LockScale		      off
+      SampleTime	      "inf"
+      FramePeriod	      "inf"
+      PreserveConstantTs      off
+    }
+    Block {
+      BlockType		      DataTypeConversion
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: Inherit via back propagation"
+      LockScale		      off
+      ConvertRealWorld	      "Real World Value (RWV)"
+      RndMeth		      "Zero"
+      SaturateOnIntegerOverflow	on
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      Demux
+      Outputs		      "4"
+      DisplayOption	      "none"
+      BusSelectionMode	      off
+    }
+    Block {
+      BlockType		      FromWorkspace
+      VariableName	      "simulink_input"
+      OutDataTypeStr	      "Inherit: auto"
+      SampleTime	      "-1"
+      Interpolate	      on
+      ZeroCross		      off
+      OutputAfterFinalValue   "Extrapolation"
+    }
+    Block {
+      BlockType		      Inport
+      Port		      "1"
+      OutputFunctionCall      off
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: auto"
+      LockScale		      off
+      BusOutputAsStruct	      off
+      PortDimensions	      "-1"
+      VarSizeSig	      "Inherit"
+      SampleTime	      "-1"
+      SignalType	      "auto"
+      SamplingMode	      "auto"
+      LatchByDelayingOutsideSignal off
+      LatchInputForFeedbackSignals off
+      Interpolate	      on
+    }
+    Block {
+      BlockType		      Logic
+      Operator		      "AND"
+      Inputs		      "2"
+      IconShape		      "rectangular"
+      AllPortsSameDT	      on
+      OutDataTypeStr	      "Inherit: Logical (see Configuration Parameters: Optimization)"
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      MinMax
+      Function		      "min"
+      Inputs		      "1"
+      InputSameDT	      on
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: Inherit via internal rule"
+      LockScale		      off
+      RndMeth		      "Floor"
+      SaturateOnIntegerOverflow	on
+      ZeroCross		      on
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      Outport
+      Port		      "1"
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: auto"
+      LockScale		      off
+      BusOutputAsStruct	      off
+      PortDimensions	      "-1"
+      VarSizeSig	      "Inherit"
+      SampleTime	      "-1"
+      SignalType	      "auto"
+      SamplingMode	      "auto"
+      SourceOfInitialOutputValue "Dialog"
+      OutputWhenDisabled      "held"
+      InitialOutput	      "[]"
+    }
+    Block {
+      BlockType		      RelationalOperator
+      Operator		      ">="
+      InputSameDT	      on
+      OutDataTypeStr	      "Inherit: Logical (see Configuration Parameters: Optimization)"
+      ZeroCross		      on
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      SubSystem
+      ShowPortLabels	      "FromPortIcon"
+      Permissions	      "ReadWrite"
+      PermitHierarchicalResolution "All"
+      TreatAsAtomicUnit	      off
+      MinAlgLoopOccurrences   off
+      PropExecContextOutsideSubsystem off
+      CheckFcnCallInpInsideContextMsg off
+      SystemSampleTime	      "-1"
+      RTWSystemCode	      "Auto"
+      RTWFcnNameOpts	      "Auto"
+      RTWFileNameOpts	      "Auto"
+      FunctionInterfaceSpec   "void_void"
+      FunctionWithSeparateData off
+      RTWMemSecFuncInitTerm   "Inherit from model"
+      RTWMemSecFuncExecute    "Inherit from model"
+      RTWMemSecDataConstants  "Inherit from model"
+      RTWMemSecDataInternal   "Inherit from model"
+      RTWMemSecDataParameters "Inherit from model"
+      SimViewingDevice	      off
+      DataTypeOverride	      "UseLocalSettings"
+      DataTypeOverrideAppliesTo	"AllNumericTypes"
+      MinMaxOverflowLogging   "UseLocalSettings"
+      Opaque		      off
+      MaskHideContents	      off
+      SFBlockType	      "NONE"
+      Variant		      off
+      GeneratePreprocessorConditionals off
+      ContentPreviewEnabled   off
+    }
+    Block {
+      BlockType		      Switch
+      Criteria		      "u2 >= Threshold"
+      Threshold		      "0"
+      InputSameDT	      on
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: Inherit via internal rule"
+      LockScale		      off
+      RndMeth		      "Floor"
+      SaturateOnIntegerOverflow	on
+      ZeroCross		      on
+      SampleTime	      "-1"
+      AllowDiffInputSizes     off
+    }
+  }
+  System {
+    Name		    "BMS_Library_Models"
+    Location		    [-2, 0, 1314, 780]
+    Open		    on
+    ModelBrowserVisibility  off
+    ModelBrowserWidth	    200
+    ScreenColor		    "white"
+    PaperOrientation	    "landscape"
+    PaperPositionMode	    "auto"
+    PaperType		    "A4"
+    PaperUnits		    "centimeters"
+    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+    TiledPageScale	    1
+    ShowPageBoundaries	    off
+    ZoomFactor		    "100"
+    ReportName		    "simulink-default.rpt"
+    SIDHighWatermark	    "700"
+    Block {
+      BlockType		      Reference
+      Name		      "Anotation_Blocks"
+      SID		      "466"
+      Ports		      []
+      Position		      [795, 375, 1020, 445]
+      ZOrder		      539
+      LibraryVersion	      "1.7"
+      SourceBlock	      "Anotations/Anotation_Blocks"
+      SourceType	      "SubSystem"
+      ContentPreviewEnabled   off
+    }
+    Block {
+      BlockType		      SubSystem
+      Name		      "Anti_Zero"
+      SID		      "282"
+      Ports		      []
+      Position		      [410, 21, 710, 89]
+      ZOrder		      532
+      ShowName		      off
+      RequestExecContextInheritance off
+      Object {
+	$PropName		"MaskObject"
+	$ObjectID		18
+	$ClassName		"Simulink.Mask"
+	Display			"disp('Anti_Zero')"
+	IconOpaque		"off"
+      }
+      System {
+	Name			"Anti_Zero"
+	Location		[1358, -8, 3294, 1088]
+	Open			off
+	ModelBrowserVisibility	off
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"A4"
+	PaperUnits		"centimeters"
+	TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+	TiledPageScale		1
+	ShowPageBoundaries	off
+	ZoomFactor		"100"
+	Block {
+	  BlockType		  Reference
+	  Name			  "Anti_Zero"
+	  SID			  "6"
+	  Ports			  [1, 1]
+	  Position		  [70, 20, 185, 50]
+	  ZOrder		  2
+	  ShowName		  off
+	  LibraryVersion	  "1.3"
+	  SourceBlock		  "Anti_Zero/Anti_Zero"
+	  SourceType		  ""
+	  ContentPreviewEnabled	  off
+	  NoneZero		  "1"
+	}
+      }
+    }
+    Block {
+      BlockType		      SubSystem
+      Name		      "Constant_DataType"
+      SID		      "262"
+      Ports		      []
+      Position		      [20, 444, 320, 516]
+      ZOrder		      529
+      ShowName		      off
+      RequestExecContextInheritance off
+      Object {
+	$PropName		"MaskObject"
+	$ObjectID		19
+	$ClassName		"Simulink.Mask"
+	Display			"disp('Constant_DataType')"
+	IconOpaque		"off"
+      }
+      System {
+	Name			"Constant_DataType"
+	Location		[-8, 0, 1308, 784]
+	Open			off
+	ModelBrowserVisibility	off
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"A4"
+	PaperUnits		"centimeters"
+	TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+	TiledPageScale		1
+	ShowPageBoundaries	off
+	ZoomFactor		"125"
+	Block {
+	  BlockType		  Constant
+	  Name			  "Constant_boolean"
+	  SID			  "258"
+	  Position		  [20, 80, 175, 110]
+	  ZOrder		  525
+	  ShowName		  off
+	  Value			  "boolean"
+	  OutDataTypeStr	  "boolean"
+	  SampleTime		  "-1"
+	}
+	Block {
+	  BlockType		  Constant
+	  Name			  "Constant_int8"
+	  SID			  "257"
+	  Position		  [20, 130, 175, 160]
+	  ZOrder		  524
+	  ShowName		  off
+	  Value			  "int8"
+	  OutDataTypeStr	  "int8"
+	  SampleTime		  "-1"
+	}
+	Block {
+	  BlockType		  Constant
+	  Name			  "Constant_single"
+	  SID			  "261"
+	  Position		  [20, 330, 175, 360]
+	  ZOrder		  528
+	  ShowName		  off
+	  Value			  "single"
+	  OutDataTypeStr	  "single"
+	  SampleTime		  "-1"
+	}
+	Block {
+	  BlockType		  Constant
+	  Name			  "Constant_uint16"
+	  SID			  "259"
+	  Position		  [20, 230, 175, 260]
+	  ZOrder		  526
+	  ShowName		  off
+	  Value			  "uint16"
+	  OutDataTypeStr	  "uint16"
+	  SampleTime		  "-1"
+	}
+	Block {
+	  BlockType		  Constant
+	  Name			  "Constant_uint32"
+	  SID			  "260"
+	  Position		  [20, 280, 175, 310]
+	  ZOrder		  527
+	  ShowName		  off
+	  Value			  "uint32"
+	  OutDataTypeStr	  "uint32"
+	  SampleTime		  "-1"
+	}
+	Block {
+	  BlockType		  Constant
+	  Name			  "Constant_uint8"
+	  SID			  "35"
+	  Position		  [20, 180, 175, 210]
+	  ZOrder		  31
+	  ShowName		  off
+	  Value			  "uint8"
+	  OutDataTypeStr	  "uint8"
+	  SampleTime		  "-1"
+	}
+	Block {
+	  BlockType		  Constant
+	  Name			  "Inherit_Constant"
+	  SID			  "467"
+	  Position		  [20, 20, 175, 50]
+	  ZOrder		  529
+	  ShowName		  off
+	  Value			  "Inherit_Constant"
+	  SampleTime		  "-1"
+	}
+      }
+    }
+    Block {
+      BlockType		      SubSystem
+      Name		      "Delays"
+      SID		      "299"
+      Ports		      []
+      Position		      [410, 337, 710, 408]
+      ZOrder		      534
+      ShowName		      off
+      RequestExecContextInheritance off
+      Object {
+	$PropName		"MaskObject"
+	$ObjectID		20
+	$ClassName		"Simulink.Mask"
+	Display			"disp('Delays')"
+	IconOpaque		"off"
+      }
+      System {
+	Name			"Delays"
+	Location		[1358, -8, 3294, 1088]
+	Open			off
+	ModelBrowserVisibility	off
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"A4"
+	PaperUnits		"centimeters"
+	TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+	TiledPageScale		1
+	ShowPageBoundaries	off
+	ZoomFactor		"100"
+	Block {
+	  BlockType		  Reference
+	  Name			  "Delay_FE"
+	  SID			  "76"
+	  Ports			  [3, 1]
+	  Position		  [70, 20, 340, 150]
+	  ZOrder		  82
+	  ShowName		  off
+	  LibraryVersion	  "1.6"
+	  SourceBlock		  "Delay_FE/Delay_FE"
+	  SourceType		  ""
+	  ShowPortLabels	  "FromPortIcon"
+	  SystemSampleTime	  "-1"
+	  FunctionWithSeparateData off
+	  GeneratePreprocessorConditionals off
+	  ContentPreviewEnabled	  off
+	}
+	Block {
+	  BlockType		  Reference
+	  Name			  "Delay_RE"
+	  SID			  "8"
+	  Ports			  [3, 1]
+	  Position		  [70, 182, 340, 298]
+	  ZOrder		  4
+	  ShowName		  off
+	  LibraryVersion	  "1.4"
+	  SourceBlock		  "Delay_RE/Delay_RE"
+	  SourceType		  ""
+	  ShowPortLabels	  "FromPortIcon"
+	  SystemSampleTime	  "-1"
+	  FunctionWithSeparateData off
+	  GeneratePreprocessorConditionals off
+	  ContentPreviewEnabled	  off
+	}
+      }
+    }
+    Block {
+      BlockType		      Reference
+      Name		      "FDC_Handler"
+      SID		      "325"
+      Ports		      [5, 2]
+      Position		      [795, 128, 1020, 352]
+      ZOrder		      538
+      ShowName		      off
+      LibraryVersion	      "1.3"
+      SourceBlock	      "FDC_Handler/FDC_Handler"
+      SourceType	      "SubSystem"
+      ContentPreviewEnabled   off
+    }
+    Block {
+      BlockType		      SubSystem
+      Name		      "Filters"
+      SID		      "309"
+      Ports		      []
+      Position		      [410, 442, 710, 518]
+      ZOrder		      536
+      ShowName		      off
+      RequestExecContextInheritance off
+      Object {
+	$PropName		"MaskObject"
+	$ObjectID		21
+	$ClassName		"Simulink.Mask"
+	Display			"disp('Filters')"
+	IconOpaque		"off"
+      }
+      System {
+	Name			"Filters"
+	Location		[1358, -8, 3294, 1088]
+	Open			off
+	ModelBrowserVisibility	off
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"A4"
+	PaperUnits		"centimeters"
+	TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+	TiledPageScale		1
+	ShowPageBoundaries	off
+	ZoomFactor		"100"
+	Block {
+	  BlockType		  Reference
+	  Name			  "First_Order_Filter"
+	  SID			  "138"
+	  Ports			  [3, 1]
+	  Position		  [70, 24, 295, 146]
+	  ZOrder		  414
+	  LibraryVersion	  "1.3"
+	  SourceBlock		  "First_Order_Filter/First_Order_Filter"
+	  SourceType		  ""
+	  ShowPortLabels	  "FromPortIcon"
+	  SystemSampleTime	  "-1"
+	  FunctionWithSeparateData off
+	  GeneratePreprocessorConditionals off
+	  ContentPreviewEnabled	  off
+	}
+      }
+    }
+    Block {
+      BlockType		      SubSystem
+      Name		      "Function_Subsystem"
+      SID		      "73"
+      Ports		      [1, 1]
+      Position		      [795, 25, 1070, 95]
+      ZOrder		      81
+      TreatAsAtomicUnit	      on
+      RTWSystemCode	      "Nonreusable function"
+      RTWFcnNameOpts	      "Use subsystem name"
+      RequestExecContextInheritance off
+      System {
+	Name			"Function_Subsystem"
+	Location		[1358, -8, 3294, 1088]
+	Open			off
+	ModelBrowserVisibility	off
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"A4"
+	PaperUnits		"centimeters"
+	TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+	TiledPageScale		1
+	ShowPageBoundaries	off
+	ZoomFactor		"100"
+	Block {
+	  BlockType		  Inport
+	  Name			  "In1"
+	  SID			  "74"
+	  Position		  [110, 103, 140, 117]
+	  ZOrder		  -1
+	  IconDisplay		  "Port number"
+	}
+	Block {
+	  BlockType		  Outport
+	  Name			  "Out1"
+	  SID			  "75"
+	  Position		  [360, 103, 390, 117]
+	  ZOrder		  -2
+	  IconDisplay		  "Port number"
+	}
+	Line {
+	  ZOrder		  1
+	  SrcBlock		  "In1"
+	  SrcPort		  1
+	  DstBlock		  "Out1"
+	  DstPort		  1
+	}
+      }
+    }
+    Block {
+      BlockType		      Reference
+      Name		      "Global_General_Macros"
+      SID		      "224"
+      Ports		      []
+      Position		      [20, 127, 320, 197]
+      ZOrder		      520
+      ShowName		      off
+      LibraryVersion	      "1.31"
+      SourceBlock	      "Global_Data/Global_General_Macros"
+      SourceType	      ""
+      ShowPortLabels	      "FromPortIcon"
+      SystemSampleTime	      "-1"
+      FunctionWithSeparateData off
+      GeneratePreprocessorConditionals off
+      ContentPreviewEnabled   off
+    }
+    Block {
+      BlockType		      Reference
+      Name		      "Global_Module_Macros"
+      SID		      "225"
+      Ports		      []
+      Position		      [21, 230, 321, 300]
+      ZOrder		      522
+      ShowName		      off
+      LibraryVersion	      "1.31"
+      SourceBlock	      "Global_Data/Global_Module_Macros"
+      SourceType	      ""
+      ShowPortLabels	      "FromPortIcon"
+      SystemSampleTime	      "-1"
+      FunctionWithSeparateData off
+      GeneratePreprocessorConditionals off
+      ContentPreviewEnabled   off
+    }
+    Block {
+      BlockType		      SubSystem
+      Name		      "Logical_Equations"
+      SID		      "227"
+      Ports		      []
+      Position		      [20, 337, 320, 408]
+      ZOrder		      523
+      ShowName		      off
+      RequestExecContextInheritance off
+      Object {
+	$PropName		"MaskObject"
+	$ObjectID		22
+	$ClassName		"Simulink.Mask"
+	Display			"disp('Logical_Equations');"
+	IconOpaque		"off"
+      }
+      System {
+	Name			"Logical_Equations"
+	Location		[-2, 0, 1314, 780]
+	Open			off
+	ModelBrowserVisibility	off
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"A4"
+	PaperUnits		"centimeters"
+	TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+	TiledPageScale		1
+	ShowPageBoundaries	off
+	ZoomFactor		"175"
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "BMM_STATE_AFTER_RUN"
+	  SID			  "660"
+	  Ports			  [1, 1]
+	  Position		  [525, 509, 655, 531]
+	  ZOrder		  533
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    23
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('=AFTER_RUN_MODE')"
+	  }
+	  System {
+	    Name		    "BMM_STATE_AFTER_RUN"
+	    Location		    [-8, -8, 1308, 776]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "661"
+	      Position		      [20, 28, 50, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "BMM_STATE_AFTER_RUN"
+	      SID		      "662"
+	      Position		      [195, 59, 350, 81]
+	      ZOrder		      87
+	      ShowName		      off
+	      Value		      "BMM_STATE_AFTER_RUN"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "663"
+	      Ports		      [2, 1]
+	      Position		      [485, 17, 510, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "664"
+	      Position		      [600, 48, 630, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "BMM_STATE_AFTER_RUN"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "BMM_STATE_RTC"
+	  SID			  "655"
+	  Ports			  [1, 1]
+	  Position		  [525, 474, 655, 496]
+	  ZOrder		  532
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    24
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('=RTC_MODE')"
+	  }
+	  System {
+	    Name		    "BMM_STATE_RTC"
+	    Location		    [-8, -8, 1308, 776]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "656"
+	      Position		      [20, 28, 50, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "BMM_STATE_RTC"
+	      SID		      "657"
+	      Position		      [210, 59, 350, 81]
+	      ZOrder		      87
+	      ShowName		      off
+	      Value		      "BMM_STATE_RTC"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "658"
+	      Ports		      [2, 1]
+	      Position		      [485, 17, 510, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "659"
+	      Position		      [600, 48, 630, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "BMM_STATE_RTC"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "BMM_STATE_SHUT_DOWN"
+	  SID			  "670"
+	  Ports			  [1, 1]
+	  Position		  [525, 544, 655, 566]
+	  ZOrder		  535
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    25
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('=SHUT_DOWN_MODE')"
+	  }
+	  System {
+	    Name		    "BMM_STATE_SHUT_DOWN"
+	    Location		    [-8, -8, 1308, 776]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "671"
+	      Position		      [20, 28, 50, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "BMM_STATE_SHUT_DOWN"
+	      SID		      "672"
+	      Position		      [195, 59, 355, 81]
+	      ZOrder		      87
+	      ShowName		      off
+	      Value		      "BMM_STATE_SHUT_DOWN"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "673"
+	      Ports		      [2, 1]
+	      Position		      [485, 17, 510, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "674"
+	      Position		      [600, 48, 630, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "BMM_STATE_SHUT_DOWN"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "CONTACTOR_COMMAND_CLOSE"
+	  SID			  "437"
+	  Ports			  [1, 1]
+	  Position		  [525, 54, 640, 76]
+	  ZOrder		  520
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    26
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('COMMAND=CLOSE')"
+	  }
+	  System {
+	    Name		    "CONTACTOR_COMMAND_CLOSE"
+	    Location		    [-8, 0, 1308, 784]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "438"
+	      Position		      [20, 28, 50, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "CTS_MAIN_CONTACTOR_COMMAND_CLOSE"
+	      SID		      "447"
+	      Position		      [125, 59, 420, 81]
+	      ZOrder		      85
+	      ShowName		      off
+	      Value		      "CTS_MAIN_CONTACTOR_COMMAND_CLOSE"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "439"
+	      Ports		      [2, 1]
+	      Position		      [485, 17, 510, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "441"
+	      Position		      [600, 48, 630, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      4
+	      SrcBlock		      "CTS_MAIN_CONTACTOR_COMMAND_CLOSE"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "CONTACTOR_COMMAND_OPEN"
+	  SID			  "442"
+	  Ports			  [1, 1]
+	  Position		  [525, 94, 640, 116]
+	  ZOrder		  521
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    27
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('COMMAND=OPEN')"
+	  }
+	  System {
+	    Name		    "CONTACTOR_COMMAND_OPEN"
+	    Location		    [-8, 0, 1308, 784]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "443"
+	      Position		      [20, 28, 50, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "CTS_MAIN_CONTACTOR_COMMAND_OPEN"
+	      SID		      "448"
+	      Position		      [110, 59, 405, 81]
+	      ZOrder		      84
+	      ShowName		      off
+	      Value		      "CTS_MAIN_CONTACTOR_COMMAND_OPEN"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "444"
+	      Ports		      [2, 1]
+	      Position		      [460, 17, 485, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "446"
+	      Position		      [575, 48, 605, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      4
+	      SrcBlock		      "CTS_MAIN_CONTACTOR_COMMAND_OPEN"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "CONTACTOR_STATUS_CLOSED"
+	  SID			  "449"
+	  Ports			  [1, 1]
+	  Position		  [525, 134, 640, 156]
+	  ZOrder		  522
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    28
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('STATUS=CLOSED')"
+	  }
+	  System {
+	    Name		    "CONTACTOR_STATUS_CLOSED"
+	    Location		    [1358, -8, 3294, 1088]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "451"
+	      Position		      [20, 28, 50, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "CTD_MAIN_CONTACTOR_STATUS_CLOSED"
+	      SID		      "465"
+	      Position		      [105, 59, 350, 81]
+	      ZOrder		      87
+	      ShowName		      off
+	      Value		      "CTD_MAIN_CONTACTOR_STATUS_CLOSED"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "453"
+	      Ports		      [2, 1]
+	      Position		      [485, 17, 510, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "454"
+	      Position		      [600, 48, 630, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      5
+	      SrcBlock		      "CTD_MAIN_CONTACTOR_STATUS_CLOSED"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "CONTACTOR_STATUS_OPENED"
+	  SID			  "460"
+	  Ports			  [1, 1]
+	  Position		  [525, 174, 640, 196]
+	  ZOrder		  524
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    29
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('STATUS=OPENED')"
+	  }
+	  System {
+	    Name		    "CONTACTOR_STATUS_OPENED"
+	    Location		    [-8, 0, 1308, 784]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "461"
+	      Position		      [20, 28, 50, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "CTD_MAIN_CONTACTOR_STATUS_OPENED"
+	      SID		      "462"
+	      Position		      [120, 59, 365, 81]
+	      ZOrder		      86
+	      ShowName		      off
+	      Value		      "CTD_MAIN_CONTACTOR_STATUS_OPENED"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "463"
+	      Ports		      [2, 1]
+	      Position		      [485, 17, 510, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "464"
+	      Position		      [600, 48, 630, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "CTD_MAIN_CONTACTOR_STATUS_OPENED"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  DataTypeConversion
+	  Name			  "Convert_Uint16"
+	  SID			  "676"
+	  Position		  [90, 439, 175, 461]
+	  ZOrder		  536
+	  ShowName		  off
+	  OutDataTypeStr	  "uint16"
+	  RndMeth		  "Floor"
+	  SaturateOnIntegerOverflow off
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "DRIVING_MODE"
+	  SID			  "645"
+	  Ports			  [1, 1]
+	  Position		  [525, 354, 655, 376]
+	  ZOrder		  530
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    30
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('=DRIVE_MODE')"
+	  }
+	  System {
+	    Name		    "DRIVING_MODE"
+	    Location		    [-8, -8, 1308, 776]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "646"
+	      Position		      [20, 28, 50, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "BMM_STATE_DRIVE_MODE"
+	      SID		      "647"
+	      Position		      [160, 59, 350, 81]
+	      ZOrder		      87
+	      ShowName		      off
+	      Value		      "BMM_STATE_DRIVE_MODE"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "648"
+	      Ports		      [2, 1]
+	      Position		      [485, 17, 510, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "649"
+	      Position		      [600, 48, 630, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "BMM_STATE_DRIVE_MODE"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "DRIVING_MODE1"
+	  SID			  "650"
+	  Ports			  [1, 1]
+	  Position		  [525, 314, 655, 336]
+	  ZOrder		  531
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    31
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('=INITIALIZATION_MODE')"
+	  }
+	  System {
+	    Name		    "DRIVING_MODE1"
+	    Location		    [-8, -8, 1308, 776]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "651"
+	      Position		      [20, 28, 50, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "BMM_STATE_INITIALIZATION"
+	      SID		      "652"
+	      Position		      [160, 59, 350, 81]
+	      ZOrder		      87
+	      ShowName		      off
+	      Value		      "BMM_STATE_INITIALIZATION"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "653"
+	      Ports		      [2, 1]
+	      Position		      [485, 17, 510, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "654"
+	      Position		      [600, 48, 630, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "BMM_STATE_INITIALIZATION"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "ENOTOK_OK"
+	  SID			  "205"
+	  Ports			  [1, 1]
+	  Position		  [295, 225, 410, 255]
+	  ZOrder		  436
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    32
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('E_NOT_OK - E_OK');\n\nport_label('input',1,'u')\n\nport_label('output',1,'Y')"
+	  }
+	  System {
+	    Name		    "ENOTOK_OK"
+	    Location		    [1358, -8, 3294, 1088]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "125"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "Signal_In"
+	      SID		      "206"
+	      Position		      [20, 93, 50, 107]
+	      ZOrder		      5
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "E_NOT_OK"
+	      SID		      "207"
+	      Position		      [75, 34, 155, 56]
+	      ZOrder		      19
+	      ShowName		      off
+	      Value		      "E_NOT_OK"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "E_OK"
+	      SID		      "208"
+	      Position		      [75, 144, 155, 166]
+	      ZOrder		      20
+	      ShowName		      off
+	      Value		      "E_OK"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Switch
+	      Name		      "Switch"
+	      SID		      "209"
+	      Position		      [270, 20, 305, 180]
+	      ZOrder		      1
+	      ShowName		      off
+	      Criteria		      "u2 ~= 0"
+	      InputSameDT	      off
+	      SaturateOnIntegerOverflow	off
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Signal_Out"
+	      SID		      "210"
+	      Position		      [445, 93, 475, 107]
+	      ZOrder		      6
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "E_NOT_OK"
+	      SrcPort		      1
+	      DstBlock		      "Switch"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "Signal_In"
+	      SrcPort		      1
+	      DstBlock		      "Switch"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "E_OK"
+	      SrcPort		      1
+	      DstBlock		      "Switch"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      4
+	      SrcBlock		      "Switch"
+	      SrcPort		      1
+	      DstBlock		      "Signal_Out"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "EOK_NOTOK"
+	  SID			  "211"
+	  Ports			  [1, 1]
+	  Position		  [295, 170, 410, 200]
+	  ZOrder		  439
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    33
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('E_OK - E_NOT_OK')\n\nport_label('input',1,'u')\n\nport_label('output',1,'Y')"
+	  }
+	  System {
+	    Name		    "EOK_NOTOK"
+	    Location		    [1358, -8, 3294, 1088]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "125"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "Signal_In"
+	      SID		      "212"
+	      Position		      [20, 93, 50, 107]
+	      ZOrder		      5
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "E_NOT_OK"
+	      SID		      "213"
+	      Position		      [75, 144, 155, 166]
+	      ZOrder		      19
+	      ShowName		      off
+	      Value		      "E_NOT_OK"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "E_OK"
+	      SID		      "214"
+	      Position		      [75, 34, 155, 56]
+	      ZOrder		      20
+	      ShowName		      off
+	      Value		      "E_OK"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Switch
+	      Name		      "Switch"
+	      SID		      "215"
+	      Position		      [270, 20, 305, 180]
+	      ZOrder		      1
+	      ShowName		      off
+	      Criteria		      "u2 ~= 0"
+	      InputSameDT	      off
+	      SaturateOnIntegerOverflow	off
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Signal_Out"
+	      SID		      "216"
+	      Position		      [445, 93, 475, 107]
+	      ZOrder		      6
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "E_OK"
+	      SrcPort		      1
+	      DstBlock		      "Switch"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "Signal_In"
+	      SrcPort		      1
+	      DstBlock		      "Switch"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "E_NOT_OK"
+	      SrcPort		      1
+	      DstBlock		      "Switch"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      4
+	      SrcBlock		      "Switch"
+	      SrcPort		      1
+	      DstBlock		      "Signal_Out"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "Equal_ACTIVE"
+	  SID			  "146"
+	  Ports			  [1, 1]
+	  Position		  [90, 84, 175, 106]
+	  ZOrder		  422
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    34
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('=STD_ACTIVE')"
+	  }
+	  System {
+	    Name		    "Equal_ACTIVE"
+	    Location		    [1358, -8, 3294, 1088]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "147"
+	      Position		      [30, 28, 60, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "148"
+	      Ports		      [2, 1]
+	      Position		      [150, 17, 175, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "STD_ON"
+	      SID		      "149"
+	      Position		      [20, 59, 100, 81]
+	      ZOrder		      17
+	      ShowName		      off
+	      Value		      "STD_ACTIVE"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "150"
+	      Position		      [265, 48, 295, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "STD_ON"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "Equal_CLOSED"
+	  SID			  "219"
+	  Ports			  [1, 1]
+	  Position		  [295, 379, 380, 401]
+	  ZOrder		  519
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    35
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('HVIL=CLOSED')"
+	  }
+	  System {
+	    Name		    "Equal_CLOSED"
+	    Location		    [-8, 0, 1308, 784]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "220"
+	      Position		      [20, 28, 50, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "221"
+	      Ports		      [2, 1]
+	      Position		      [285, 17, 310, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "STD_ON"
+	      SID		      "222"
+	      Position		      [90, 59, 225, 81]
+	      ZOrder		      17
+	      ShowName		      off
+	      Value		      "HVIL_STATUS_CLOSED"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "223"
+	      Position		      [400, 48, 430, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "STD_ON"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "Equal_E_NOT_OK"
+	  SID			  "172"
+	  Ports			  [1, 1]
+	  Position		  [90, 254, 175, 276]
+	  ZOrder		  427
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    36
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('=E_NOT_OK')"
+	  }
+	  System {
+	    Name		    "Equal_E_NOT_OK"
+	    Location		    [-2, 0, 1314, 780]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "173"
+	      Position		      [30, 28, 60, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "174"
+	      Ports		      [2, 1]
+	      Position		      [150, 17, 175, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "STD_ON"
+	      SID		      "175"
+	      Position		      [20, 59, 100, 81]
+	      ZOrder		      17
+	      ShowName		      off
+	      Value		      "E_NOT_OK"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "176"
+	      Position		      [265, 48, 295, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "STD_ON"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "Equal_E_OK"
+	  SID			  "151"
+	  Ports			  [1, 1]
+	  Position		  [90, 189, 175, 211]
+	  ZOrder		  423
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    37
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('=E_OK')"
+	  }
+	  System {
+	    Name		    "Equal_E_OK"
+	    Location		    [1358, -8, 3294, 1088]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "152"
+	      Position		      [30, 28, 60, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "153"
+	      Ports		      [2, 1]
+	      Position		      [150, 17, 175, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "STD_ON"
+	      SID		      "154"
+	      Position		      [20, 59, 100, 81]
+	      ZOrder		      17
+	      ShowName		      off
+	      Value		      "E_OK"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "155"
+	      Position		      [265, 48, 295, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "STD_ON"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "Equal_HIGH"
+	  SID			  "469"
+	  Ports			  [1, 1]
+	  Position		  [90, 394, 175, 416]
+	  ZOrder		  525
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    38
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('=STD_HIGH')"
+	  }
+	  System {
+	    Name		    "Equal_HIGH"
+	    Location		    [1358, -8, 3294, 1088]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "474"
+	      Position		      [30, 28, 60, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "475"
+	      Ports		      [2, 1]
+	      Position		      [150, 17, 175, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "STD_ON"
+	      SID		      "476"
+	      Position		      [20, 59, 100, 81]
+	      ZOrder		      17
+	      ShowName		      off
+	      Value		      "STD_ON"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "477"
+	      Position		      [265, 48, 295, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "STD_ON"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "Equal_IDLE"
+	  SID			  "166"
+	  Ports			  [1, 1]
+	  Position		  [90, 49, 175, 71]
+	  ZOrder		  425
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    39
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('=STD_IDLE')"
+	  }
+	  System {
+	    Name		    "Equal_IDLE"
+	    Location		    [1358, -8, 3294, 1088]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "167"
+	      Position		      [30, 28, 60, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "168"
+	      Ports		      [2, 1]
+	      Position		      [150, 17, 175, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "STD_ON"
+	      SID		      "169"
+	      Position		      [20, 59, 100, 81]
+	      ZOrder		      17
+	      ShowName		      off
+	      Value		      "STD_IDLE"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "170"
+	      Position		      [265, 48, 295, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "STD_ON"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "Equal_LOW"
+	  SID			  "468"
+	  Ports			  [1, 1]
+	  Position		  [90, 359, 175, 381]
+	  ZOrder		  526
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    40
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('=STD_LOW')"
+	  }
+	  System {
+	    Name		    "Equal_LOW"
+	    Location		    [-8, 0, 1308, 784]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "470"
+	      Position		      [30, 28, 60, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "471"
+	      Ports		      [2, 1]
+	      Position		      [150, 17, 175, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "STD_ON"
+	      SID		      "472"
+	      Position		      [20, 59, 100, 81]
+	      ZOrder		      17
+	      ShowName		      off
+	      Value		      "STD_LOW"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "473"
+	      Position		      [265, 48, 295, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "STD_ON"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "Equal_NO_FAULT"
+	  SID			  "177"
+	  Ports			  [1, 1]
+	  Position		  [90, 289, 175, 311]
+	  ZOrder		  428
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    41
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('=NO_FAULT')"
+	  }
+	  System {
+	    Name		    "Equal_NO_FAULT"
+	    Location		    [1358, -8, 3294, 1088]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "178"
+	      Position		      [30, 28, 60, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "179"
+	      Ports		      [2, 1]
+	      Position		      [150, 17, 175, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "STD_ON"
+	      SID		      "180"
+	      Position		      [20, 59, 100, 81]
+	      ZOrder		      17
+	      ShowName		      off
+	      Value		      "NO_FAULT"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "181"
+	      Position		      [265, 48, 295, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "STD_ON"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "Equal_OFF"
+	  SID			  "161"
+	  Ports			  [1, 1]
+	  Position		  [90, 119, 175, 141]
+	  ZOrder		  424
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    42
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('=STD_OFF')"
+	  }
+	  System {
+	    Name		    "Equal_OFF"
+	    Location		    [1358, -8, 3294, 1088]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "162"
+	      Position		      [30, 28, 60, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "163"
+	      Ports		      [2, 1]
+	      Position		      [150, 17, 175, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "STD_ON"
+	      SID		      "164"
+	      Position		      [20, 59, 100, 81]
+	      ZOrder		      17
+	      ShowName		      off
+	      Value		      "STD_OFF"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "165"
+	      Position		      [265, 48, 295, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "STD_ON"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "Equal_ON"
+	  SID			  "156"
+	  Ports			  [1, 1]
+	  Position		  [90, 154, 175, 176]
+	  ZOrder		  421
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    43
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('=STD_ON')"
+	  }
+	  System {
+	    Name		    "Equal_ON"
+	    Location		    [1358, -8, 3294, 1088]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "157"
+	      Position		      [30, 28, 60, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "158"
+	      Ports		      [2, 1]
+	      Position		      [150, 17, 175, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "STD_ON"
+	      SID		      "159"
+	      Position		      [20, 59, 100, 81]
+	      ZOrder		      17
+	      ShowName		      off
+	      Value		      "STD_ON"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "160"
+	      Position		      [265, 48, 295, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "STD_ON"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "FCC_CHARGE_MODE"
+	  SID			  "640"
+	  Ports			  [1, 1]
+	  Position		  [525, 434, 655, 456]
+	  ZOrder		  529
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    44
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('=FCC_CHARGE_MODE')"
+	  }
+	  System {
+	    Name		    "FCC_CHARGE_MODE"
+	    Location		    [-8, -8, 1308, 776]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "641"
+	      Position		      [20, 28, 50, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "BMM_STATE_FAST_CHARGE"
+	      SID		      "642"
+	      Position		      [180, 59, 350, 81]
+	      ZOrder		      87
+	      ShowName		      off
+	      Value		      "BMM_STATE_FAST_CHARGE"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "643"
+	      Ports		      [2, 1]
+	      Position		      [485, 17, 510, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "644"
+	      Position		      [600, 48, 630, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "BMM_STATE_FAST_CHARGE"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "IDLE_ACTIVE"
+	  SID			  "12"
+	  Ports			  [1, 1]
+	  Position		  [295, 50, 410, 80]
+	  ZOrder		  8
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    45
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('IDLE - ACTIVE')\n\nport_label('input',1,'u')\n\nport_label('output',1,'Y')"
+	  }
+	  System {
+	    Name		    "IDLE_ACTIVE"
+	    Location		    [1358, -8, 3294, 1088]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "125"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "Signal_In"
+	      SID		      "315"
+	      Position		      [20, 93, 50, 107]
+	      ZOrder		      5
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "STD_ACTIVE"
+	      SID		      "316"
+	      Position		      [75, 32, 155, 58]
+	      ZOrder		      2
+	      ShowName		      off
+	      Value		      "STD_ACTIVE"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "STD_ACTIVE1"
+	      SID		      "317"
+	      Position		      [75, 142, 155, 168]
+	      ZOrder		      3
+	      ShowName		      off
+	      Value		      "STD_IDLE"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Switch
+	      Name		      "Switch"
+	      SID		      "318"
+	      Position		      [270, 20, 305, 180]
+	      ZOrder		      1
+	      ShowName		      off
+	      Criteria		      "u2 ~= 0"
+	      InputSameDT	      off
+	      SaturateOnIntegerOverflow	off
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Signal_Out"
+	      SID		      "319"
+	      Position		      [445, 93, 475, 107]
+	      ZOrder		      6
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "STD_ACTIVE"
+	      SrcPort		      1
+	      DstBlock		      "Switch"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "Signal_In"
+	      SrcPort		      1
+	      DstBlock		      "Switch"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "STD_ACTIVE1"
+	      SrcPort		      1
+	      DstBlock		      "Switch"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      4
+	      SrcBlock		      "Switch"
+	      SrcPort		      1
+	      DstBlock		      "Signal_Out"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "LOW_HIGH"
+	  SID			  "93"
+	  Ports			  [1, 1]
+	  Position		  [295, 283, 410, 307]
+	  ZOrder		  106
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    46
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('LOW - HIGH')\n\nport_label('input',1,'u')\n\nport_label('output',1,'Y')"
+	  }
+	  System {
+	    Name		    "LOW_HIGH"
+	    Location		    [1358, -8, 3294, 1088]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "125"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "Signal_In"
+	      SID		      "94"
+	      Position		      [20, 93, 50, 107]
+	      ZOrder		      5
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "STD_ACTIVE"
+	      SID		      "95"
+	      Position		      [75, 32, 155, 58]
+	      ZOrder		      2
+	      ShowName		      off
+	      Value		      "STD_HIGH"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "STD_ACTIVE1"
+	      SID		      "96"
+	      Position		      [75, 142, 155, 168]
+	      ZOrder		      3
+	      ShowName		      off
+	      Value		      "STD_LOW"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Switch
+	      Name		      "Switch"
+	      SID		      "97"
+	      Position		      [270, 20, 305, 180]
+	      ZOrder		      1
+	      ShowName		      off
+	      Criteria		      "u2 ~= 0"
+	      InputSameDT	      off
+	      SaturateOnIntegerOverflow	off
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Signal_Out"
+	      SID		      "98"
+	      Position		      [445, 93, 475, 107]
+	      ZOrder		      6
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "STD_ACTIVE"
+	      SrcPort		      1
+	      DstBlock		      "Switch"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "Signal_In"
+	      SrcPort		      1
+	      DstBlock		      "Switch"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "STD_ACTIVE1"
+	      SrcPort		      1
+	      DstBlock		      "Switch"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      4
+	      SrcBlock		      "Switch"
+	      SrcPort		      1
+	      DstBlock		      "Signal_Out"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "OBC_CHARGE_MODE"
+	  SID			  "635"
+	  Ports			  [1, 1]
+	  Position		  [525, 394, 655, 416]
+	  ZOrder		  528
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    47
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('=OBC_CHARGE_MODE')"
+	  }
+	  System {
+	    Name		    "OBC_CHARGE_MODE"
+	    Location		    [-8, 0, 1308, 784]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "636"
+	      Position		      [20, 28, 50, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "BMM_STATE_ONBOARD_CHARGE"
+	      SID		      "637"
+	      Position		      [160, 59, 350, 81]
+	      ZOrder		      87
+	      ShowName		      off
+	      Value		      "BMM_STATE_ONBOARD_CHARGE"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "638"
+	      Ports		      [2, 1]
+	      Position		      [485, 17, 510, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "=="
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "639"
+	      Position		      [600, 48, 630, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "BMM_STATE_ONBOARD_CHARGE"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "OFF_ON"
+	  SID			  "88"
+	  Ports			  [2, 1]
+	  Position		  [295, 107, 410, 143]
+	  ZOrder		  105
+	  ShowName		  off
+	  LibraryVersion	  "*1.49"
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    48
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('OFF - ON')\n\nport_label('input',1,'u')\nport_label('input',2,'Enable')\n\nport_label('output"
+	    "',1,'Y')"
+	  }
+	  System {
+	    Name		    "OFF_ON"
+	    Location		    [1358, -8, 3294, 1088]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "100"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "92"
+	      Position		      [330, 118, 360, 132]
+	      ZOrder		      93
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "Enable"
+	      SID		      "89"
+	      Position		      [50, 173, 80, 187]
+	      ZOrder		      90
+	      Port		      "2"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Logic
+	      Name		      "Logical\nOperator"
+	      SID		      "87"
+	      Ports		      [2, 1]
+	      Position		      [670, 106, 700, 319]
+	      ZOrder		      89
+	      ShowName		      off
+	      Operator		      "OR"
+	      AllPortsSameDT	      off
+	      OutDataTypeStr	      "boolean"
+	    }
+	    Block {
+	      BlockType		      Logic
+	      Name		      "Logical\nOperator1"
+	      SID		      "91"
+	      Ports		      [2, 1]
+	      Position		      [530, 92, 560, 228]
+	      ZOrder		      92
+	      ShowName		      off
+	      AllPortsSameDT	      off
+	      OutDataTypeStr	      "boolean"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "Relational\nOperator7"
+	      SID		      "81"
+	      Ports		      [2, 1]
+	      Position		      [370, 164, 400, 226]
+	      ZOrder		      84
+	      ShowName		      off
+	      Operator		      "=="
+	      InputSameDT	      off
+	      OutDataTypeStr	      "boolean"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "Relational\nOperator8"
+	      SID		      "85"
+	      Ports		      [2, 1]
+	      Position		      [370, 234, 400, 296]
+	      ZOrder		      87
+	      ShowName		      off
+	      Operator		      "=="
+	      InputSameDT	      off
+	      OutDataTypeStr	      "boolean"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "STD_OFF1"
+	      SID		      "86"
+	      Position		      [205, 269, 285, 291]
+	      ZOrder		      88
+	      ShowName		      off
+	      Value		      "STD_OFF"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "STD_ON1"
+	      SID		      "82"
+	      Position		      [205, 199, 285, 221]
+	      ZOrder		      85
+	      ShowName		      off
+	      Value		      "STD_ON"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Enable_Status"
+	      SID		      "90"
+	      Position		      [840, 208, 870, 222]
+	      ZOrder		      91
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "Logical\nOperator"
+	      SrcPort		      1
+	      DstBlock		      "Enable_Status"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "Logical\nOperator1"
+	      SrcPort		      1
+	      DstBlock		      "Logical\nOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "Logical\nOperator1"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      4
+	      SrcBlock		      "STD_ON1"
+	      SrcPort		      1
+	      DstBlock		      "Relational\nOperator7"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      5
+	      SrcBlock		      "Enable"
+	      SrcPort		      1
+	      Points		      [79, 0]
+	      Branch {
+		ZOrder			6
+		DstBlock		"Relational\nOperator7"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			7
+		Points			[0, 70]
+		DstBlock		"Relational\nOperator8"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      8
+	      SrcBlock		      "Relational\nOperator8"
+	      SrcPort		      1
+	      DstBlock		      "Logical\nOperator"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      9
+	      SrcBlock		      "STD_OFF1"
+	      SrcPort		      1
+	      DstBlock		      "Relational\nOperator8"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      10
+	      SrcBlock		      "Relational\nOperator7"
+	      SrcPort		      1
+	      DstBlock		      "Logical\nOperator1"
+	      DstPort		      2
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "OPENED_CLOSED"
+	  SID			  "478"
+	  Ports			  [1, 1]
+	  Position		  [525, 214, 640, 236]
+	  ZOrder		  527
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    49
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('OPENED_CLOSED')"
+	  }
+	  System {
+	    Name		    "OPENED_CLOSED"
+	    Location		    [1358, -8, 3294, 1088]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "479"
+	      Position		      [285, 128, 315, 142]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "CTD_MAIN_CONTACTOR_STATUS_CLOSED"
+	      SID		      "484"
+	      Position		      [285, 69, 530, 91]
+	      ZOrder		      88
+	      ShowName		      off
+	      Value		      "CTD_MAIN_CONTACTOR_STATUS_CLOSED"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "CTD_MAIN_CONTACTOR_STATUS_OPENED"
+	      SID		      "480"
+	      Position		      [285, 179, 530, 201]
+	      ZOrder		      86
+	      ShowName		      off
+	      Value		      "CTD_MAIN_CONTACTOR_STATUS_OPENED"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Switch
+	      Name		      "Switch"
+	      SID		      "483"
+	      Position		      [645, 55, 680, 215]
+	      ZOrder		      87
+	      ShowName		      off
+	      Criteria		      "u2 ~= 0"
+	      InputSameDT	      off
+	      SaturateOnIntegerOverflow	off
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "482"
+	      Position		      [810, 128, 840, 142]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      4
+	      SrcBlock		      "Switch"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      5
+	      SrcBlock		      "CTD_MAIN_CONTACTOR_STATUS_OPENED"
+	      SrcPort		      1
+	      DstBlock		      "Switch"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      6
+	      SrcBlock		      "CTD_MAIN_CONTACTOR_STATUS_CLOSED"
+	      SrcPort		      1
+	      DstBlock		      "Switch"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      7
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "Switch"
+	      DstPort		      2
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "Unequal_E_OK"
+	  SID			  "696"
+	  Ports			  [1, 1]
+	  Position		  [90, 219, 175, 241]
+	  ZOrder		  537
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    50
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('!=E_OK')"
+	  }
+	  System {
+	    Name		    "Unequal_E_OK"
+	    Location		    [-2, 0, 1314, 780]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "697"
+	      Position		      [30, 28, 60, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "698"
+	      Ports		      [2, 1]
+	      Position		      [150, 17, 175, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "~="
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "STD_ON"
+	      SID		      "699"
+	      Position		      [20, 59, 100, 81]
+	      ZOrder		      17
+	      ShowName		      off
+	      Value		      "E_OK"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "700"
+	      Position		      [265, 48, 295, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "STD_ON"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "Unqual_NO_FAULT"
+	  SID			  "182"
+	  Ports			  [1, 1]
+	  Position		  [90, 324, 175, 346]
+	  ZOrder		  429
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    51
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('!=NO_FAULT')"
+	  }
+	  System {
+	    Name		    "Unqual_NO_FAULT"
+	    Location		    [1358, -8, 3294, 1088]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "150"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "183"
+	      Position		      [30, 28, 60, 42]
+	      ZOrder		      19
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "RelationalOperator"
+	      SID		      "184"
+	      Ports		      [2, 1]
+	      Position		      [150, 17, 175, 88]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "~="
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "STD_ON"
+	      SID		      "185"
+	      Position		      [20, 59, 100, 81]
+	      ZOrder		      17
+	      ShowName		      off
+	      Value		      "NO_FAULT"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "186"
+	      Position		      [265, 48, 295, 62]
+	      ZOrder		      20
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "STD_ON"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "RelationalOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "RelationalOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Annotation {
+	  SID			  "634"
+	  Name			  "Contactor Related"
+	  Position		  [525, 20, 612, 35]
+	  InternalMargins	  [0, 0, 0, 0]
+	  FixedHeight		  off
+	  FixedWidth		  off
+	  HorizontalAlignment	  "left"
+	  VerticalAlignment	  "top"
+	  ForegroundColor	  "blue"
+	  ZOrder		  -1
+	}
+	Annotation {
+	  SID			  "633"
+	  Name			  "HVIL Related"
+	  Position		  [293, 354, 358, 369]
+	  InternalMargins	  [0, 0, 0, 0]
+	  FixedHeight		  off
+	  FixedWidth		  off
+	  HorizontalAlignment	  "left"
+	  VerticalAlignment	  "top"
+	  ForegroundColor	  "blue"
+	  ZOrder		  -2
+	}
+	Annotation {
+	  SID			  "675"
+	  Name			  "BMU Mode Related"
+	  Position		  [523, 284, 618, 299]
+	  InternalMargins	  [0, 0, 0, 0]
+	  FixedHeight		  off
+	  FixedWidth		  off
+	  HorizontalAlignment	  "left"
+	  VerticalAlignment	  "top"
+	  ForegroundColor	  "blue"
+	  ZOrder		  -1
+	}
+      }
+    }
+    Block {
+      BlockType		      SubSystem
+      Name		      "Min_Max"
+      SID		      "287"
+      Ports		      []
+      Position		      [410, 127, 710, 193]
+      ZOrder		      533
+      ShowName		      off
+      RequestExecContextInheritance off
+      Object {
+	$PropName		"MaskObject"
+	$ObjectID		52
+	$ClassName		"Simulink.Mask"
+	Display			"disp('Min_Max')"
+	IconOpaque		"off"
+      }
+      System {
+	Name			"Min_Max"
+	Location		[-8, 0, 1308, 784]
+	Open			off
+	ModelBrowserVisibility	off
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"A4"
+	PaperUnits		"centimeters"
+	TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+	TiledPageScale		1
+	ShowPageBoundaries	off
+	ZoomFactor		"100"
+	Block {
+	  BlockType		  Reference
+	  Name			  "LIMIT"
+	  SID			  "13"
+	  Ports			  [2, 1]
+	  Position		  [70, 136, 255, 194]
+	  ZOrder		  9
+	  ShowName		  off
+	  LibraryVersion	  "1.10"
+	  SourceBlock		  "Min_Max/LIMIT"
+	  SourceType		  ""
+	  ShowPortLabels	  "FromPortIcon"
+	  SystemSampleTime	  "-1"
+	  FunctionWithSeparateData off
+	  GeneratePreprocessorConditionals off
+	  ContentPreviewEnabled	  off
+	}
+	Block {
+	  BlockType		  Reference
+	  Name			  "MIN_MAX"
+	  SID			  "14"
+	  Ports			  [3, 1]
+	  Position		  [70, 219, 255, 281]
+	  ZOrder		  10
+	  ShowName		  off
+	  LibraryVersion	  "1.10"
+	  SourceBlock		  "Min_Max/MIN_MAX"
+	  SourceType		  ""
+	  ShowPortLabels	  "FromPortIcon"
+	  SystemSampleTime	  "-1"
+	  FunctionWithSeparateData off
+	  GeneratePreprocessorConditionals off
+	  ContentPreviewEnabled	  off
+	}
+	Block {
+	  BlockType		  Reference
+	  Name			  "MMASVC"
+	  SID			  "322"
+	  Ports			  [4, 9]
+	  Position		  [70, 319, 415, 631]
+	  ZOrder		  455
+	  ShowName		  off
+	  LibraryVersion	  "1.15"
+	  SourceBlock		  "MMAVC/MMASVC"
+	  SourceType		  ""
+	  ContentPreviewEnabled	  off
+	  Variable_Size		  "NUMBER_OF_CELL_TEMP_SENSORS"
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "Max_0"
+	  SID			  "199"
+	  Ports			  [1, 1]
+	  Position		  [70, 75, 180, 105]
+	  ZOrder		  434
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    53
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('Max(u,0)');\nport_label('input',1,'u');\nport_label('output',1,'Y');"
+	  }
+	  System {
+	    Name		    "Max_0"
+	    Location		    [358, 183, 1174, 721]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "100"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "200"
+	      Position		      [30, 43, 60, 57]
+	      ZOrder		      4
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "Constant"
+	      SID		      "201"
+	      Position		      [20, 92, 75, 118]
+	      ZOrder		      2
+	      ShowName		      off
+	      Value		      "0"
+	      OutDataTypeStr	      "single"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      MinMax
+	      Name		      "MinMax"
+	      SID		      "202"
+	      Ports		      [2, 1]
+	      Position		      [170, 24, 205, 131]
+	      ZOrder		      1
+	      ShowName		      off
+	      Function		      "max"
+	      Inputs		      "2"
+	      InputSameDT	      off
+	      OutDataTypeStr	      "single"
+	      SaturateOnIntegerOverflow	off
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "203"
+	      Position		      [325, 73, 355, 87]
+	      ZOrder		      5
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "MinMax"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "Constant"
+	      SrcPort		      1
+	      DstBlock		      "MinMax"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "MinMax"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "Min_0"
+	  SID			  "194"
+	  Ports			  [1, 1]
+	  Position		  [70, 20, 180, 50]
+	  ZOrder		  433
+	  ShowName		  off
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    54
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('Min(u,0)');\nport_label('input',1,'u');\nport_label('output',1,'Y');"
+	  }
+	  System {
+	    Name		    "Min_0"
+	    Location		    [1358, -8, 3294, 1088]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "100"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "195"
+	      Position		      [30, 43, 60, 57]
+	      ZOrder		      4
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Constant
+	      Name		      "Constant"
+	      SID		      "196"
+	      Position		      [20, 92, 75, 118]
+	      ZOrder		      2
+	      ShowName		      off
+	      Value		      "0"
+	      OutDataTypeStr	      "single"
+	      SampleTime	      "-1"
+	    }
+	    Block {
+	      BlockType		      MinMax
+	      Name		      "MinMax"
+	      SID		      "197"
+	      Ports		      [2, 1]
+	      Position		      [170, 24, 205, 131]
+	      ZOrder		      1
+	      ShowName		      off
+	      Inputs		      "2"
+	      InputSameDT	      off
+	      OutDataTypeStr	      "single"
+	      SaturateOnIntegerOverflow	off
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "198"
+	      Position		      [325, 73, 355, 87]
+	      ZOrder		      5
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "MinMax"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "Constant"
+	      SrcPort		      1
+	      DstBlock		      "MinMax"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      DstBlock		      "MinMax"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "OoR_Check"
+	  SID			  "677"
+	  Ports			  [3, 1]
+	  Position		  [430, 134, 615, 196]
+	  ZOrder		  456
+	  ShowName		  off
+	  TreatAsAtomicUnit	  on
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    55
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('u < L || u > U')\n"
+	    IconOpaque		    "off"
+	  }
+	  System {
+	    Name		    "OoR_Check"
+	    Location		    [-8, 0, 1308, 784]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "125"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "678"
+	      Position		      [90, 118, 120, 132]
+	      ZOrder		      -1
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "L"
+	      SID		      "679"
+	      Position		      [90, 78, 120, 92]
+	      ZOrder		      -2
+	      Port		      "2"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "U"
+	      SID		      "680"
+	      Position		      [90, 193, 120, 207]
+	      ZOrder		      -3
+	      Port		      "3"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Logic
+	      Name		      "Logical\nOperator"
+	      SID		      "686"
+	      Ports		      [2, 1]
+	      Position		      [530, 67, 560, 218]
+	      ZOrder		      3
+	      ShowName		      off
+	      Operator		      "OR"
+	      AllPortsSameDT	      off
+	      OutDataTypeStr	      "boolean"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "Relational\nOperator"
+	      SID		      "684"
+	      Ports		      [2, 1]
+	      Position		      [325, 64, 355, 146]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      ">"
+	      InputSameDT	      off
+	      OutDataTypeStr	      "boolean"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "Relational\nOperator1"
+	      SID		      "685"
+	      Ports		      [2, 1]
+	      Position		      [325, 139, 355, 221]
+	      ZOrder		      2
+	      ShowName		      off
+	      Operator		      ">"
+	      InputSameDT	      off
+	      OutDataTypeStr	      "boolean"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "683"
+	      Position		      [700, 138, 730, 152]
+	      ZOrder		      -6
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      10
+	      SrcBlock		      "U"
+	      SrcPort		      1
+	      DstBlock		      "Relational\nOperator1"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      18
+	      SrcBlock		      "Relational\nOperator"
+	      SrcPort		      1
+	      DstBlock		      "Logical\nOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      19
+	      SrcBlock		      "Relational\nOperator1"
+	      SrcPort		      1
+	      DstBlock		      "Logical\nOperator"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      13
+	      SrcBlock		      "L"
+	      SrcPort		      1
+	      DstBlock		      "Relational\nOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      14
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      Points		      [75, 0]
+	      Branch {
+		ZOrder			21
+		DstBlock		"Relational\nOperator"
+		DstPort			2
+	      }
+	      Branch {
+		ZOrder			20
+		Points			[0, 35]
+		DstBlock		"Relational\nOperator1"
+		DstPort			1
+	      }
+	    }
+	    Line {
+	      ZOrder		      22
+	      SrcBlock		      "Logical\nOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "WiR_Check"
+	  SID			  "687"
+	  Ports			  [3, 1]
+	  Position		  [430, 219, 615, 281]
+	  ZOrder		  457
+	  ShowName		  off
+	  TreatAsAtomicUnit	  on
+	  RequestExecContextInheritance	off
+	  Object {
+	    $PropName		    "MaskObject"
+	    $ObjectID		    56
+	    $ClassName		    "Simulink.Mask"
+	    Display		    "disp('L<= u <= U')\n"
+	    IconOpaque		    "off"
+	  }
+	  System {
+	    Name		    "WiR_Check"
+	    Location		    [-8, 0, 1308, 784]
+	    Open		    off
+	    ModelBrowserVisibility  off
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "125"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "u"
+	      SID		      "688"
+	      Position		      [90, 118, 120, 132]
+	      ZOrder		      -1
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "L"
+	      SID		      "689"
+	      Position		      [90, 78, 120, 92]
+	      ZOrder		      -2
+	      Port		      "2"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "U"
+	      SID		      "690"
+	      Position		      [90, 193, 120, 207]
+	      ZOrder		      -3
+	      Port		      "3"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Logic
+	      Name		      "Logical\nOperator"
+	      SID		      "691"
+	      Ports		      [2, 1]
+	      Position		      [530, 67, 560, 218]
+	      ZOrder		      3
+	      ShowName		      off
+	      AllPortsSameDT	      off
+	      OutDataTypeStr	      "boolean"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "Relational\nOperator"
+	      SID		      "692"
+	      Ports		      [2, 1]
+	      Position		      [325, 64, 355, 146]
+	      ZOrder		      1
+	      ShowName		      off
+	      Operator		      "<="
+	      InputSameDT	      off
+	      OutDataTypeStr	      "boolean"
+	    }
+	    Block {
+	      BlockType		      RelationalOperator
+	      Name		      "Relational\nOperator1"
+	      SID		      "693"
+	      Ports		      [2, 1]
+	      Position		      [325, 139, 355, 221]
+	      ZOrder		      2
+	      ShowName		      off
+	      Operator		      "<="
+	      InputSameDT	      off
+	      OutDataTypeStr	      "boolean"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "Y"
+	      SID		      "694"
+	      Position		      [700, 138, 730, 152]
+	      ZOrder		      -6
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "Logical\nOperator"
+	      SrcPort		      1
+	      DstBlock		      "Y"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "u"
+	      SrcPort		      1
+	      Points		      [75, 0]
+	      Branch {
+		ZOrder			3
+		Points			[0, 35]
+		DstBlock		"Relational\nOperator1"
+		DstPort			1
+	      }
+	      Branch {
+		ZOrder			4
+		DstBlock		"Relational\nOperator"
+		DstPort			2
+	      }
+	    }
+	    Line {
+	      ZOrder		      5
+	      SrcBlock		      "L"
+	      SrcPort		      1
+	      DstBlock		      "Relational\nOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      6
+	      SrcBlock		      "Relational\nOperator1"
+	      SrcPort		      1
+	      DstBlock		      "Logical\nOperator"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      7
+	      SrcBlock		      "Relational\nOperator"
+	      SrcPort		      1
+	      DstBlock		      "Logical\nOperator"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      8
+	      SrcBlock		      "U"
+	      SrcPort		      1
+	      DstBlock		      "Relational\nOperator1"
+	      DstPort		      2
+	    }
+	  }
+	}
+	Annotation {
+	  SID			  "320"
+	  Name			  "Notice The Data Type"
+	  Position		  [291, 36, 396, 51]
+	  InternalMargins	  [0, 0, 0, 0]
+	  FixedHeight		  off
+	  FixedWidth		  off
+	  HorizontalAlignment	  "left"
+	  VerticalAlignment	  "top"
+	  ForegroundColor	  "blue"
+	  ZOrder		  -1
+	}
+      }
+    }
+    Block {
+      BlockType		      Reference
+      Name		      "Project_Defines"
+      SID		      "226"
+      Ports		      []
+      Position		      [20, 21, 320, 90]
+      ZOrder		      521
+      ShowName		      off
+      LibraryVersion	      "1.31"
+      SourceBlock	      "Global_Data/Project_Defines"
+      SourceType	      ""
+      ShowPortLabels	      "FromPortIcon"
+      SystemSampleTime	      "-1"
+      FunctionWithSeparateData off
+      GeneratePreprocessorConditionals off
+      ContentPreviewEnabled   off
+    }
+    Block {
+      BlockType		      SubSystem
+      Name		      "Rate_Limiters"
+      SID		      "269"
+      Ports		      []
+      Position		      [410, 229, 710, 296]
+      ZOrder		      530
+      ShowName		      off
+      RequestExecContextInheritance off
+      Object {
+	$PropName		"MaskObject"
+	$ObjectID		57
+	$ClassName		"Simulink.Mask"
+	Display			"disp('Rate_Limiters')"
+	IconOpaque		"off"
+      }
+      System {
+	Name			"Rate_Limiters"
+	Location		[1358, -8, 3294, 1088]
+	Open			off
+	ModelBrowserVisibility	off
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"A4"
+	PaperUnits		"centimeters"
+	TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+	TiledPageScale		1
+	ShowPageBoundaries	off
+	ZoomFactor		"100"
+	Block {
+	  BlockType		  Reference
+	  Name			  "Rate_Limiter"
+	  SID			  "15"
+	  Ports			  [4, 1]
+	  Position		  [70, 20, 330, 180]
+	  ZOrder		  11
+	  LibraryVersion	  "1.5"
+	  SourceBlock		  "Rate_Limiter/Rate_Limiter"
+	  SourceType		  ""
+	  ShowPortLabels	  "FromPortIcon"
+	  SystemSampleTime	  "-1"
+	  FunctionWithSeparateData off
+	  GeneratePreprocessorConditionals off
+	  ContentPreviewEnabled	  off
+	}
+	Block {
+	  BlockType		  Reference
+	  Name			  "Rate_Limiter_Reset"
+	  SID			  "136"
+	  Ports			  [5, 1]
+	  Position		  [70, 215, 330, 375]
+	  ZOrder		  412
+	  LibraryVersion	  "1.4"
+	  SourceBlock		  "Rate_Limiter_Reset/Rate_Limiter_Reset"
+	  SourceType		  ""
+	  ShowPortLabels	  "FromPortIcon"
+	  SystemSampleTime	  "-1"
+	  FunctionWithSeparateData off
+	  GeneratePreprocessorConditionals off
+	  ContentPreviewEnabled	  off
+	}
+      }
+    }
+    Block {
+      BlockType		      SubSystem
+      Name		      "Signal Builder"
+      SID		      "695"
+      Tag		      "STV Subsys"
+      Ports		      [0, 1]
+      Position		      [795, 467, 985, 513]
+      ZOrder		      551
+      ShowName		      off
+      CopyFcn		      "sigbuilder_block('copy');"
+      DeleteFcn		      "sigbuilder_block('delete');"
+      LoadFcn		      "sigbuilder_block('load');"
+      ModelCloseFcn	      "sigbuilder_block('modelClose');"
+      PreSaveFcn	      "sigbuilder_block('preSave');"
+      StartFcn		      "sigbuilder_block('start');"
+      PauseFcn		      "sigbuilder_block('pause');"
+      ContinueFcn	      "sigbuilder_block('continue');"
+      StopFcn		      "sigbuilder_block('stop');"
+      NameChangeFcn	      "sigbuilder_block('namechange');"
+      ClipboardFcn	      "sigbuilder_block('clipboard');"
+      OpenFcn		      "sigbuilder_block('open',[272.25 97.5 550.5 394.5 ]);"
+      CloseFcn		      "sigbuilder_block('close');"
+      RequestExecContextInheritance off
+      MaskHideContents	      on
+      Object {
+	$PropName		"MaskObject"
+	$ObjectID		58
+	$ClassName		"Simulink.Mask"
+	Type			"Sigbuilder block"
+	Description		"Simulink:masks:SigbuilderBlock_MD"
+	Initialization		"if ~strcmp(get_param(bdroot(gcbh),'SimulationStatus'),'stopped') tuvar = sigbuilder_block('maskInit'"
+	"); end"
+	SelfModifiable		"on"
+	Display			"plot(0, 0, 100, 100,[2, 2, 32, 32, 2], [68, 8, 8, 68, 68],[32, 2], [38, 38], [32, 19, 2],[53, 60, 44], [32"
+	", 17, 17, 2],[16, 16, 31, 31]);txt = getActiveGroup(gcbh);text(2, 100, txt,'verticalAlignment', 'top');"
+	IconOpaque		"off"
+	IconRotate		"port"
+	Capabilities		"slmaskedcaps(gcbh)"
+      }
+      System {
+	Name			"Signal Builder"
+	Location		[480, 85, 980, 386]
+	Open			off
+	ModelBrowserVisibility	off
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"A4"
+	PaperUnits		"centimeters"
+	TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+	TiledPageScale		1
+	ShowPageBoundaries	off
+	ZoomFactor		"100"
+	SIDHighWatermark	"6"
+	Block {
+	  BlockType		  Demux
+	  Name			  "Demux"
+	  SID			  "695:1"
+	  Tag			  "STV Demux"
+	  Ports			  [1, 1]
+	  Position		  [150, 30, 160, 600]
+	  ZOrder		  -1
+	  Outputs		  "1"
+	}
+	Block {
+	  BlockType		  FromWorkspace
+	  Name			  "FromWs"
+	  SID			  "695:2"
+	  Tag			  "STV FromWs"
+	  Position		  [30, 300, 115, 350]
+	  ZOrder		  -2
+	  VariableName		  "tuvar"
+	  ZeroCross		  on
+	  SigBuilderData	  "DataTag0"
+	  VnvData		  "DataTag1"
+	}
+	Block {
+	  BlockType		  Outport
+	  Name			  "Signal 1"
+	  SID			  "695:3"
+	  Tag			  "STV Outport"
+	  Position		  [280, 30, 300, 40]
+	  ZOrder		  -3
+	  IconDisplay		  "Port number"
+	}
+	Line {
+	  ZOrder		  1
+	  SrcBlock		  "Demux"
+	  SrcPort		  1
+	  Points		  [50, 0; 0, -280]
+	  DstBlock		  "Signal 1"
+	  DstPort		  1
+	}
+	Line {
+	  ZOrder		  2
+	  SrcBlock		  "FromWs"
+	  SrcPort		  1
+	  Points		  [5, 0; 0, -10]
+	  DstBlock		  "Demux"
+	  DstPort		  1
+	}
+      }
+    }
+  }
+}
+MatData {
+  NumRecords		  2
+  DataRecord {
+    Tag			    DataTag0
+    Data		    "  %)30     .    N H   8    (     @         %    \"     $    !     0         %  0 %@    $   \"P    9W)I9"
+    "%-E='1I;F<              &-H86YN96QS                  !A>&5S                        8V]M;6]N                     &1"
+    "A=&%3970                   !D871A4V5T261X                :7-697)I9FEC871I;VY6:7-I8FQE '-B;V)J                     "
+    "  .    ,     8    (    !          %    \"     $    \"     0         0  ( ;VX   X   #@ @  !@    @    \"          4 "
+    "   (     0    $    !          4 !  *     0   %H   !S=&5P6       <W1E<%D      'E-:6X       !Y36%X        8V]L;W(   "
+    "   &QI;F53='EL90!L:6YE5VED=&@ ;&%B96P      &]U=$EN9&5X           .    .     8    (    !@         %    \"     $    "
+    "!     0         )    \"               #@   #@    &    \"     8         !0    @    !     0    $         \"0    @   "
+    "            X    X    !@    @    &          4    (     0    $    !          D    (            \\/\\.    .     8   "
+    " (    !@         %    \"     $    !     0         )    \"            /!_#@   $@    &    \"     8         !0    @  "
+    "  !     P    $         \"0   !@   !\"/NC9K/KJ/P                     .    ,     8    (    !          %    \"     $ "
+    "   !     0         0  $ +0    X    X    !@    @    &          4    (     0    $    !          D    (            ^#"
+    "\\.    .     8    (    !          %    \"     $    (     0         0    \"    %-I9VYA;\" Q#@   #@    &    \"     8"
+    "         !0    @    !     0    $         \"0    @           #P/PX   \"P 0  !@    @    \"          4    (     0    "
+    "$    !          4 !  +     0   #<   !C:&%N;F5L<P   'E,:6T         ;&%B96Q0;W,   !L86)E;$@      &QA8F5L4&%T8V@   X "
+    "   X    !@    @    &          4    (     0    $    !          D    (            \\#\\.    0     8    (    !@      "
+    "   %    \"     $    \"     0         )    $    )J9F9F9F;F_FIF9F9F9\\3\\.    ,     8    (    !          %    \"    "
+    " $    \"     0         0  ( 5$P   X    X    !@    @    &          4    (     0    $    !          D    (        (!"
+    " RHD .    .     8    (    !@         %    \"     $    !     0         )    \"        \" 0,*) #@   & \"   &    \"  "
+    "   (         !0    @    !     0    $         !0 $  X    !    8@   &1I<W!4:6UE        9&ES<$UO9&4       !M:6Y4:6UE "
+    "        &UA>%1I;64         869T97)&:6YA;%-T<@!S86UP;&54:6UE     'IE<F]#<F]S<P              #@   $     &    \"     "
+    "8         !0    @    !     @    $         \"0   !                       \"1 #@   #@    &    \"     8         !0   "
+    " @    !     0    $         \"0    @           #P/PX    X    !@    @    &          4    (     0    $    !          "
+    "D    (               .    .     8    (    !@         %    \"     $    !     0         )    \"            \"1 #@   "
+    "$     &    \"     0         !0    @    !    \"P    $         $     L   !%>'1R87!O;&%T90      #@   #     &    \"   "
+    "  0         !0    @    !     @    $         $  \" \"TQ   .    ,     8    (    !          %    \"     $    \"     0"
+    "         0  ( ;VX   X   \"  0  !@    @    \"          4    (     0    $    !          4 !  .     0   #@   !A8W1I=F"
+    "5$:7-P261X '1I;65286YG90      ;F%M90            !D:7-P;&%Y4F%N9V4   X    X    !@    @    &          4    (     0  "
+    "  $    !          D    (            \\#\\.    0     8    (    !@         %    \"     $    \"     0         )    $ "
+    "                      )$ .    .     8    (    !          %    \"     $    '     0         0    !P   $=R;W5P(#$ #@ "
+    "  $     &    \"     8         !0    @    !     @    $         \"0   !                       \"1 #@   #@    &    \""
+    "     8         !0    @    !     0    $         \"0    @           #P/PX    X    !@    @    &          4    (     0"
+    "    $    !          D    (               .    @     8    (    $0         !          $ ! !-0T]3 0    @   !3:6=3=6ET"
+    "90X   !(    !@    @    -          4    (    !@    $    !          8    8        W0(    !     0    $    #    #@   ,"
+    " *   &    \"     D         !0    @    !    D H   $          @   ) *     4E-      X   #P\"0  !@    @    \"         "
+    " 4    (     0    $    !          4 !  %     0    4   !-0T]3      X   \"H\"0  !@    @    1          $          0 $ "
+    "$U#3U,!    #0   $9I;&57<F%P<&5R7U\\    .    : D   8    (     0         %    \"     D    !     0         .      (  "
+    " 8    (    \"0         %    \"    - !   !     0         \"    T $   (    -    L    /    #P    4 $  + !  #0 0      "
+    "      !'<F]U<', 3F%M90!3:6=N86QS %A$871A %E$871A %-I9U-U:71E4VEG;F%L %5S97)$871A %-I9U-U:71E1W)O=7  06-T:79E4VEG;F"
+    "%L %)E<75I<F5M96YT26YF;P!4:6UE4F%N9V4 4VEG4W5I=&4 06-T:79E1W)O=7                                     &            "
+    "        \"                     P                                               ,                    !     P    (  "
+    "                  \"     @    $                    #     0               0    $    !    !0    (    \"     0       "
+    "  #     0    0          P    (    !     0    0    !     @    4    !     P                                         "
+    "     #@         .    .     8    (    !          %    \"     $    '     0         0    !P   $=R;W5P(#$ #@   #@    &"
+    "    \"     0         !0    @    !    \"     $         $     @   !3:6=N86P@,0X   !@    !@    @    &          4    ("
+    "     0    8    !          D    P                       00        !!         &$         80        \"1 #@   &     & "
+    "   \"     8         !0    @    !    !@    $         \"0   #                                  \\#\\       #P/P     "
+    "                .    2     8    (    #0         %    \"     8    !     0         &    &        -T\"     0    $    "
+    "#     0    X   !(    !@    @    -          4    (    !@    $    !          8    8        W0(    !     0    (    \""
+    "    #@   #@%   &    \"     $         !0    @    $     0    $         #@   #@    &    \"     (         !0    @    !"
+    "          $         !0 $  $    !          X   !  0  !@    @    \"          4    (     0    $    !          4 !  ) "
+    "    0   \"0   !.86UE      !81&%T80    !91&%T80    !5<V5R1&%T80      #@   #     &    \"     0         !0    @      "
+    "         $         $          .    ,     8    (    !@         %    \"                0         )          X    P  "
+    "  !@    @    &          4    (               !          D         #@   #     &    \"     8         !0    @        "
+    "       $         \"0         .    $ (   8    (     @         %    \"     $    !     0         %  0 $     $   !@   "
+    " 3F%M90               %-I9VYA;',           !!8W1I=F53:6=N86P     4F5Q=6ER96UE;G1);F9O %5S97)$871A          !4:6UE4"
+    "F%N9V4         #@   #     &    \"     0         !0    @               $         $          .    2     8    (    #0"
+    "         %    \"     4    !     0         &    %        -T\"               !          X    P    !@    @    &      "
+    "    4    (               !          D         #@   #     &    \"     0         !0    @               $         $  "
+    "        .    ,     8    (    !@         %    \"                0         )          X   !     !@    @    &        "
+    "  4    (     0    (    !          D    0                       D0 X   !H 0  !@    @    \"          4    (     0   "
+    " $    !          4 !  ,     0   #    !.86UE          !'<F]U<',       !!8W1I=F5'<F]U< !5<V5R1&%T80     .    ,     8"
+    "    (    !          %    \"                0         0          X   !(    !@    @    -          4    (    !0    $ "
+    "   !          8    4        W0(               (         #@   #@    &    \"     8         !0    @    !     0    $  "
+    "       \"0    @           #P/PX    P    !@    @    &          4    (               !          D         #@   (@   "
+    " &    \"     D         !0    @    !    6     $          @   %@      4E-      X   !(    !@    @    \"          4   "
+    " (     0    $    !          4 !  %     0    4   !-0T]3      X         "
+  }
+  DataRecord {
+    Tag			    DataTag1
+    Data		    "  %)30     .    R ,   8    (     @         %    \"     $    !     0         %  0 $0    $   #,    =F5R:6"
+    "9Y0FQK4&%T:',   !V97)I9GE\";&M(86YD;&5S '9N=DUG<DED>           86-T:79E1W)O=7        !R97%$:7-P4')C;G0      &)L:T1"
+    "I<W!-;V1E        9W)O=7!#;G0           !G<F]U<%)E<4-N=        &=R;W5P1$]/4E-I9       ;6]D96Q(              !B;&]C:"
+    "T@              &]V97)I9&53971T:6YG<P        X    P    !@    @    &          4    (               !          D    "
+    "     #@   #     &    \"     8         !0    @               $         \"0         .    ,     8    (    !@         "
+    "%    \"                0         )          X    X    !@    @    &          4    (     0    $    !          D    ("
+    "            \\#\\.    ,     8    (    !@         %    \"                0         )          X    P    !@    @    "
+    "&          4    (               !          D         #@   #@    &    \"     8         !0    @    !     0    $     "
+    "    \"0    @           #P/PX    P    !@    @    &          4    (               !          D         #@   #     & "
+    "   \"     8         !0    @               $         \"0         .    .     8    (    !@         %    \"     $    !"
+    "     0         )    \"          PDB! #@   #@    &    \"     8         !0    @    !     0    $         \"0    @    "
+    "    @$%R@0 X    P    !@    @    &          4    (               !          D         "
+  }
+}

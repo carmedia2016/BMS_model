@@ -1,0 +1,3572 @@
+Model {
+  Name			  "CRS_Test"
+  Version		  8.3
+  MdlSubVersion		  0
+  SavedCharacterEncoding  "GBK"
+  GraphicalInterface {
+    NumRootInports	    0
+    NumRootOutports	    0
+    ParameterArgumentNames  ""
+    ComputedModelVersion    "1.2804"
+    NumModelReferences	    0
+    NumTestPointedSignals   0
+  }
+  PreLoadFcn		  "%Load_System_Data;\n"
+  PostLoadFcn		  "LoadModelConfiguration;\nLoadVariables;\n"
+  SaveDefaultBlockParams  on
+  ScopeRefreshTime	  0.035000
+  OverrideScopeRefreshTime on
+  DisableAllScopes	  off
+  DataTypeOverride	  "UseLocalSettings"
+  DataTypeOverrideAppliesTo "AllNumericTypes"
+  MinMaxOverflowLogging	  "UseLocalSettings"
+  MinMaxOverflowArchiveMode "Overwrite"
+  FPTRunName		  "Run 1"
+  MaxMDLFileLineLength	  120
+  CloseFcn		  "ClearFiles;"
+  Object {
+    $PropName		    "BdWindowsInfo"
+    $ObjectID		    1
+    $ClassName		    "Simulink.BDWindowsInfo"
+    Object {
+      $PropName		      "WindowsInfo"
+      $ObjectID		      2
+      $ClassName	      "Simulink.WindowInfo"
+      IsActive		      [1]
+      Location		      [1358.0, 0.0, 1936.0, 1096.0]
+      Object {
+	$PropName		"ModelBrowserInfo"
+	$ObjectID		3
+	$ClassName		"Simulink.ModelBrowserInfo"
+	Visible			[1]
+	DockPosition		"Left"
+	Width			[50]
+	Height			[50]
+	Filter			[59]
+      }
+      Object {
+	$PropName		"ExplorerBarInfo"
+	$ObjectID		4
+	$ClassName		"Simulink.ExplorerBarInfo"
+	Visible			[1]
+      }
+      Array {
+	Type			"Simulink.EditorInfo"
+	Dimension		3
+	Object {
+	  $ObjectID		  5
+	  IsActive		  [0]
+	  ViewObjType		  "SimulinkTopLevel"
+	  LoadSaveID		  "0"
+	  Extents		  [1693.0, 915.0]
+	  ZoomFactor		  [1.5]
+	  Offset		  [-22.738095238095383, 7.7333333333332632]
+	}
+	Object {
+	  $ObjectID		  6
+	  IsActive		  [0]
+	  ViewObjType		  "SimulinkSubsys"
+	  LoadSaveID		  "19001"
+	  Extents		  [1693.0, 915.0]
+	  ZoomFactor		  [2.0]
+	  Offset		  [18.395238095238, -51.238095238095212]
+	}
+	Object {
+	  $ObjectID		  7
+	  IsActive		  [1]
+	  ViewObjType		  "SimulinkSubsys"
+	  LoadSaveID		  "19001:240"
+	  Extents		  [1693.0, 915.0]
+	  ZoomFactor		  [1.75]
+	  Offset		  [1464.0102852852833, 71.349538824537774]
+	}
+	PropName		"EditorsInfo"
+      }
+    }
+  }
+  Created		  "Sat Oct 19 23:49:44 2013"
+  Creator		  "bmadads"
+  UpdateHistory		  "UpdateHistoryNever"
+  ModifiedByFormat	  "%<Auto>"
+  LastModifiedBy	  "yongxing.liu"
+  ModifiedDateFormat	  "%<Auto>"
+  LastModifiedDate	  "Fri Jun 23 10:30:16 2017"
+  RTWModifiedTimeStamp	  420114093
+  ModelVersionFormat	  "1.%<AutoIncrement:2804>"
+  ConfigurationManager	  "none"
+  SampleTimeColors	  off
+  SampleTimeAnnotations	  off
+  LibraryLinkDisplay	  "all"
+  WideLines		  off
+  ShowLineDimensions	  off
+  ShowPortDataTypes	  off
+  ShowDesignRanges	  off
+  ShowLoopsOnError	  on
+  IgnoreBidirectionalLines off
+  ShowStorageClass	  off
+  ShowTestPointIcons	  on
+  ShowSignalResolutionIcons on
+  ShowViewerIcons	  on
+  SortedOrder		  off
+  ExecutionContextIcon	  off
+  ShowLinearizationAnnotations on
+  BlockNameDataTip	  off
+  BlockParametersDataTip  off
+  BlockDescriptionStringDataTip	off
+  ToolBar		  on
+  StatusBar		  on
+  BrowserShowLibraryLinks on
+  BrowserLookUnderMasks	  on
+  SimulationMode	  "normal"
+  PauseTimes		  "5"
+  NumberOfSteps		  1
+  SnapshotBufferSize	  10
+  SnapshotInterval	  10
+  NumberOfLastSnapshots	  0
+  LinearizationMsg	  "none"
+  Profile		  off
+  ParamWorkspaceSource	  "MATLABWorkspace"
+  AccelSystemTargetFile	  "accel.tlc"
+  AccelTemplateMakefile	  "accel_default_tmf"
+  AccelMakeCommand	  "make_rtw"
+  TryForcingSFcnDF	  off
+  Object {
+    $PropName		    "DataLoggingOverride"
+    $ObjectID		    8
+    $ClassName		    "Simulink.SimulationData.ModelLoggingInfo"
+    model_		    "CBL_Test2"
+    signals_		    []
+    overrideMode_	    [0.0]
+    Array {
+      Type		      "Cell"
+      Dimension		      0
+      PropName		      "logAsSpecifiedByModels_"
+    }
+    Array {
+      Type		      "Cell"
+      Dimension		      0
+      PropName		      "logAsSpecifiedByModelsSSIDs_"
+    }
+  }
+  RecordCoverage	  off
+  CovPath		  "/"
+  CovSaveName		  "covdata"
+  CovMetricSettings	  "dw"
+  CovNameIncrementing	  off
+  CovHtmlReporting	  on
+  CovForceBlockReductionOff on
+  CovEnableCumulative	  on
+  covSaveCumulativeToWorkspaceVar on
+  CovSaveSingleToWorkspaceVar on
+  CovCumulativeVarName	  "covCumulativeData"
+  CovCumulativeReport	  off
+  CovReportOnPause	  on
+  CovModelRefEnable	  "Off"
+  CovExternalEMLEnable	  off
+  CovSFcnEnable		  off
+  CovBoundaryAbsTol	  0.000010
+  CovBoundaryRelTol	  0.010000
+  ExtModeBatchMode	  off
+  ExtModeEnableFloating	  on
+  ExtModeTrigType	  "manual"
+  ExtModeTrigMode	  "normal"
+  ExtModeTrigPort	  "1"
+  ExtModeTrigElement	  "any"
+  ExtModeTrigDuration	  1000
+  ExtModeTrigDurationFloating "auto"
+  ExtModeTrigHoldOff	  0
+  ExtModeTrigDelay	  0
+  ExtModeTrigDirection	  "rising"
+  ExtModeTrigLevel	  0
+  ExtModeArchiveMode	  "off"
+  ExtModeAutoIncOneShot	  off
+  ExtModeIncDirWhenArm	  off
+  ExtModeAddSuffixToVar	  off
+  ExtModeWriteAllDataToWs off
+  ExtModeArmWhenConnect	  on
+  ExtModeSkipDownloadWhenConnect off
+  ExtModeLogAll		  on
+  ExtModeAutoUpdateStatusClock on
+  BufferReuse		  on
+  ShowModelReferenceBlockVersion off
+  ShowModelReferenceBlockIO off
+  Array {
+    Type		    "Handle"
+    Dimension		    1
+    Simulink.ConfigSet {
+      $ObjectID		      9
+      Version		      "1.14.2"
+      Array {
+	Type			"Handle"
+	Dimension		8
+	Simulink.SolverCC {
+	  $ObjectID		  10
+	  Version		  "1.14.2"
+	  StartTime		  "0.0"
+	  StopTime		  "5"
+	  AbsTol		  "auto"
+	  FixedStep		  "0.01"
+	  InitialStep		  "auto"
+	  MaxNumMinSteps	  "-1"
+	  MaxOrder		  5
+	  ZcThreshold		  "auto"
+	  ConsecutiveZCsStepRelTol "10*128*eps"
+	  MaxConsecutiveZCs	  "1000"
+	  ExtrapolationOrder	  4
+	  NumberNewtonIterations  1
+	  MaxStep		  "auto"
+	  MinStep		  "auto"
+	  MaxConsecutiveMinStep	  "1"
+	  RelTol		  "1e-3"
+	  SolverMode		  "Auto"
+	  EnableConcurrentExecution off
+	  ConcurrentTasks	  off
+	  Solver		  "FixedStepDiscrete"
+	  SolverName		  "FixedStepDiscrete"
+	  SolverJacobianMethodControl "auto"
+	  ShapePreserveControl	  "DisableAll"
+	  ZeroCrossControl	  "UseLocalSettings"
+	  ZeroCrossAlgorithm	  "Nonadaptive"
+	  AlgebraicLoopSolver	  "TrustRegion"
+	  SolverResetMethod	  "Fast"
+	  PositivePriorityOrder	  off
+	  AutoInsertRateTranBlk	  off
+	  SampleTimeConstraint	  "Unconstrained"
+	  InsertRTBMode		  "Whenever possible"
+	}
+	Simulink.DataIOCC {
+	  $ObjectID		  11
+	  Version		  "1.14.2"
+	  Decimation		  "1"
+	  ExternalInput		  "[t, u]"
+	  FinalStateName	  "xFinal"
+	  InitialState		  "xInitial"
+	  LimitDataPoints	  off
+	  MaxDataPoints		  "1000"
+	  LoadExternalInput	  off
+	  LoadInitialState	  off
+	  SaveFinalState	  off
+	  SaveCompleteFinalSimState off
+	  SaveFormat		  "Structure"
+	  SignalLoggingSaveFormat "ModelDataLogs"
+	  SaveOutput		  on
+	  SaveState		  off
+	  SignalLogging		  on
+	  DSMLogging		  on
+	  InspectSignalLogs	  off
+	  VisualizeSimOutput	  on
+	  SaveTime		  on
+	  ReturnWorkspaceOutputs  off
+	  StateSaveName		  "xout"
+	  TimeSaveName		  "tout"
+	  OutputSaveName	  "yout"
+	  SignalLoggingName	  "logsout"
+	  DSMLoggingName	  "dsmout"
+	  OutputOption		  "RefineOutputTimes"
+	  OutputTimes		  "[]"
+	  ReturnWorkspaceOutputsName "out"
+	  Refine		  "1"
+	}
+	Simulink.OptimizationCC {
+	  $ObjectID		  12
+	  Version		  "1.14.2"
+	  BlockReduction	  on
+	  BooleanDataType	  on
+	  ConditionallyExecuteInputs on
+	  InlineParams		  on
+	  UseIntDivNetSlope	  off
+	  UseFloatMulNetSlope	  off
+	  DefaultUnderspecifiedDataType	"single"
+	  UseSpecifiedMinMax	  on
+	  InlineInvariantSignals  off
+	  OptimizeBlockIOStorage  on
+	  BufferReuse		  on
+	  EnhancedBackFolding	  off
+	  CachingGlobalReferences off
+	  GlobalBufferReuse	  on
+	  StrengthReduction	  off
+	  ExpressionFolding	  on
+	  BooleansAsBitfields	  on
+	  BitfieldContainerType	  "uchar_T"
+	  EnableMemcpy		  on
+	  MemcpyThreshold	  64
+	  PassReuseOutputArgsAs	  "Individual arguments"
+	  ExpressionDepthLimit	  128
+	  FoldNonRolledExpr	  on
+	  LocalBlockOutputs	  on
+	  RollThreshold		  5
+	  SystemCodeInlineAuto	  off
+	  StateBitsets		  on
+	  DataBitsets		  on
+	  ActiveStateOutputEnumStorageType "Native Integer"
+	  UseTempVars		  off
+	  ZeroExternalMemoryAtStartup off
+	  ZeroInternalMemoryAtStartup off
+	  InitFltsAndDblsToZero	  on
+	  NoFixptDivByZeroProtection off
+	  EfficientFloat2IntCast  off
+	  EfficientMapNaN2IntZero on
+	  OptimizeModelRefInitCode off
+	  LifeSpan		  "1"
+	  MaxStackSize		  "Inherit from target"
+	  BufferReusableBoundary  on
+	  SimCompilerOptimization "Off"
+	  AccelVerboseBuild	  off
+	  ParallelExecutionInRapidAccelerator on
+	}
+	Simulink.DebuggingCC {
+	  $ObjectID		  13
+	  Version		  "1.14.2"
+	  RTPrefix		  "error"
+	  ConsistencyChecking	  "none"
+	  ArrayBoundsChecking	  "none"
+	  SignalInfNanChecking	  "none"
+	  SignalRangeChecking	  "none"
+	  ReadBeforeWriteMsg	  "UseLocalSettings"
+	  WriteAfterWriteMsg	  "UseLocalSettings"
+	  WriteAfterReadMsg	  "UseLocalSettings"
+	  AlgebraicLoopMsg	  "warning"
+	  ArtificialAlgebraicLoopMsg "warning"
+	  SaveWithDisabledLinksMsg "warning"
+	  SaveWithParameterizedLinksMsg	"warning"
+	  CheckSSInitialOutputMsg on
+	  UnderspecifiedInitializationDetection	"Classic"
+	  MergeDetectMultiDrivingBlocksExec "none"
+	  CheckExecutionContextPreStartOutputMsg off
+	  CheckExecutionContextRuntimeOutputMsg	off
+	  SignalResolutionControl "UseLocalSettings"
+	  BlockPriorityViolationMsg "warning"
+	  MinStepSizeMsg	  "warning"
+	  TimeAdjustmentMsg	  "none"
+	  MaxConsecutiveZCsMsg	  "error"
+	  MaskedZcDiagnostic	  "warning"
+	  IgnoredZcDiagnostic	  "warning"
+	  SolverPrmCheckMsg	  "warning"
+	  InheritedTsInSrcMsg	  "none"
+	  DiscreteInheritContinuousMsg "warning"
+	  MultiTaskDSMMsg	  "error"
+	  MultiTaskCondExecSysMsg "error"
+	  MultiTaskRateTransMsg	  "error"
+	  SingleTaskRateTransMsg  "none"
+	  TasksWithSamePriorityMsg "warning"
+	  SigSpecEnsureSampleTimeMsg "warning"
+	  CheckMatrixSingularityMsg "none"
+	  IntegerOverflowMsg	  "error"
+	  Int32ToFloatConvMsg	  "warning"
+	  ParameterDowncastMsg	  "error"
+	  ParameterOverflowMsg	  "error"
+	  ParameterUnderflowMsg	  "error"
+	  ParameterPrecisionLossMsg "warning"
+	  ParameterTunabilityLossMsg "warning"
+	  FixptConstUnderflowMsg  "error"
+	  FixptConstOverflowMsg	  "error"
+	  FixptConstPrecisionLossMsg "warning"
+	  UnderSpecifiedDataTypeMsg "none"
+	  UnnecessaryDatatypeConvMsg "none"
+	  VectorMatrixConversionMsg "none"
+	  InvalidFcnCallConnMsg	  "error"
+	  FcnCallInpInsideContextMsg "EnableAllAsWarning"
+	  SignalLabelMismatchMsg  "none"
+	  UnconnectedInputMsg	  "error"
+	  UnconnectedOutputMsg	  "error"
+	  UnconnectedLineMsg	  "error"
+	  SFcnCompatibilityMsg	  "none"
+	  FrameProcessingCompatibilityMsg "warning"
+	  UniqueDataStoreMsg	  "none"
+	  BusObjectLabelMismatch  "warning"
+	  RootOutportRequireBusObject "warning"
+	  AssertControl		  "UseLocalSettings"
+	  EnableOverflowDetection off
+	  ModelReferenceIOMsg	  "none"
+	  ModelReferenceMultiInstanceNormalModeStructChecksumCheck "error"
+	  ModelReferenceVersionMismatchMessage "none"
+	  ModelReferenceIOMismatchMessage "none"
+	  ModelReferenceCSMismatchMessage "none"
+	  UnknownTsInhSupMsg	  "warning"
+	  ModelReferenceDataLoggingMessage "warning"
+	  ModelReferenceSymbolNameMessage "warning"
+	  ModelReferenceExtraNoncontSigs "error"
+	  StateNameClashWarn	  "warning"
+	  SimStateInterfaceChecksumMismatchMsg "warning"
+	  SimStateOlderReleaseMsg "error"
+	  InitInArrayFormatMsg	  "warning"
+	  StrictBusMsg		  "ErrorLevel1"
+	  BusNameAdapt		  "WarnAndRepair"
+	  NonBusSignalsTreatedAsBus "none"
+	  LoggingUnavailableSignals "error"
+	  BlockIODiagnostic	  "none"
+	  SFUnusedDataAndEventsDiag "error"
+	  SFUnexpectedBacktrackingDiag "warning"
+	  SFInvalidInputDataAccessInChartInitDiag "warning"
+	  SFNoUnconditionalDefaultTransitionDiag "none"
+	  SFTransitionOutsideNaturalParentDiag "warning"
+	  SFUnconditionalTransitionShadowingDiag "error"
+	  SFUndirectedBroadcastEventsDiag "warning"
+	  SFTransitionActionBeforeConditionDiag	"error"
+	}
+	Simulink.HardwareCC {
+	  $ObjectID		  14
+	  Version		  "1.14.2"
+	  ProdBitPerChar	  8
+	  ProdBitPerShort	  16
+	  ProdBitPerInt		  32
+	  ProdBitPerLong	  32
+	  ProdBitPerLongLong	  64
+	  ProdBitPerFloat	  32
+	  ProdBitPerDouble	  64
+	  ProdBitPerPointer	  32
+	  ProdLargestAtomicInteger "Char"
+	  ProdLargestAtomicFloat  "Float"
+	  ProdIntDivRoundTo	  "Undefined"
+	  ProdEndianess		  "LittleEndian"
+	  ProdWordSize		  32
+	  ProdShiftRightIntArith  on
+	  ProdLongLongMode	  off
+	  ProdHWDeviceType	  "Infineon->TriCore"
+	  TargetBitPerChar	  8
+	  TargetBitPerShort	  16
+	  TargetBitPerInt	  32
+	  TargetBitPerLong	  32
+	  TargetBitPerLongLong	  64
+	  TargetBitPerFloat	  32
+	  TargetBitPerDouble	  64
+	  TargetBitPerPointer	  32
+	  TargetLargestAtomicInteger "Char"
+	  TargetLargestAtomicFloat "None"
+	  TargetShiftRightIntArith on
+	  TargetLongLongMode	  off
+	  TargetIntDivRoundTo	  "Undefined"
+	  TargetEndianess	  "Unspecified"
+	  TargetWordSize	  32
+	  TargetTypeEmulationWarnSuppressLevel 0
+	  TargetPreprocMaxBitsSint 32
+	  TargetPreprocMaxBitsUint 32
+	  TargetHWDeviceType	  "Specified"
+	  TargetUnknown		  off
+	  ProdEqTarget		  on
+	}
+	Simulink.ModelReferenceCC {
+	  $ObjectID		  15
+	  Version		  "1.14.2"
+	  UpdateModelReferenceTargets "IfOutOfDateOrStructuralChange"
+	  CheckModelReferenceTargetMessage "error"
+	  EnableParallelModelReferenceBuilds off
+	  ParallelModelReferenceErrorOnInvalidPool on
+	  ParallelModelReferenceMATLABWorkerInit "None"
+	  ModelReferenceNumInstancesAllowed "Multi"
+	  PropagateVarSize	  "Infer from blocks in model"
+	  ModelReferencePassRootInputsByReference off
+	  ModelReferenceMinAlgLoopOccurrences off
+	  PropagateSignalLabelsOutOfModel off
+	  SupportModelReferenceSimTargetCustomCode off
+	}
+	Simulink.SFSimCC {
+	  $ObjectID		  16
+	  Version		  "1.14.2"
+	  SFSimEnableDebug	  on
+	  SFSimOverflowDetection  on
+	  SFSimEcho		  on
+	  SimBlas		  on
+	  SimCtrlC		  on
+	  SimExtrinsic		  on
+	  SimIntegrity		  on
+	  SimUseLocalCustomCode	  off
+	  SimParseCustomCode	  on
+	  SimBuildMode		  "sf_incremental_build"
+	  SimGenImportedTypeDefs  off
+	}
+	Simulink.RTWCC {
+	  $BackupClass		  "Simulink.RTWCC"
+	  $ObjectID		  17
+	  Version		  "1.14.2"
+	  SystemTargetFile	  "ert.tlc"
+	  TLCOptions		  ""
+	  GenCodeOnly		  on
+	  MakeCommand		  "make_rtw"
+	  GenerateMakefile	  on
+	  PackageGeneratedCodeAndArtifacts off
+	  PackageName		  ""
+	  TemplateMakefile	  "ert_default_tmf"
+	  PostCodeGenCommand	  ""
+	  Description		  "Embedded Coder"
+	  GenerateReport	  on
+	  SaveLog		  off
+	  RTWVerbose		  on
+	  RetainRTWFile		  off
+	  ProfileTLC		  off
+	  TLCDebug		  off
+	  TLCCoverage		  off
+	  TLCAssert		  off
+	  ProcessScriptMode	  "Default"
+	  ConfigurationMode	  "Optimized"
+	  ProcessScript		  "ert_make_rtw_hook"
+	  ConfigurationScript	  ""
+	  ConfigAtBuild		  off
+	  RTWUseLocalCustomCode	  off
+	  RTWUseSimCustomCode	  off
+	  CustomSourceCode	  ""
+	  CustomHeaderCode	  ""
+	  CustomInclude		  ""
+	  CustomSource		  ""
+	  CustomLibrary		  ""
+	  CustomInitializer	  ""
+	  CustomTerminator	  ""
+	  Toolchain		  "Automatically locate an installed toolchain"
+	  BuildConfiguration	  "Faster Builds"
+	  IncludeHyperlinkInReport off
+	  LaunchReport		  on
+	  PortableWordSizes	  on
+	  CreateSILPILBlock	  "None"
+	  CodeExecutionProfiling  off
+	  CodeExecutionProfileVariable "executionProfile"
+	  CodeProfilingSaveOptions "SummaryOnly"
+	  CodeProfilingInstrumentation off
+	  SILDebugging		  off
+	  TargetLang		  "C"
+	  IncludeBusHierarchyInRTWFileBlockHierarchyMap	off
+	  IncludeERTFirstTime	  off
+	  GenerateTraceInfo	  off
+	  GenerateTraceReport	  off
+	  GenerateTraceReportSl	  off
+	  GenerateTraceReportSf	  off
+	  GenerateTraceReportEml  off
+	  GenerateCodeInfo	  off
+	  GenerateWebview	  off
+	  GenerateCodeMetricsReport on
+	  GenerateCodeReplacementReport	off
+	  RTWCompilerOptimization "Off"
+	  Array {
+	    Type		    "Cell"
+	    Dimension		    8
+	    Cell		    "RAM efficiency"
+	    Cell		    "Execution efficiency"
+	    Cell		    "ROM efficiency"
+	    Cell		    "Safety precaution"
+	    Cell		    "Polyspace"
+	    Cell		    "MISRA-C:2004 guidelines"
+	    Cell		    "Traceability"
+	    Cell		    "Debugging"
+	    PropName		    "ObjectivePriorities"
+	  }
+	  RTWCustomCompilerOptimizations ""
+	  CheckMdlBeforeBuild	  "Off"
+	  CustomRebuildMode	  "OnUpdate"
+	  DataInitializer	  ""
+	  SharedConstantsCachingThreshold 1024
+	  Array {
+	    Type		    "Handle"
+	    Dimension		    2
+	    Simulink.CodeAppCC {
+	      $ObjectID		      18
+	      Version		      "1.14.2"
+	      Array {
+		Type			"Cell"
+		Dimension		3
+		Cell			"ShowEliminatedStatement"
+		Cell			"ForceParamTrailComments"
+		Cell			"OperatorAnnotations"
+		PropName		"DisabledProps"
+	      }
+	      ForceParamTrailComments off
+	      GenerateComments	      off
+	      CommentStyle	      "Auto"
+	      IgnoreCustomStorageClasses off
+	      IgnoreTestpoints	      off
+	      IncHierarchyInIds	      off
+	      MaxIdLength	      128
+	      PreserveName	      off
+	      PreserveNameWithParent  off
+	      ShowEliminatedStatement off
+	      OperatorAnnotations     off
+	      IncAutoGenComments      off
+	      SimulinkDataObjDesc     off
+	      SFDataObjDesc	      off
+	      MATLABFcnDesc	      off
+	      IncDataTypeInIds	      off
+	      MangleLength	      1
+	      CustomSymbolStrGlobalVar "$R$N$M"
+	      CustomSymbolStrType     "$N$R$M_T"
+	      CustomSymbolStrField    "$N$M"
+	      CustomSymbolStrFcn      "$N$M$F"
+	      CustomSymbolStrFcnArg   "$I$N$M"
+	      CustomSymbolStrBlkIO    "$N$M"
+	      CustomSymbolStrTmpVar   "$N$M"
+	      CustomSymbolStrMacro    "$N$M"
+	      CustomSymbolStrUtil     "$N$C_CRS"
+	      DefineNamingRule	      "None"
+	      ParamNamingRule	      "None"
+	      SignalNamingRule	      "None"
+	      InsertBlockDesc	      off
+	      InsertPolySpaceComments off
+	      SimulinkBlockComments   off
+	      MATLABSourceComments    off
+	      EnableCustomComments    off
+	      InternalIdentifier      "Shortened"
+	      InlinedPrmAccess	      "Literals"
+	      ReqsInCode	      off
+	      UseSimReservedNames     off
+	    }
+	    Simulink.ERTTargetCC {
+	      $BackupClass	      "Simulink.TargetCC"
+	      $ObjectID		      19
+	      Version		      "1.14.2"
+	      TargetFcnLib	      "ansi_tfl_table_tmw.mat"
+	      TargetLibSuffix	      ""
+	      TargetPreCompLibLocation ""
+	      GenFloatMathFcnCalls    "NOT IN USE"
+	      TargetLangStandard      "C99 (ISO)"
+	      CodeReplacementLibrary  "None"
+	      UtilityFuncGeneration   "Auto"
+	      ERTMultiwordTypeDef     "System defined"
+	      ERTMultiwordLength      256
+	      MultiwordLength	      2048
+	      GenerateFullHeader      on
+	      GenerateSampleERTMain   off
+	      GenerateTestInterfaces  off
+	      ModelReferenceCompliant on
+	      ParMdlRefBuildCompliant on
+	      CompOptLevelCompliant   on
+	      ConcurrentExecutionCompliant on
+	      IncludeMdlTerminateFcn  off
+	      GeneratePreprocessorConditionals "Use local settings"
+	      CombineOutputUpdateFcns on
+	      CombineSignalStateStructs	off
+	      SuppressErrorStatus     on
+	      ERTFirstTimeCompliant   on
+	      IncludeFileDelimiter    "Auto"
+	      ERTCustomFileBanners    on
+	      SupportAbsoluteTime     on
+	      LogVarNameModifier      "rt_"
+	      MatFileLogging	      off
+	      MultiInstanceERTCode    off
+	      CodeInterfacePackaging  "Nonreusable function"
+	      SupportNonFinite	      on
+	      SupportComplex	      on
+	      PurelyIntegerCode	      off
+	      SupportContinuousTime   off
+	      SupportNonInlinedSFcns  off
+	      SupportVariableSizeSignals off
+	      EnableShiftOperators    on
+	      ParenthesesLevel	      "Nominal"
+	      MATLABClassNameForMDSCustomization "Simulink.SoftwareTarget.ERTCustomization"
+	      ModelStepFunctionPrototypeControlCompliant on
+	      CPPClassGenCompliant    on
+	      AutosarCompliant	      off
+	      GRTInterface	      off
+	      GenerateAllocFcn	      off
+	      GenerateASAP2	      on
+	      ExtMode		      off
+	      ExtModeTransport	      0
+	      ExtModeStaticAlloc      off
+	      ExtModeStaticAllocSize  1000000
+	      ExtModeTesting	      off
+	      ExtModeMexFile	      "ext_comm"
+	      ExtModeIntrfLevel	      "Level1"
+	      InlinedParameterPlacement	"NonHierarchical"
+	      TargetOS		      "BareBoardExample"
+	      MultiInstanceErrorCode  "Error"
+	      RateGroupingCode	      on
+	      RootIOFormat	      "Individual arguments"
+	      RTWCAPISignals	      off
+	      RTWCAPIParams	      off
+	      RTWCAPIStates	      off
+	      RTWCAPIRootIO	      off
+	      ERTSrcFileBannerTemplate "ert_code_template.cgt"
+	      ERTHdrFileBannerTemplate "ert_code_template.cgt"
+	      ERTDataSrcFileTemplate  "ert_code_template.cgt"
+	      ERTDataHdrFileTemplate  "ert_code_template.cgt"
+	      ERTCustomFileTemplate   "example_file_process.tlc"
+	      EnableDataOwnership     off
+	      SignalDisplayLevel      10
+	      ParamTuneLevel	      10
+	      GlobalDataDefinition    "Auto"
+	      DataDefinitionFile      "global.c"
+	      GlobalDataReference     "Auto"
+	      ERTFilePackagingFormat  "Modular"
+	      DataReferenceFile	      "global.h"
+	      PreserveExpressionOrder on
+	      PreserveIfCondition     on
+	      ConvertIfToSwitch	      off
+	      PreserveExternInFcnDecls on
+	      SuppressUnreachableDefaultCases off
+	      IndentStyle	      "K&R"
+	      IndentSize	      "2"
+	      EnableUserReplacementTypes off
+	      Array {
+		Type			"Struct"
+		Dimension		1
+		MATStruct {
+		  double		  ""
+		  single		  ""
+		  int32			  ""
+		  int16			  ""
+		  int8			  ""
+		  uint32		  ""
+		  uint16		  ""
+		  uint8			  ""
+		  boolean		  ""
+		  int			  ""
+		  uint			  ""
+		  char			  ""
+		}
+		PropName		"ReplacementTypes"
+	      }
+	      MemSecPackage	      "bms"
+	      MemSecDataConstants     "CON_unspecified"
+	      MemSecDataIO	      "VAR_unspecified"
+	      MemSecDataInternal      "VAR_unspecified"
+	      MemSecDataParameters    "CAL_unspecified"
+	      MemSecFuncInitTerm      "App_Sec_Code"
+	      MemSecFuncExecute	      "App_Sec_Code"
+	      MemSecFuncSharedUtil    "App_Sec_Code"
+	    }
+	    PropName		    "Components"
+	  }
+	}
+	PropName		"Components"
+      }
+      Name		      "Configuration"
+      CurrentDlgPage	      "Solver"
+      ConfigPrmDlgPosition     [ 143, 64, 1223, 704 ] 
+    }
+    PropName		    "ConfigurationSets"
+  }
+  Simulink.ConfigSet {
+    $PropName		    "ActiveConfigurationSet"
+    $ObjectID		    9
+  }
+  Object {
+    $PropName		    "DataTransfer"
+    $ObjectID		    20
+    $ClassName		    "Simulink.GlobalDataTransfer"
+    DefaultTransitionBetweenSyncTasks "Ensure deterministic transfer (maximum delay)"
+    DefaultTransitionBetweenAsyncTasks "Ensure data integrity only"
+    DefaultTransitionBetweenContTasks "Ensure deterministic transfer (minimum delay)"
+    DefaultExtrapolationMethodBetweenContTasks "None"
+    AutoInsertRateTranBlk   [0]
+  }
+  ExplicitPartitioning	  off
+  WSDataSource		  "MAT-File"
+  BlockDefaults {
+    ForegroundColor	    "black"
+    BackgroundColor	    "white"
+    DropShadow		    off
+    NamePlacement	    "normal"
+    FontName		    "Helvetica"
+    FontSize		    10
+    FontWeight		    "normal"
+    FontAngle		    "normal"
+    ShowName		    on
+    BlockRotation	    0
+    BlockMirror		    off
+  }
+  AnnotationDefaults {
+    HorizontalAlignment	    "center"
+    VerticalAlignment	    "middle"
+    ForegroundColor	    "black"
+    BackgroundColor	    "white"
+    DropShadow		    off
+    FontName		    "Helvetica"
+    FontSize		    10
+    FontWeight		    "normal"
+    FontAngle		    "normal"
+    UseDisplayTextAsClickCallback off
+  }
+  LineDefaults {
+    FontName		    "Helvetica"
+    FontSize		    9
+    FontWeight		    "normal"
+    FontAngle		    "normal"
+  }
+  MaskDefaults {
+    SelfModifiable	    "off"
+    IconFrame		    "on"
+    IconOpaque		    "on"
+    RunInitForIconRedraw    "off"
+    IconRotate		    "none"
+    PortRotate		    "default"
+    IconUnits		    "autoscale"
+  }
+  MaskParameterDefaults {
+    Evaluate		    "on"
+    Tunable		    "on"
+    NeverSave		    "off"
+    Internal		    "off"
+    ReadOnly		    "off"
+    Enabled		    "on"
+    Visible		    "on"
+    ToolTip		    "on"
+  }
+  BlockParameterDefaults {
+    Block {
+      BlockType		      BusCreator
+      Inputs		      "4"
+      DisplayOption	      "none"
+      OutDataTypeStr	      "Inherit: auto"
+      NonVirtualBus	      off
+    }
+    Block {
+      BlockType		      BusSelector
+      OutputSignals	      "signal1,signal2,signal3"
+      OutputAsBus	      off
+    }
+    Block {
+      BlockType		      Constant
+      Value		      "1"
+      VectorParams1D	      on
+      SamplingMode	      "Sample based"
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: Inherit from 'Constant value'"
+      LockScale		      off
+      SampleTime	      "inf"
+      FramePeriod	      "inf"
+      PreserveConstantTs      off
+    }
+    Block {
+      BlockType		      DataTypeConversion
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: Inherit via back propagation"
+      LockScale		      off
+      ConvertRealWorld	      "Real World Value (RWV)"
+      RndMeth		      "Zero"
+      SaturateOnIntegerOverflow	on
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      Demux
+      Outputs		      "4"
+      DisplayOption	      "none"
+      BusSelectionMode	      off
+    }
+    Block {
+      BlockType		      FromWorkspace
+      VariableName	      "simulink_input"
+      OutDataTypeStr	      "Inherit: auto"
+      SampleTime	      "-1"
+      Interpolate	      on
+      ZeroCross		      off
+      OutputAfterFinalValue   "Extrapolation"
+    }
+    Block {
+      BlockType		      Inport
+      Port		      "1"
+      OutputFunctionCall      off
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: auto"
+      LockScale		      off
+      BusOutputAsStruct	      off
+      PortDimensions	      "-1"
+      VarSizeSig	      "Inherit"
+      SampleTime	      "-1"
+      SignalType	      "auto"
+      SamplingMode	      "auto"
+      LatchByDelayingOutsideSignal off
+      LatchInputForFeedbackSignals off
+      Interpolate	      on
+    }
+    Block {
+      BlockType		      Logic
+      Operator		      "AND"
+      Inputs		      "2"
+      IconShape		      "rectangular"
+      AllPortsSameDT	      on
+      OutDataTypeStr	      "Inherit: Logical (see Configuration Parameters: Optimization)"
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      Outport
+      Port		      "1"
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: auto"
+      LockScale		      off
+      BusOutputAsStruct	      off
+      PortDimensions	      "-1"
+      VarSizeSig	      "Inherit"
+      SampleTime	      "-1"
+      SignalType	      "auto"
+      SamplingMode	      "auto"
+      SourceOfInitialOutputValue "Dialog"
+      OutputWhenDisabled      "held"
+      InitialOutput	      "[]"
+    }
+    Block {
+      BlockType		      RelationalOperator
+      Operator		      ">="
+      InputSameDT	      on
+      OutDataTypeStr	      "Inherit: Logical (see Configuration Parameters: Optimization)"
+      ZeroCross		      on
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      Scope
+      ModelBased	      off
+      TickLabels	      "OneTimeTick"
+      ZoomMode		      "on"
+      Grid		      "on"
+      TimeRange		      "auto"
+      YMin		      "-5"
+      YMax		      "5"
+      SaveToWorkspace	      off
+      SaveName		      "ScopeData"
+      DataFormat	      "Array"
+      LimitDataPoints	      on
+      MaxDataPoints	      "5000"
+      Decimation	      "1"
+      SampleInput	      off
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      SubSystem
+      ShowPortLabels	      "FromPortIcon"
+      Permissions	      "ReadWrite"
+      PermitHierarchicalResolution "All"
+      TreatAsAtomicUnit	      off
+      MinAlgLoopOccurrences   off
+      PropExecContextOutsideSubsystem off
+      CheckFcnCallInpInsideContextMsg off
+      SystemSampleTime	      "-1"
+      RTWSystemCode	      "Auto"
+      RTWFcnNameOpts	      "Auto"
+      RTWFileNameOpts	      "Auto"
+      FunctionInterfaceSpec   "void_void"
+      FunctionWithSeparateData off
+      RTWMemSecFuncInitTerm   "Inherit from model"
+      RTWMemSecFuncExecute    "Inherit from model"
+      RTWMemSecDataConstants  "Inherit from model"
+      RTWMemSecDataInternal   "Inherit from model"
+      RTWMemSecDataParameters "Inherit from model"
+      SimViewingDevice	      off
+      DataTypeOverride	      "UseLocalSettings"
+      DataTypeOverrideAppliesTo	"AllNumericTypes"
+      MinMaxOverflowLogging   "UseLocalSettings"
+      Opaque		      off
+      MaskHideContents	      off
+      SFBlockType	      "NONE"
+      Variant		      off
+      GeneratePreprocessorConditionals off
+      ContentPreviewEnabled   off
+    }
+    Block {
+      BlockType		      Switch
+      Criteria		      "u2 >= Threshold"
+      Threshold		      "0"
+      InputSameDT	      on
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: Inherit via internal rule"
+      LockScale		      off
+      RndMeth		      "Floor"
+      SaturateOnIntegerOverflow	on
+      ZeroCross		      on
+      SampleTime	      "-1"
+      AllowDiffInputSizes     off
+    }
+    Block {
+      BlockType		      Terminator
+    }
+    Block {
+      BlockType		      TriggerPort
+      TriggerType	      "rising"
+      StatesWhenEnabling      "inherit"
+      PropagateVarSize	      "During execution"
+      ShowOutputPort	      off
+      OutputDataType	      "auto"
+      SampleTimeType	      "triggered"
+      SampleTime	      "1"
+      ZeroCross		      on
+      PortDimensions	      "-1"
+      TriggerSignalSampleTime "-1"
+      OutMin		      "[]"
+      OutMax		      "[]"
+      OutDataTypeStr	      "Inherit: auto"
+      Interpolate	      on
+    }
+  }
+  System {
+    Name		    "CRS_Test"
+    Location		    [1358, 0, 3294, 1096]
+    Open		    on
+    ModelBrowserVisibility  on
+    ModelBrowserWidth	    240
+    ScreenColor		    "white"
+    PaperOrientation	    "landscape"
+    PaperPositionMode	    "auto"
+    PaperType		    "usletter"
+    PaperUnits		    "inches"
+    TiledPaperMargins	    [0.500000, 0.500000, 0.500000, 0.500000]
+    TiledPageScale	    1
+    ShowPageBoundaries	    off
+    ZoomFactor		    "150"
+    ReportName		    "simulink-default.rpt"
+    SIDHighWatermark	    "19005"
+    Block {
+      BlockType		      BusSelector
+      Name		      "Bus_Selector1"
+      SID		      "18844"
+      Ports		      [1, 5]
+      Position		      [205, 166, 215, 504]
+      ZOrder		      172
+      ShowName		      off
+      OutputSignals	      "FC_APP_CRS.FC_APP_CRS,CVT_BUS.GbVCR_AirbagCrashStatus_flg,CVT_BUS.GbVCR_CANCRSMessageValid_"
+      "flg,CRS_IN.GcCRS_HSDInputVoltage_V,CRS_IN.GbCRS_HSDInputVoltageValid_flg"
+      Port {
+	PortNumber		1
+	Name			"<FC_APP_CRS>"
+	RTWStorageClass		"Auto"
+	DataLoggingNameMode	"SignalName"
+      }
+      Port {
+	PortNumber		2
+	Name			"<GbVCR_AirbagCrashStatus_flg>"
+	RTWStorageClass		"Auto"
+	DataLoggingNameMode	"SignalName"
+      }
+      Port {
+	PortNumber		3
+	Name			"<GbVCR_CANCRSMessageValid_flg>"
+	RTWStorageClass		"Auto"
+	DataLoggingNameMode	"SignalName"
+      }
+      Port {
+	PortNumber		4
+	Name			"<GcCRS_HSDInputVoltage_V>"
+	RTWStorageClass		"Auto"
+	DataLoggingNameMode	"SignalName"
+      }
+      Port {
+	PortNumber		5
+	Name			"<GbCRS_HSDInputVoltageValid_flg>"
+	RTWStorageClass		"Auto"
+	DataLoggingNameMode	"SignalName"
+      }
+    }
+    Block {
+      BlockType		      SubSystem
+      Name		      "CRS"
+      SID		      "19001"
+      Ports		      [5, 3]
+      Position		      [390, 172, 780, 498]
+      ZOrder		      1723
+      AncestorBlock	      "CRS/CRS"
+      LibraryVersion	      "*1.22"
+      RTWFcnNameOpts	      "Use subsystem name"
+      RTWFileNameOpts	      "Use subsystem name"
+      RequestExecContextInheritance off
+      System {
+	Name			"CRS"
+	Location		[1358, 0, 3294, 1096]
+	Open			on
+	ModelBrowserVisibility	on
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"A4"
+	PaperUnits		"centimeters"
+	TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+	TiledPageScale		1
+	ShowPageBoundaries	off
+	ZoomFactor		"200"
+	SIDHighWatermark	"318"
+	SIDPrevWatermark	"315"
+	Block {
+	  BlockType		  Inport
+	  Name			  "FC_APP_CRS"
+	  SID			  "19001:233"
+	  Position		  [485, 20, 515, 35]
+	  ZOrder		  1632
+	  BlockRotation		  270
+	  BlockMirror		  on
+	  IconDisplay		  "Port number"
+	}
+	Block {
+	  BlockType		  Inport
+	  Name			  "LbCRS_VCRAirbagCrashStatus_flg"
+	  SID			  "19001:234"
+	  Position		  [160, 103, 190, 117]
+	  ZOrder		  1674
+	  Port			  "2"
+	  IconDisplay		  "Port number"
+	}
+	Block {
+	  BlockType		  Inport
+	  Name			  "LbCRS_VCRCANCRSMessageValid_flg"
+	  SID			  "19001:235"
+	  Position		  [160, 168, 190, 182]
+	  ZOrder		  1675
+	  Port			  "3"
+	  IconDisplay		  "Port number"
+	}
+	Block {
+	  BlockType		  Inport
+	  Name			  "LcCRS_HSDInputVoltage_V"
+	  SID			  "19001:304"
+	  Position		  [160, 233, 190, 247]
+	  ZOrder		  1712
+	  Port			  "4"
+	  IconDisplay		  "Port number"
+	}
+	Block {
+	  BlockType		  Inport
+	  Name			  "LbCRS_HSDInputVoltageValid_flg"
+	  SID			  "19001:305"
+	  Position		  [160, 298, 190, 312]
+	  ZOrder		  1713
+	  Port			  "5"
+	  IconDisplay		  "Port number"
+	}
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "CRS_RunB"
+	  SID			  "19001:236"
+	  Ports			  [4, 3, 0, 1]
+	  Position		  [305, 74, 695, 341]
+	  ZOrder		  1631
+	  RTWSystemCode		  "Nonreusable function"
+	  RTWFcnNameOpts	  "Use subsystem name"
+	  RTWFcnName		  "CBL"
+	  RTWFileNameOpts	  "Use subsystem name"
+	  RTWFileName		  "CBL_RunD"
+	  FunctionWithSeparateData on
+	  RTWMemSecFuncInitTerm	  "App_Sec_Code"
+	  RTWMemSecFuncExecute	  "App_Sec_Code"
+	  RTWMemSecDataConstants  "CON_unspecified"
+	  RTWMemSecDataInternal	  "VAR_unspecified"
+	  RTWMemSecDataParameters "CAL_unspecified"
+	  RequestExecContextInheritance	off
+	  System {
+	    Name		    "CRS_RunB"
+	    Location		    [1358, 0, 3294, 1096]
+	    Open		    off
+	    ModelBrowserVisibility  on
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "A4"
+	    PaperUnits		    "centimeters"
+	    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "300"
+	    Block {
+	      BlockType		      Inport
+	      Name		      "LbCRS_VCRAirbagCrashStatus_flg"
+	      SID		      "19001:237"
+	      Position		      [490, 143, 520, 157]
+	      ZOrder		      1672
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "LbCRS_VCRCANCRSMessageValid_flg"
+	      SID		      "19001:238"
+	      Position		      [490, 203, 520, 217]
+	      ZOrder		      1673
+	      Port		      "2"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "LcCRS_HSDInputVoltage_V"
+	      SID		      "19001:302"
+	      Position		      [490, 263, 520, 277]
+	      ZOrder		      1707
+	      Port		      "3"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Inport
+	      Name		      "LbCRS_HSDInputVoltageValid_flg"
+	      SID		      "19001:303"
+	      Position		      [490, 323, 520, 337]
+	      ZOrder		      1708
+	      Port		      "4"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      TriggerPort
+	      Name		      "FC_APP_CRS"
+	      SID		      "19001:239"
+	      Ports		      []
+	      Position		      [630, 60, 650, 80]
+	      ZOrder		      -2
+	      TriggerType	      "function-call"
+	      StatesWhenEnabling      "held"
+	    }
+	    Block {
+	      BlockType		      SubSystem
+	      Name		      "CRS_MIL"
+	      SID		      "19001:240"
+	      Ports		      [4, 3]
+	      Position		      [615, 124, 960, 356]
+	      ZOrder		      -18
+	      TreatAsAtomicUnit	      on
+	      RequestExecContextInheritance off
+	      System {
+		Name			"CRS_MIL"
+		Location		[1358, 0, 3294, 1096]
+		Open			on
+		ModelBrowserVisibility	on
+		ModelBrowserWidth	200
+		ScreenColor		"white"
+		PaperOrientation	"landscape"
+		PaperPositionMode	"auto"
+		PaperType		"A4"
+		PaperUnits		"centimeters"
+		TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+		TiledPageScale		1
+		ShowPageBoundaries	off
+		ZoomFactor		"175"
+		Block {
+		  BlockType		  Inport
+		  Name			  "LbCRS_VCRAirbagCrashStatus_flg"
+		  SID			  "19001:241"
+		  Position		  [1670, 333, 1700, 347]
+		  ZOrder		  1670
+		  BackgroundColor	  "green"
+		  IconDisplay		  "Port number"
+		  Port {
+		    PortNumber		    1
+		    Name		    "LbCRS_VCRAirbagCrashStatus_flg"
+		    PropagatedSignals	    "GbVCR_AirbagCrashStatus_flg"
+		    MustResolveToSignalObject on
+		    RTWStorageClass	    "Auto"
+		    DataLoggingNameMode	    "SignalName"
+		  }
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "LbCRS_VCRCANCRSMessageValid_flg"
+		  SID			  "19001:242"
+		  Position		  [1680, 568, 1710, 582]
+		  ZOrder		  1671
+		  BackgroundColor	  "green"
+		  Port			  "2"
+		  IconDisplay		  "Port number"
+		  Port {
+		    PortNumber		    1
+		    Name		    "LbCRS_VCRCANCRSMessageValid_flg"
+		    PropagatedSignals	    "GbVCR_CANCRSMessageValid_flg"
+		    MustResolveToSignalObject on
+		    RTWStorageClass	    "Auto"
+		    DataLoggingNameMode	    "SignalName"
+		  }
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "LcCRS_HSDInputVoltage_V"
+		  SID			  "19001:300"
+		  Position		  [1670, 293, 1700, 307]
+		  ZOrder		  1705
+		  BackgroundColor	  "green"
+		  Port			  "3"
+		  IconDisplay		  "Port number"
+		  Port {
+		    PortNumber		    1
+		    Name		    "LcCRS_HSDInputVoltage_V"
+		    PropagatedSignals	    "GcCRS_HSDInputVoltage_V"
+		    MustResolveToSignalObject on
+		    RTWStorageClass	    "Auto"
+		    DataLoggingNameMode	    "SignalName"
+		  }
+		}
+		Block {
+		  BlockType		  Inport
+		  Name			  "LbCRS_HSDInputVoltageValid_flg"
+		  SID			  "19001:301"
+		  Position		  [1670, 253, 1700, 267]
+		  ZOrder		  1706
+		  BackgroundColor	  "green"
+		  Port			  "4"
+		  IconDisplay		  "Port number"
+		  Port {
+		    PortNumber		    1
+		    Name		    "LbCRS_HSDInputVoltageValid_flg"
+		    PropagatedSignals	    "GbCRS_HSDInputVoltageValid_flg"
+		    MustResolveToSignalObject on
+		    RTWStorageClass	    "Auto"
+		    DataLoggingNameMode	    "SignalName"
+		  }
+		}
+		Block {
+		  BlockType		  SubSystem
+		  Name			  "Determine_CrashDetected"
+		  SID			  "19001:243"
+		  Ports			  [4, 1]
+		  Position		  [1890, 242, 2205, 398]
+		  ZOrder		  1704
+		  RequestExecContextInheritance	off
+		  System {
+		    Name		    "Determine_CrashDetected"
+		    Location		    [1358, 0, 3294, 1096]
+		    Open		    off
+		    ModelBrowserVisibility  on
+		    ModelBrowserWidth	    200
+		    ScreenColor		    "white"
+		    PaperOrientation	    "landscape"
+		    PaperPositionMode	    "auto"
+		    PaperType		    "A4"
+		    PaperUnits		    "centimeters"
+		    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+		    TiledPageScale	    1
+		    ShowPageBoundaries	    off
+		    ZoomFactor		    "150"
+		    Block {
+		    BlockType		    Inport
+		    Name		    "LbCRS_HSDInputVoltageValid_flg"
+		    SID			    "19001:310"
+		    Position		    [95, 603, 125, 617]
+		    ZOrder		    1713
+		    BackgroundColor	    "green"
+		    IconDisplay		    "Port number"
+		    }
+		    Block {
+		    BlockType		    Inport
+		    Name		    "LcCRS_HSDInputVoltage_V"
+		    SID			    "19001:309"
+		    Position		    [95, 653, 125, 667]
+		    ZOrder		    1712
+		    BackgroundColor	    "green"
+		    Port		    "2"
+		    IconDisplay		    "Port number"
+		    }
+		    Block {
+		    BlockType		    Inport
+		    Name		    "LbCRS_VCRAirbagCrashStatus_flg"
+		    SID			    "19001:244"
+		    Position		    [95, 803, 125, 817]
+		    ZOrder		    1703
+		    BackgroundColor	    "green"
+		    Port		    "3"
+		    IconDisplay		    "Port number"
+		    }
+		    Block {
+		    BlockType		    Inport
+		    Name		    "GeCRS_CrsCrashInvalid_Fault"
+		    SID			    "19001:294"
+		    Position		    [95, 743, 125, 757]
+		    ZOrder		    1709
+		    BackgroundColor	    "green"
+		    Port		    "4"
+		    IconDisplay		    "Port number"
+		    }
+		    Block {
+		    BlockType		    Constant
+		    Name		    "CRS_CRASH_DETECTED_FAULT"
+		    SID			    "19001:245"
+		    Position		    [585, 562, 805, 588]
+		    ZOrder		    1693
+		    ShowName		    off
+		    Value		    "CRS_CRASH_DETECTED_FAULT"
+		    }
+		    Block {
+		    BlockType		    Constant
+		    Name		    "CbCRS_CrsCrashDetectedTestEnable_flg\n"
+		    SID			    "19001:246"
+		    Position		    [585, 631, 805, 659]
+		    ZOrder		    1694
+		    BackgroundColor	    "lightBlue"
+		    ShowName		    off
+		    Value		    "CbCRS_CrsCrashDetectedTestEnable_flg"
+		    }
+		    Block {
+		    BlockType		    Constant
+		    Name		    "CcCRS_CrsCrashDetectedFIC_n"
+		    SID			    "19001:247"
+		    Position		    [585, 771, 805, 799]
+		    ZOrder		    1698
+		    BackgroundColor	    "lightBlue"
+		    ShowName		    off
+		    Value		    "CcCRS_CrsCrashDetectedFIC_n"
+		    }
+		    Block {
+		    BlockType		    Constant
+		    Name		    "CcCRS_CrsCrashDetectedPIC_n"
+		    SID			    "19001:248"
+		    Position		    [585, 841, 805, 869]
+		    ZOrder		    1699
+		    BackgroundColor	    "lightBlue"
+		    ShowName		    off
+		    Value		    "CcCRS_CrsCrashDetectedPIC_n"
+		    }
+		    Block {
+		    BlockType		    Constant
+		    Name		    "Constant"
+		    SID			    "19001:312"
+		    Position		    [20, 692, 205, 718]
+		    ZOrder		    1715
+		    BackgroundColor	    "lightBlue"
+		    ShowName		    off
+		    Value		    "CcCRS_HSDInputVoltageLow_V"
+		    }
+		    Block {
+		    BlockType		    DataTypeConversion
+		    Name		    "Data Type Conversion"
+		    SID			    "19001:249"
+		    Position		    [1175, 798, 1230, 812]
+		    ZOrder		    1705
+		    ShowName		    off
+		    OutDataTypeStr	    "uint16"
+		    RndMeth		    "Floor"
+		    SaturateOnIntegerOverflow off
+		    Port {
+		    PortNumber		    1
+		    Name		    "GeCRS_CrsCrashDetected_Fault"
+		    MustResolveToSignalObject on
+		    RTWStorageClass	    "Auto"
+		    DataLoggingNameMode	    "SignalName"
+		    }
+		    }
+		    Block {
+		    BlockType		    Reference
+		    Name		    "Equal_ACTIVE"
+		    SID			    "19001:291"
+		    Ports		    [1, 1]
+		    Position		    [195, 799, 280, 821]
+		    ZOrder		    1708
+		    ShowName		    off
+		    LibraryVersion	    "1.197"
+		    SourceBlock		    "BMS_Library_Models/Logical_Equations/Equal_ACTIVE"
+		    SourceType		    ""
+		    ShowPortLabels	    "FromPortIcon"
+		    SystemSampleTime	    "-1"
+		    FunctionWithSeparateData off
+		    GeneratePreprocessorConditionals off
+		    ContentPreviewEnabled   off
+		    }
+		    Block {
+		    BlockType		    Reference
+		    Name		    "Equal_E_OK"
+		    SID			    "19001:311"
+		    Ports		    [1, 1]
+		    Position		    [210, 599, 295, 621]
+		    ZOrder		    1714
+		    ShowName		    off
+		    LibraryVersion	    "1.197"
+		    SourceBlock		    "BMS_Library_Models/Logical_Equations/Equal_E_OK"
+		    SourceType		    ""
+		    ShowPortLabels	    "FromPortIcon"
+		    SystemSampleTime	    "-1"
+		    FunctionWithSeparateData off
+		    GeneratePreprocessorConditionals off
+		    ContentPreviewEnabled   off
+		    }
+		    Block {
+		    BlockType		    Reference
+		    Name		    "Equal_NO_FAULT"
+		    SID			    "19001:295"
+		    Ports		    [1, 1]
+		    Position		    [195, 739, 280, 761]
+		    ZOrder		    1710
+		    ShowName		    off
+		    LibraryVersion	    "1.197"
+		    SourceBlock		    "BMS_Library_Models/Logical_Equations/Equal_NO_FAULT"
+		    SourceType		    ""
+		    ShowPortLabels	    "FromPortIcon"
+		    SystemSampleTime	    "-1"
+		    FunctionWithSeparateData off
+		    GeneratePreprocessorConditionals off
+		    ContentPreviewEnabled   off
+		    }
+		    Block {
+		    BlockType		    Reference
+		    Name		    "Equal_ON1"
+		    SID			    "19001:251"
+		    Ports		    [1, 1]
+		    Position		    [830, 634, 915, 656]
+		    ZOrder		    1696
+		    ShowName		    off
+		    LibraryVersion	    "1.197"
+		    SourceBlock		    "BMS_Library_Models/Logical_Equations/Equal_ON"
+		    SourceType		    ""
+		    ShowPortLabels	    "FromPortIcon"
+		    SystemSampleTime	    "-1"
+		    FunctionWithSeparateData off
+		    GeneratePreprocessorConditionals off
+		    ContentPreviewEnabled   off
+		    }
+		    Block {
+		    BlockType		    Reference
+		    Name		    "FDC_Handler"
+		    SID			    "19001:252"
+		    Ports		    [5, 2]
+		    Position		    [945, 540, 1155, 890]
+		    ZOrder		    1706
+		    ShowName		    off
+		    LibraryVersion	    "1.3"
+		    SourceBlock		    "FDC_Handler/FDC_Handler"
+		    SourceType		    "SubSystem"
+		    ContentPreviewEnabled   off
+		    Port {
+		    PortNumber		    1
+		    Name		    "LcCRS_CrsCrashDetectedFDC_n"
+		    PropagatedSignals	    "FDCCount"
+		    MustResolveToSignalObject on
+		    RTWStorageClass	    "Auto"
+		    DataLoggingNameMode	    "SignalName"
+		    }
+		    }
+		    Block {
+		    BlockType		    Logic
+		    Name		    "Logical\nOperator"
+		    SID			    "19001:296"
+		    Ports		    [2, 1]
+		    Position		    [345, 720, 375, 840]
+		    ZOrder		    1711
+		    ShowName		    off
+		    AllPortsSameDT	    off
+		    OutDataTypeStr	    "boolean"
+		    Port {
+		    PortNumber		    1
+		    Name		    "LbCRS_CrashMsgStatusTestFail_flg"
+		    MustResolveToSignalObject on
+		    RTWStorageClass	    "Auto"
+		    DataLoggingNameMode	    "SignalName"
+		    }
+		    }
+		    Block {
+		    BlockType		    Logic
+		    Name		    "Logical\nOperator1"
+		    SID			    "19001:314"
+		    Ports		    [2, 1]
+		    Position		    [345, 574, 375, 721]
+		    ZOrder		    1717
+		    ShowName		    off
+		    AllPortsSameDT	    off
+		    OutDataTypeStr	    "boolean"
+		    Port {
+		    PortNumber		    1
+		    Name		    "LbCRS_CrashHSDInputTestFail_flg"
+		    MustResolveToSignalObject on
+		    RTWStorageClass	    "Auto"
+		    DataLoggingNameMode	    "SignalName"
+		    }
+		    }
+		    Block {
+		    BlockType		    Logic
+		    Name		    "Logical\nOperator2"
+		    SID			    "19001:315"
+		    Ports		    [2, 1]
+		    Position		    [540, 583, 565, 847]
+		    ZOrder		    1718
+		    ShowName		    off
+		    Operator		    "OR"
+		    AllPortsSameDT	    off
+		    OutDataTypeStr	    "boolean"
+		    Port {
+		    PortNumber		    1
+		    Name		    "LbCRS_CrsCrashDetectedTestFail_flg"
+		    MustResolveToSignalObject on
+		    RTWStorageClass	    "Auto"
+		    DataLoggingNameMode	    "SignalName"
+		    }
+		    }
+		    Block {
+		    BlockType		    RelationalOperator
+		    Name		    "Relational\nOperator"
+		    SID			    "19001:313"
+		    Ports		    [2, 1]
+		    Position		    [265, 639, 295, 726]
+		    ZOrder		    1716
+		    ShowName		    off
+		    Operator		    "<"
+		    InputSameDT		    off
+		    OutDataTypeStr	    "boolean"
+		    }
+		    Block {
+		    BlockType		    Terminator
+		    Name		    "Terminator"
+		    SID			    "19001:253"
+		    Position		    [1355, 620, 1375, 640]
+		    ZOrder		    1707
+		    ShowName		    off
+		    }
+		    Block {
+		    BlockType		    Outport
+		    Name		    "GeCRS_CrsCrashDetected_Fault"
+		    SID			    "19001:254"
+		    Position		    [1425, 798, 1455, 812]
+		    ZOrder		    1702
+		    BackgroundColor	    "orange"
+		    IconDisplay		    "Port number"
+		    }
+		    Line {
+		    ZOrder		    1
+		    SrcBlock		    "CbCRS_CrsCrashDetectedTestEnable_flg\n"
+		    SrcPort		    1
+		    DstBlock		    "Equal_ON1"
+		    DstPort		    1
+		    }
+		    Line {
+		    ZOrder		    2
+		    SrcBlock		    "CRS_CRASH_DETECTED_FAULT"
+		    SrcPort		    1
+		    DstBlock		    "FDC_Handler"
+		    DstPort		    1
+		    }
+		    Line {
+		    ZOrder		    3
+		    SrcBlock		    "CcCRS_CrsCrashDetectedFIC_n"
+		    SrcPort		    1
+		    DstBlock		    "FDC_Handler"
+		    DstPort		    4
+		    }
+		    Line {
+		    ZOrder		    4
+		    SrcBlock		    "CcCRS_CrsCrashDetectedPIC_n"
+		    SrcPort		    1
+		    DstBlock		    "FDC_Handler"
+		    DstPort		    5
+		    }
+		    Line {
+		    ZOrder		    5
+		    SrcBlock		    "LbCRS_VCRAirbagCrashStatus_flg"
+		    SrcPort		    1
+		    DstBlock		    "Equal_ACTIVE"
+		    DstPort		    1
+		    }
+		    Line {
+		    ZOrder		    6
+		    SrcBlock		    "FDC_Handler"
+		    SrcPort		    2
+		    DstBlock		    "Data Type Conversion"
+		    DstPort		    1
+		    }
+		    Line {
+		    Name		    "LcCRS_CrsCrashDetectedFDC_n"
+		    ZOrder		    7
+		    Labels		    [-1, 0]
+		    SrcBlock		    "FDC_Handler"
+		    SrcPort		    1
+		    DstBlock		    "Terminator"
+		    DstPort		    1
+		    }
+		    Line {
+		    Name		    "GeCRS_CrsCrashDetected_Fault"
+		    ZOrder		    8
+		    Labels		    [1, 1]
+		    SrcBlock		    "Data Type Conversion"
+		    SrcPort		    1
+		    DstBlock		    "GeCRS_CrsCrashDetected_Fault"
+		    DstPort		    1
+		    }
+		    Line {
+		    ZOrder		    9
+		    SrcBlock		    "GeCRS_CrsCrashInvalid_Fault"
+		    SrcPort		    1
+		    DstBlock		    "Equal_NO_FAULT"
+		    DstPort		    1
+		    }
+		    Line {
+		    ZOrder		    10
+		    SrcBlock		    "Equal_ON1"
+		    SrcPort		    1
+		    DstBlock		    "FDC_Handler"
+		    DstPort		    2
+		    }
+		    Line {
+		    ZOrder		    11
+		    SrcBlock		    "LbCRS_HSDInputVoltageValid_flg"
+		    SrcPort		    1
+		    DstBlock		    "Equal_E_OK"
+		    DstPort		    1
+		    }
+		    Line {
+		    ZOrder		    12
+		    SrcBlock		    "LcCRS_HSDInputVoltage_V"
+		    SrcPort		    1
+		    DstBlock		    "Relational\nOperator"
+		    DstPort		    1
+		    }
+		    Line {
+		    ZOrder		    13
+		    SrcBlock		    "Constant"
+		    SrcPort		    1
+		    DstBlock		    "Relational\nOperator"
+		    DstPort		    2
+		    }
+		    Line {
+		    ZOrder		    14
+		    SrcBlock		    "Equal_E_OK"
+		    SrcPort		    1
+		    DstBlock		    "Logical\nOperator1"
+		    DstPort		    1
+		    }
+		    Line {
+		    ZOrder		    15
+		    SrcBlock		    "Relational\nOperator"
+		    SrcPort		    1
+		    DstBlock		    "Logical\nOperator1"
+		    DstPort		    2
+		    }
+		    Line {
+		    ZOrder		    16
+		    SrcBlock		    "Equal_NO_FAULT"
+		    SrcPort		    1
+		    DstBlock		    "Logical\nOperator"
+		    DstPort		    1
+		    }
+		    Line {
+		    ZOrder		    17
+		    SrcBlock		    "Equal_ACTIVE"
+		    SrcPort		    1
+		    DstBlock		    "Logical\nOperator"
+		    DstPort		    2
+		    }
+		    Line {
+		    Name		    "LbCRS_CrashHSDInputTestFail_flg"
+		    ZOrder		    18
+		    Labels		    [0, 0]
+		    SrcBlock		    "Logical\nOperator1"
+		    SrcPort		    1
+		    DstBlock		    "Logical\nOperator2"
+		    DstPort		    1
+		    }
+		    Line {
+		    Name		    "LbCRS_CrashMsgStatusTestFail_flg"
+		    ZOrder		    19
+		    Labels		    [0, 0]
+		    SrcBlock		    "Logical\nOperator"
+		    SrcPort		    1
+		    DstBlock		    "Logical\nOperator2"
+		    DstPort		    2
+		    }
+		    Line {
+		    Name		    "LbCRS_CrsCrashDetectedTestFail_flg"
+		    ZOrder		    20
+		    Labels		    [0, 0]
+		    SrcBlock		    "Logical\nOperator2"
+		    SrcPort		    1
+		    DstBlock		    "FDC_Handler"
+		    DstPort		    3
+		    }
+		  }
+		}
+		Block {
+		  BlockType		  SubSystem
+		  Name			  "Determine_CrashMsgValid"
+		  SID			  "19001:255"
+		  Ports			  [1, 1]
+		  Position		  [1885, 497, 2205, 653]
+		  ZOrder		  1703
+		  RequestExecContextInheritance	off
+		  System {
+		    Name		    "Determine_CrashMsgValid"
+		    Location		    [-8, 0, 1370, 744]
+		    Open		    off
+		    ModelBrowserVisibility  on
+		    ModelBrowserWidth	    200
+		    ScreenColor		    "white"
+		    PaperOrientation	    "landscape"
+		    PaperPositionMode	    "auto"
+		    PaperType		    "A4"
+		    PaperUnits		    "centimeters"
+		    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+		    TiledPageScale	    1
+		    ShowPageBoundaries	    off
+		    ZoomFactor		    "150"
+		    Block {
+		    BlockType		    Inport
+		    Name		    "LbCRS_VCRCANCRSMessageValid_flg"
+		    SID			    "19001:256"
+		    Position		    [65, 338, 95, 352]
+		    ZOrder		    1699
+		    BackgroundColor	    "green"
+		    IconDisplay		    "Port number"
+		    }
+		    Block {
+		    BlockType		    Constant
+		    Name		    "CRS_CRASH_SIGNAL_INVALID_FAULT"
+		    SID			    "19001:257"
+		    Position		    [65, 242, 285, 268]
+		    ZOrder		    1685
+		    ShowName		    off
+		    Value		    "CRS_CRASH_SIGNAL_INVALID_FAULT"
+		    }
+		    Block {
+		    BlockType		    Constant
+		    Name		    "CbCRS_CrsCrashInvalidTestEnable_flg"
+		    SID			    "19001:258"
+		    Position		    [65, 286, 285, 314]
+		    ZOrder		    1684
+		    BackgroundColor	    "lightBlue"
+		    ShowName		    off
+		    Value		    "CbCRS_CrsCrashInvalidTestEnable_flg"
+		    }
+		    Block {
+		    BlockType		    Constant
+		    Name		    "CcCRS_CrsCrashInvalidFIC_n"
+		    SID			    "19001:259"
+		    Position		    [65, 376, 285, 404]
+		    ZOrder		    1688
+		    BackgroundColor	    "lightBlue"
+		    ShowName		    off
+		    Value		    "CcCRS_CrsCrashInvalidFIC_n"
+		    }
+		    Block {
+		    BlockType		    Constant
+		    Name		    "CcCRS_CrsCrashInvalidPIC_n"
+		    SID			    "19001:260"
+		    Position		    [65, 421, 285, 449]
+		    ZOrder		    1689
+		    BackgroundColor	    "lightBlue"
+		    ShowName		    off
+		    Value		    "CcCRS_CrsCrashInvalidPIC_n"
+		    }
+		    Block {
+		    BlockType		    DataTypeConversion
+		    Name		    "Data Type Conversion"
+		    SID			    "19001:261"
+		    Position		    [655, 393, 710, 407]
+		    ZOrder		    1706
+		    ShowName		    off
+		    OutDataTypeStr	    "uint16"
+		    RndMeth		    "Floor"
+		    SaturateOnIntegerOverflow off
+		    Port {
+		    PortNumber		    1
+		    Name		    "GeCRS_CrsCrashInvalid_Fault"
+		    MustResolveToSignalObject on
+		    RTWStorageClass	    "Auto"
+		    DataLoggingNameMode	    "SignalName"
+		    }
+		    }
+		    Block {
+		    BlockType		    Reference
+		    Name		    "Equal_E_NOT_OK"
+		    SID			    "19001:262"
+		    Ports		    [1, 1]
+		    Position		    [135, 334, 220, 356]
+		    ZOrder		    1686
+		    ShowName		    off
+		    LibraryVersion	    "1.197"
+		    SourceBlock		    "BMS_Library_Models/Logical_Equations/Equal_E_NOT_OK"
+		    SourceType		    ""
+		    ShowPortLabels	    "FromPortIcon"
+		    SystemSampleTime	    "-1"
+		    FunctionWithSeparateData off
+		    GeneratePreprocessorConditionals off
+		    ContentPreviewEnabled   off
+		    Port {
+		    PortNumber		    1
+		    Name		    "LbCRS_CrsCrashInvalidTestFail_flg"
+		    MustResolveToSignalObject on
+		    RTWStorageClass	    "Auto"
+		    DataLoggingNameMode	    "SignalName"
+		    }
+		    }
+		    Block {
+		    BlockType		    Reference
+		    Name		    "Equal_ON"
+		    SID			    "19001:263"
+		    Ports		    [1, 1]
+		    Position		    [310, 289, 395, 311]
+		    ZOrder		    1695
+		    ShowName		    off
+		    LibraryVersion	    "1.197"
+		    SourceBlock		    "BMS_Library_Models/Logical_Equations/Equal_ON"
+		    SourceType		    ""
+		    ShowPortLabels	    "FromPortIcon"
+		    SystemSampleTime	    "-1"
+		    FunctionWithSeparateData off
+		    GeneratePreprocessorConditionals off
+		    ContentPreviewEnabled   off
+		    }
+		    Block {
+		    BlockType		    Reference
+		    Name		    "FDC_Handler"
+		    SID			    "19001:264"
+		    Ports		    [5, 2]
+		    Position		    [415, 233, 640, 457]
+		    ZOrder		    1707
+		    ShowName		    off
+		    LibraryVersion	    "1.3"
+		    SourceBlock		    "FDC_Handler/FDC_Handler"
+		    SourceType		    "SubSystem"
+		    ContentPreviewEnabled   off
+		    Port {
+		    PortNumber		    1
+		    Name		    "LcCRS_CrsCrashInvalidFDC_n"
+		    PropagatedSignals	    "FDCCount"
+		    MustResolveToSignalObject on
+		    RTWStorageClass	    "Auto"
+		    DataLoggingNameMode	    "SignalName"
+		    }
+		    }
+		    Block {
+		    BlockType		    Terminator
+		    Name		    "Terminator"
+		    SID			    "19001:265"
+		    Position		    [860, 280, 880, 300]
+		    ZOrder		    1708
+		    ShowName		    off
+		    }
+		    Block {
+		    BlockType		    Outport
+		    Name		    "GeCRS_CrsCrashInvalid_Fault"
+		    SID			    "19001:266"
+		    Position		    [855, 393, 885, 407]
+		    ZOrder		    1698
+		    BackgroundColor	    "orange"
+		    IconDisplay		    "Port number"
+		    }
+		    Line {
+		    ZOrder		    1
+		    SrcBlock		    "Equal_ON"
+		    SrcPort		    1
+		    DstBlock		    "FDC_Handler"
+		    DstPort		    2
+		    }
+		    Line {
+		    ZOrder		    2
+		    SrcBlock		    "CbCRS_CrsCrashInvalidTestEnable_flg"
+		    SrcPort		    1
+		    DstBlock		    "Equal_ON"
+		    DstPort		    1
+		    }
+		    Line {
+		    ZOrder		    3
+		    SrcBlock		    "CcCRS_CrsCrashInvalidFIC_n"
+		    SrcPort		    1
+		    DstBlock		    "FDC_Handler"
+		    DstPort		    4
+		    }
+		    Line {
+		    ZOrder		    4
+		    SrcBlock		    "CcCRS_CrsCrashInvalidPIC_n"
+		    SrcPort		    1
+		    DstBlock		    "FDC_Handler"
+		    DstPort		    5
+		    }
+		    Line {
+		    Name		    "LbCRS_CrsCrashInvalidTestFail_flg"
+		    ZOrder		    5
+		    Labels		    [0, 0]
+		    SrcBlock		    "Equal_E_NOT_OK"
+		    SrcPort		    1
+		    DstBlock		    "FDC_Handler"
+		    DstPort		    3
+		    }
+		    Line {
+		    ZOrder		    6
+		    SrcBlock		    "CRS_CRASH_SIGNAL_INVALID_FAULT"
+		    SrcPort		    1
+		    DstBlock		    "FDC_Handler"
+		    DstPort		    1
+		    }
+		    Line {
+		    ZOrder		    7
+		    SrcBlock		    "FDC_Handler"
+		    SrcPort		    2
+		    DstBlock		    "Data Type Conversion"
+		    DstPort		    1
+		    }
+		    Line {
+		    ZOrder		    8
+		    SrcBlock		    "LbCRS_VCRCANCRSMessageValid_flg"
+		    SrcPort		    1
+		    DstBlock		    "Equal_E_NOT_OK"
+		    DstPort		    1
+		    }
+		    Line {
+		    Name		    "LcCRS_CrsCrashInvalidFDC_n"
+		    ZOrder		    9
+		    Labels		    [-1, 0]
+		    SrcBlock		    "FDC_Handler"
+		    SrcPort		    1
+		    DstBlock		    "Terminator"
+		    DstPort		    1
+		    }
+		    Line {
+		    Name		    "GeCRS_CrsCrashInvalid_Fault"
+		    ZOrder		    10
+		    Labels		    [1, 1]
+		    SrcBlock		    "Data Type Conversion"
+		    SrcPort		    1
+		    DstBlock		    "GeCRS_CrsCrashInvalid_Fault"
+		    DstPort		    1
+		    }
+		  }
+		}
+		Block {
+		  BlockType		  SubSystem
+		  Name			  "Determine_CrashStatus"
+		  SID			  "19001:267"
+		  Ports			  [2, 1]
+		  Position		  [2490, 363, 2790, 512]
+		  ZOrder		  1702
+		  RequestExecContextInheritance	off
+		  System {
+		    Name		    "Determine_CrashStatus"
+		    Location		    [1358, 0, 3294, 1096]
+		    Open		    off
+		    ModelBrowserVisibility  on
+		    ModelBrowserWidth	    200
+		    ScreenColor		    "white"
+		    PaperOrientation	    "landscape"
+		    PaperPositionMode	    "auto"
+		    PaperType		    "A4"
+		    PaperUnits		    "centimeters"
+		    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+		    TiledPageScale	    1
+		    ShowPageBoundaries	    off
+		    ZoomFactor		    "150"
+		    Block {
+		    BlockType		    Inport
+		    Name		    "GeCRS_CrsCrashDetected_Fault"
+		    SID			    "19001:268"
+		    Position		    [215, 123, 245, 137]
+		    ZOrder		    1681
+		    BackgroundColor	    "green"
+		    IconDisplay		    "Port number"
+		    }
+		    Block {
+		    BlockType		    Inport
+		    Name		    "GeCRS_CrsCrashInvalid_Fault"
+		    SID			    "19001:316"
+		    Position		    [215, 203, 245, 217]
+		    ZOrder		    1712
+		    BackgroundColor	    "green"
+		    Port		    "2"
+		    IconDisplay		    "Port number"
+		    }
+		    Block {
+		    BlockType		    Constant
+		    Name		    "E_NOT_OK"
+		    SID			    "19001:293"
+		    Position		    [660, 214, 740, 236]
+		    ZOrder		    1688
+		    ShowName		    off
+		    Value		    "E_NOT_OK"
+		    SampleTime		    "-1"
+		    }
+		    Block {
+		    BlockType		    Constant
+		    Name		    "E_OK"
+		    SID			    "19001:292"
+		    Position		    [660, 104, 740, 126]
+		    ZOrder		    1687
+		    ShowName		    off
+		    Value		    "E_OK"
+		    SampleTime		    "-1"
+		    }
+		    Block {
+		    BlockType		    Reference
+		    Name		    "Equal_NO_FAULT"
+		    SID			    "19001:297"
+		    Ports		    [1, 1]
+		    Position		    [365, 119, 450, 141]
+		    ZOrder		    1711
+		    ShowName		    off
+		    LibraryVersion	    "1.197"
+		    SourceBlock		    "BMS_Library_Models/Logical_Equations/Equal_NO_FAULT"
+		    SourceType		    ""
+		    ShowPortLabels	    "FromPortIcon"
+		    SystemSampleTime	    "-1"
+		    FunctionWithSeparateData off
+		    GeneratePreprocessorConditionals off
+		    ContentPreviewEnabled   off
+		    }
+		    Block {
+		    BlockType		    Reference
+		    Name		    "Equal_NO_FAULT1"
+		    SID			    "19001:317"
+		    Ports		    [1, 1]
+		    Position		    [365, 199, 450, 221]
+		    ZOrder		    1713
+		    ShowName		    off
+		    LibraryVersion	    "1.197"
+		    SourceBlock		    "BMS_Library_Models/Logical_Equations/Equal_NO_FAULT"
+		    SourceType		    ""
+		    ShowPortLabels	    "FromPortIcon"
+		    SystemSampleTime	    "-1"
+		    FunctionWithSeparateData off
+		    GeneratePreprocessorConditionals off
+		    ContentPreviewEnabled   off
+		    }
+		    Block {
+		    BlockType		    Logic
+		    Name		    "Logical\nOperator"
+		    SID			    "19001:318"
+		    Ports		    [2, 1]
+		    Position		    [580, 89, 615, 251]
+		    ZOrder		    1714
+		    ShowName		    off
+		    AllPortsSameDT	    off
+		    OutDataTypeStr	    "boolean"
+		    }
+		    Block {
+		    BlockType		    Switch
+		    Name		    "Switch"
+		    SID			    "19001:288"
+		    Position		    [800, 87, 845, 253]
+		    ZOrder		    1684
+		    ShowName		    off
+		    Criteria		    "u2 ~= 0"
+		    InputSameDT		    off
+		    SaturateOnIntegerOverflow off
+		    Port {
+		    PortNumber		    1
+		    Name		    "GbCRS_CrashStatus_flg"
+		    MustResolveToSignalObject on
+		    RTWStorageClass	    "Auto"
+		    DataLoggingNameMode	    "SignalName"
+		    }
+		    }
+		    Block {
+		    BlockType		    Outport
+		    Name		    "GbCRS_CrashStatus_flg"
+		    SID			    "19001:277"
+		    Position		    [975, 163, 1005, 177]
+		    ZOrder		    1683
+		    BackgroundColor	    "orange"
+		    IconDisplay		    "Port number"
+		    }
+		    Line {
+		    ZOrder		    1
+		    SrcBlock		    "E_NOT_OK"
+		    SrcPort		    1
+		    DstBlock		    "Switch"
+		    DstPort		    3
+		    }
+		    Line {
+		    ZOrder		    2
+		    SrcBlock		    "E_OK"
+		    SrcPort		    1
+		    DstBlock		    "Switch"
+		    DstPort		    1
+		    }
+		    Line {
+		    Name		    "GbCRS_CrashStatus_flg"
+		    ZOrder		    4
+		    Labels		    [-1, 0]
+		    SrcBlock		    "Switch"
+		    SrcPort		    1
+		    DstBlock		    "GbCRS_CrashStatus_flg"
+		    DstPort		    1
+		    }
+		    Line {
+		    ZOrder		    5
+		    SrcBlock		    "GeCRS_CrsCrashDetected_Fault"
+		    SrcPort		    1
+		    DstBlock		    "Equal_NO_FAULT"
+		    DstPort		    1
+		    }
+		    Line {
+		    ZOrder		    7
+		    SrcBlock		    "GeCRS_CrsCrashInvalid_Fault"
+		    SrcPort		    1
+		    DstBlock		    "Equal_NO_FAULT1"
+		    DstPort		    1
+		    }
+		    Line {
+		    ZOrder		    8
+		    SrcBlock		    "Logical\nOperator"
+		    SrcPort		    1
+		    DstBlock		    "Switch"
+		    DstPort		    2
+		    }
+		    Line {
+		    ZOrder		    9
+		    SrcBlock		    "Equal_NO_FAULT"
+		    SrcPort		    1
+		    DstBlock		    "Logical\nOperator"
+		    DstPort		    1
+		    }
+		    Line {
+		    ZOrder		    10
+		    SrcBlock		    "Equal_NO_FAULT1"
+		    SrcPort		    1
+		    DstBlock		    "Logical\nOperator"
+		    DstPort		    2
+		    }
+		  }
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "GbCRS_CrashStatus_flg"
+		  SID			  "19001:278"
+		  Position		  [2945, 433, 2975, 447]
+		  ZOrder		  1681
+		  BackgroundColor	  "orange"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "GeCRS_CrsCrashInvalid_Fault"
+		  SID			  "19001:279"
+		  Position		  [2395, 568, 2425, 582]
+		  ZOrder		  1691
+		  BackgroundColor	  "orange"
+		  Port			  "2"
+		  IconDisplay		  "Port number"
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "GeCRS_CrsCrashDetected_Fault"
+		  SID			  "19001:280"
+		  Position		  [2395, 313, 2425, 327]
+		  ZOrder		  1701
+		  BackgroundColor	  "orange"
+		  Port			  "3"
+		  IconDisplay		  "Port number"
+		}
+		Line {
+		  Name			  "LbCRS_VCRAirbagCrashStatus_flg"
+		  ZOrder		  1
+		  Labels		  [0, 0]
+		  SrcBlock		  "LbCRS_VCRAirbagCrashStatus_flg"
+		  SrcPort		  1
+		  DstBlock		  "Determine_CrashDetected"
+		  DstPort		  3
+		}
+		Line {
+		  Name			  "LbCRS_VCRCANCRSMessageValid_flg"
+		  ZOrder		  2
+		  Labels		  [0, 0]
+		  SrcBlock		  "LbCRS_VCRCANCRSMessageValid_flg"
+		  SrcPort		  1
+		  DstBlock		  "Determine_CrashMsgValid"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  6
+		  SrcBlock		  "Determine_CrashDetected"
+		  SrcPort		  1
+		  Points		  [75, 0]
+		  Branch {
+		    ZOrder		    7
+		    Points		    [0, 80]
+		    DstBlock		    "Determine_CrashStatus"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    8
+		    DstBlock		    "GeCRS_CrsCrashDetected_Fault"
+		    DstPort		    1
+		  }
+		}
+		Line {
+		  ZOrder		  9
+		  SrcBlock		  "Determine_CrashStatus"
+		  SrcPort		  1
+		  DstBlock		  "GbCRS_CrashStatus_flg"
+		  DstPort		  1
+		}
+		Line {
+		  Name			  "LcCRS_HSDInputVoltage_V"
+		  ZOrder		  10
+		  Labels		  [0, 0]
+		  SrcBlock		  "LcCRS_HSDInputVoltage_V"
+		  SrcPort		  1
+		  DstBlock		  "Determine_CrashDetected"
+		  DstPort		  2
+		}
+		Line {
+		  Name			  "LbCRS_HSDInputVoltageValid_flg"
+		  ZOrder		  11
+		  Labels		  [0, 0]
+		  SrcBlock		  "LbCRS_HSDInputVoltageValid_flg"
+		  SrcPort		  1
+		  DstBlock		  "Determine_CrashDetected"
+		  DstPort		  1
+		}
+		Line {
+		  ZOrder		  3
+		  SrcBlock		  "Determine_CrashMsgValid"
+		  SrcPort		  1
+		  Points		  [73, 0]
+		  Branch {
+		    ZOrder		    24
+		    DstBlock		    "GeCRS_CrsCrashInvalid_Fault"
+		    DstPort		    1
+		  }
+		  Branch {
+		    ZOrder		    4
+		    Points		    [0, -100]
+		    Branch {
+		    ZOrder		    27
+		    Points		    [-502, 0; 0, -95]
+		    DstBlock		    "Determine_CrashDetected"
+		    DstPort		    4
+		    }
+		    Branch {
+		    ZOrder		    25
+		    DstBlock		    "Determine_CrashStatus"
+		    DstPort		    2
+		    }
+		  }
+		}
+		Annotation {
+		  SID			  "19001:281"
+		  Name			  " "
+		  Position		  [2201, 631, 2206, 646]
+		  InternalMargins	  [0, 0, 0, 0]
+		  FixedHeight		  off
+		  FixedWidth		  off
+		  HorizontalAlignment	  "left"
+		  VerticalAlignment	  "top"
+		  ZOrder		  -1
+		}
+	      }
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "GbCRS_CrashStatus_flg"
+	      SID		      "19001:282"
+	      Position		      [1100, 158, 1130, 172]
+	      ZOrder		      1702
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "GeCRS_CrsCrashInvalid_Fault"
+	      SID		      "19001:283"
+	      Position		      [1100, 233, 1130, 247]
+	      ZOrder		      1704
+	      Port		      "2"
+	      IconDisplay	      "Port number"
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "GeCRS_CrsCrashDetected_Fault"
+	      SID		      "19001:284"
+	      Position		      [1100, 308, 1130, 322]
+	      ZOrder		      1706
+	      Port		      "3"
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "LbCRS_VCRCANCRSMessageValid_flg"
+	      SrcPort		      1
+	      DstBlock		      "CRS_MIL"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      2
+	      SrcBlock		      "LbCRS_VCRAirbagCrashStatus_flg"
+	      SrcPort		      1
+	      DstBlock		      "CRS_MIL"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      3
+	      SrcBlock		      "CRS_MIL"
+	      SrcPort		      1
+	      DstBlock		      "GbCRS_CrashStatus_flg"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      4
+	      SrcBlock		      "CRS_MIL"
+	      SrcPort		      2
+	      DstBlock		      "GeCRS_CrsCrashInvalid_Fault"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      5
+	      SrcBlock		      "CRS_MIL"
+	      SrcPort		      3
+	      DstBlock		      "GeCRS_CrsCrashDetected_Fault"
+	      DstPort		      1
+	    }
+	    Line {
+	      ZOrder		      6
+	      SrcBlock		      "LcCRS_HSDInputVoltage_V"
+	      SrcPort		      1
+	      DstBlock		      "CRS_MIL"
+	      DstPort		      3
+	    }
+	    Line {
+	      ZOrder		      7
+	      SrcBlock		      "LbCRS_HSDInputVoltageValid_flg"
+	      SrcPort		      1
+	      DstBlock		      "CRS_MIL"
+	      DstPort		      4
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  Outport
+	  Name			  "GbCRS_CrashStatus_flg"
+	  SID			  "19001:285"
+	  Position		  [830, 113, 860, 127]
+	  ZOrder		  1707
+	  IconDisplay		  "Port number"
+	}
+	Block {
+	  BlockType		  Outport
+	  Name			  "GeCRS_CrsCrashInvalid_Fault"
+	  SID			  "19001:286"
+	  Position		  [830, 203, 860, 217]
+	  ZOrder		  1709
+	  Port			  "2"
+	  IconDisplay		  "Port number"
+	}
+	Block {
+	  BlockType		  Outport
+	  Name			  "GeCRS_CrsCrashDetected_Fault"
+	  SID			  "19001:287"
+	  Position		  [830, 293, 860, 307]
+	  ZOrder		  1711
+	  Port			  "3"
+	  IconDisplay		  "Port number"
+	}
+	Line {
+	  ZOrder		  1
+	  SrcBlock		  "FC_APP_CRS"
+	  SrcPort		  1
+	  DstBlock		  "CRS_RunB"
+	  DstPort		  trigger
+	}
+	Line {
+	  ZOrder		  2
+	  SrcBlock		  "LbCRS_VCRAirbagCrashStatus_flg"
+	  SrcPort		  1
+	  DstBlock		  "CRS_RunB"
+	  DstPort		  1
+	}
+	Line {
+	  ZOrder		  3
+	  SrcBlock		  "LbCRS_VCRCANCRSMessageValid_flg"
+	  SrcPort		  1
+	  DstBlock		  "CRS_RunB"
+	  DstPort		  2
+	}
+	Line {
+	  ZOrder		  4
+	  SrcBlock		  "CRS_RunB"
+	  SrcPort		  1
+	  DstBlock		  "GbCRS_CrashStatus_flg"
+	  DstPort		  1
+	}
+	Line {
+	  ZOrder		  5
+	  SrcBlock		  "CRS_RunB"
+	  SrcPort		  2
+	  DstBlock		  "GeCRS_CrsCrashInvalid_Fault"
+	  DstPort		  1
+	}
+	Line {
+	  ZOrder		  6
+	  SrcBlock		  "CRS_RunB"
+	  SrcPort		  3
+	  DstBlock		  "GeCRS_CrsCrashDetected_Fault"
+	  DstPort		  1
+	}
+	Line {
+	  ZOrder		  7
+	  SrcBlock		  "LcCRS_HSDInputVoltage_V"
+	  SrcPort		  1
+	  DstBlock		  "CRS_RunB"
+	  DstPort		  3
+	}
+	Line {
+	  ZOrder		  8
+	  SrcBlock		  "LbCRS_HSDInputVoltageValid_flg"
+	  SrcPort		  1
+	  DstBlock		  "CRS_RunB"
+	  DstPort		  4
+	}
+      }
+    }
+    Block {
+      BlockType		      SubSystem
+      Name		      "Clear_Files"
+      SID		      "18845"
+      Ports		      []
+      Position		      [465, 114, 595, 136]
+      ZOrder		      181
+      BackgroundColor	      "green"
+      ShowName		      off
+      OpenFcn		      "ClearFiles;"
+      FontSize		      14
+      FontWeight	      "bold"
+      RequestExecContextInheritance off
+      Object {
+	$PropName		"MaskObject"
+	$ObjectID		21
+	$ClassName		"Simulink.Mask"
+	Display			"disp('Clear Files')"
+	IconOpaque		"off"
+      }
+      System {
+	Name			"Clear_Files"
+	Location		[0, 0, 650, 768]
+	Open			off
+	ModelBrowserVisibility	on
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"usletter"
+	PaperUnits		"inches"
+	TiledPaperMargins	[0.500000, 0.500000, 0.500000, 0.500000]
+	TiledPageScale		1
+	ShowPageBoundaries	off
+	ZoomFactor		"100"
+      }
+    }
+    Block {
+      BlockType		      SubSystem
+      Name		      "Code_Generate"
+      SID		      "18846"
+      Ports		      []
+      Position		      [315, 114, 445, 136]
+      ZOrder		      178
+      BackgroundColor	      "[0.000000, 0.819608, 0.000000]"
+      ShowName		      off
+      OpenFcn		      "CodeGenerate;"
+      FontSize		      14
+      FontWeight	      "bold"
+      RequestExecContextInheritance off
+      Object {
+	$PropName		"MaskObject"
+	$ObjectID		22
+	$ClassName		"Simulink.Mask"
+	Display			"disp('Code Generate')"
+	IconOpaque		"off"
+      }
+      System {
+	Name			"Code_Generate"
+	Location		[0, 0, 650, 768]
+	Open			off
+	ModelBrowserVisibility	on
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"usletter"
+	PaperUnits		"inches"
+	TiledPaperMargins	[0.500000, 0.500000, 0.500000, 0.500000]
+	TiledPageScale		1
+	ShowPageBoundaries	off
+	ZoomFactor		"100"
+      }
+    }
+    Block {
+      BlockType		      SubSystem
+      Name		      "Copy_Files"
+      SID		      "18847"
+      Ports		      []
+      Position		      [465, 54, 595, 76]
+      ZOrder		      183
+      BackgroundColor	      "green"
+      ShowName		      off
+      OpenFcn		      "CopyInterfaceMappingFile;"
+      FontSize		      14
+      FontWeight	      "bold"
+      RequestExecContextInheritance off
+      Object {
+	$PropName		"MaskObject"
+	$ObjectID		23
+	$ClassName		"Simulink.Mask"
+	Display			"disp('Copy Files')"
+	IconOpaque		"off"
+      }
+      System {
+	Name			"Copy_Files"
+	Location		[0, 0, 650, 768]
+	Open			off
+	ModelBrowserVisibility	on
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"usletter"
+	PaperUnits		"inches"
+	TiledPaperMargins	[0.500000, 0.500000, 0.500000, 0.500000]
+	TiledPageScale		1
+	ShowPageBoundaries	off
+	ZoomFactor		"100"
+      }
+    }
+    Block {
+      BlockType		      SubSystem
+      Name		      "Load_Variables"
+      SID		      "18848"
+      Ports		      []
+      Position		      [315, 84, 445, 106]
+      ZOrder		      180
+      BackgroundColor	      "green"
+      ShowName		      off
+      OpenFcn		      "LoadVariables;"
+      FontSize		      14
+      FontWeight	      "bold"
+      RequestExecContextInheritance off
+      Object {
+	$PropName		"MaskObject"
+	$ObjectID		24
+	$ClassName		"Simulink.Mask"
+	Display			"disp('Load Variables')"
+	IconOpaque		"off"
+      }
+      System {
+	Name			"Load_Variables"
+	Location		[0, 0, 650, 768]
+	Open			off
+	ModelBrowserVisibility	on
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"usletter"
+	PaperUnits		"inches"
+	TiledPaperMargins	[0.500000, 0.500000, 0.500000, 0.500000]
+	TiledPageScale		1
+	ShowPageBoundaries	off
+	ZoomFactor		"100"
+      }
+    }
+    Block {
+      BlockType		      SubSystem
+      Name		      "Move_Files"
+      SID		      "18849"
+      Ports		      []
+      Position		      [465, 84, 595, 106]
+      ZOrder		      179
+      BackgroundColor	      "green"
+      ShowName		      off
+      OpenFcn		      "MoveFiles;"
+      FontSize		      14
+      FontWeight	      "bold"
+      RequestExecContextInheritance off
+      Object {
+	$PropName		"MaskObject"
+	$ObjectID		25
+	$ClassName		"Simulink.Mask"
+	Display			"disp('Move Files')"
+	IconOpaque		"off"
+      }
+      System {
+	Name			"Move_Files"
+	Location		[0, 0, 650, 768]
+	Open			off
+	ModelBrowserVisibility	on
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"usletter"
+	PaperUnits		"inches"
+	TiledPaperMargins	[0.500000, 0.500000, 0.500000, 0.500000]
+	TiledPageScale		1
+	ShowPageBoundaries	off
+	ZoomFactor		"100"
+      }
+    }
+    Block {
+      BlockType		      SubSystem
+      Name		      "Open_Data_Dictionary"
+      SID		      "18850"
+      Ports		      []
+      Position		      [315, 54, 445, 76]
+      ZOrder		      182
+      BackgroundColor	      "green"
+      ShowName		      off
+      OpenFcn		      "OpenDataDictionary;"
+      FontSize		      14
+      FontWeight	      "bold"
+      RequestExecContextInheritance off
+      Object {
+	$PropName		"MaskObject"
+	$ObjectID		26
+	$ClassName		"Simulink.Mask"
+	Display			"disp('Data Dictionary')"
+	IconOpaque		"off"
+      }
+      System {
+	Name			"Open_Data_Dictionary"
+	Location		[-15, 0, 1367, 744]
+	Open			off
+	ModelBrowserVisibility	on
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"usletter"
+	PaperUnits		"inches"
+	TiledPaperMargins	[0.500000, 0.500000, 0.500000, 0.500000]
+	TiledPageScale		1
+	ShowPageBoundaries	off
+	ZoomFactor		"100"
+      }
+    }
+    Block {
+      BlockType		      Scope
+      Name		      "Scope"
+      SID		      "18642"
+      Ports		      [1]
+      Position		      [890, 214, 970, 236]
+      ZOrder		      157
+      ShowName		      off
+      Floating		      off
+      Location		      [188, 390, 512, 629]
+      Open		      off
+      NumInputPorts	      "1"
+      List {
+	ListType		AxesTitles
+	axes1			"%<SignalLabel>"
+      }
+      List {
+	ListType		ScopeGraphics
+	FigureColor		"[0.5 0.5 0.5]"
+	AxesColor		"[0 0 0]"
+	AxesTickColor		"[1 1 1]"
+	LineColors		"[1 1 0;1 0 1;0 1 1;1 0 0;0 1 0;0 0 1]"
+	LineStyles		"-|-|-|-|-|-"
+	LineWidths		"[0.5 0.5 0.5 0.5 0.5 0.5]"
+	MarkerStyles		"none|none|none|none|none|none"
+      }
+      ShowLegends	      off
+      DataFormat	      "StructureWithTime"
+      SampleTime	      "0"
+    }
+    Block {
+      BlockType		      Scope
+      Name		      "Scope2"
+      SID		      "18939"
+      Ports		      [1]
+      Position		      [890, 324, 970, 346]
+      ZOrder		      1718
+      ShowName		      off
+      Floating		      off
+      Location		      [188, 390, 512, 629]
+      Open		      off
+      NumInputPorts	      "1"
+      List {
+	ListType		AxesTitles
+	axes1			"%<SignalLabel>"
+      }
+      List {
+	ListType		ScopeGraphics
+	FigureColor		"[0.5 0.5 0.5]"
+	AxesColor		"[0 0 0]"
+	AxesTickColor		"[1 1 1]"
+	LineColors		"[1 1 0;1 0 1;0 1 1;1 0 0;0 1 0;0 0 1]"
+	LineStyles		"-|-|-|-|-|-"
+	LineWidths		"[0.5 0.5 0.5 0.5 0.5 0.5]"
+	MarkerStyles		"none|none|none|none|none|none"
+      }
+      ShowLegends	      off
+      SaveName		      "ScopeData2"
+      DataFormat	      "StructureWithTime"
+      SampleTime	      "0"
+    }
+    Block {
+      BlockType		      Scope
+      Name		      "Scope4"
+      SID		      "18941"
+      Ports		      [1]
+      Position		      [890, 434, 970, 456]
+      ZOrder		      1720
+      ShowName		      off
+      Floating		      off
+      Location		      [188, 390, 512, 629]
+      Open		      off
+      NumInputPorts	      "1"
+      List {
+	ListType		AxesTitles
+	axes1			"%<SignalLabel>"
+      }
+      List {
+	ListType		ScopeGraphics
+	FigureColor		"[0.5 0.5 0.5]"
+	AxesColor		"[0 0 0]"
+	AxesTickColor		"[1 1 1]"
+	LineColors		"[1 1 0;1 0 1;0 1 1;1 0 0;0 1 0;0 0 1]"
+	LineStyles		"-|-|-|-|-|-"
+	LineWidths		"[0.5 0.5 0.5 0.5 0.5 0.5]"
+	MarkerStyles		"none|none|none|none|none|none"
+      }
+      ShowLegends	      off
+      SaveName		      "ScopeData4"
+      DataFormat	      "StructureWithTime"
+      SampleTime	      "0"
+    }
+    Block {
+      BlockType		      SubSystem
+      Name		      "TestCases"
+      SID		      "18657"
+      Ports		      [0, 1]
+      Position		      [75, 261, 165, 409]
+      ZOrder		      156
+      RequestExecContextInheritance off
+      System {
+	Name			"TestCases"
+	Location		[1358, 0, 3294, 1096]
+	Open			off
+	ModelBrowserVisibility	on
+	ModelBrowserWidth	200
+	ScreenColor		"white"
+	PaperOrientation	"landscape"
+	PaperPositionMode	"auto"
+	PaperType		"usletter"
+	PaperUnits		"inches"
+	TiledPaperMargins	[0.500000, 0.500000, 0.500000, 0.500000]
+	TiledPageScale		1
+	ShowPageBoundaries	off
+	ZoomFactor		"150"
+	Block {
+	  BlockType		  SubSystem
+	  Name			  "Case_1"
+	  SID			  "18658"
+	  Ports			  [0, 1]
+	  Position		  [70, 467, 310, 533]
+	  ZOrder		  88
+	  RequestExecContextInheritance	off
+	  System {
+	    Name		    "Case_1"
+	    Location		    [1358, 0, 3294, 1096]
+	    Open		    off
+	    ModelBrowserVisibility  on
+	    ModelBrowserWidth	    200
+	    ScreenColor		    "white"
+	    PaperOrientation	    "landscape"
+	    PaperPositionMode	    "auto"
+	    PaperType		    "usletter"
+	    PaperUnits		    "inches"
+	    TiledPaperMargins	    [0.500000, 0.500000, 0.500000, 0.500000]
+	    TiledPageScale	    1
+	    ShowPageBoundaries	    off
+	    ZoomFactor		    "175"
+	    Block {
+	      BlockType		      BusCreator
+	      Name		      "Bus_Creator"
+	      SID		      "18669"
+	      Ports		      [3, 1]
+	      Position		      [630, 54, 635, 306]
+	      ZOrder		      84
+	      ShowName		      off
+	      Inputs		      "3"
+	      DisplayOption	      "bar"
+	    }
+	    Block {
+	      BlockType		      SubSystem
+	      Name		      "CRS_IN"
+	      SID		      "19005"
+	      Ports		      [0, 1]
+	      Position		      [165, 245, 385, 285]
+	      ZOrder		      95
+	      AncestorBlock	      "VCR_BUS/VCR_BUS"
+	      LibraryVersion	      "*1.7"
+	      RequestExecContextInheritance off
+	      System {
+		Name			"CRS_IN"
+		Location		[-2, 0, 1376, 744]
+		Open			off
+		ModelBrowserVisibility	on
+		ModelBrowserWidth	200
+		ScreenColor		"white"
+		PaperOrientation	"landscape"
+		PaperPositionMode	"auto"
+		PaperType		"A4"
+		PaperUnits		"centimeters"
+		TiledPaperMargins	[1.270000, 1.270000, 1.270000, 1.270000]
+		TiledPageScale		1
+		ShowPageBoundaries	off
+		ZoomFactor		"132"
+		SIDHighWatermark	"73"
+		SIDPrevWatermark	"67"
+		Block {
+		  BlockType		  BusCreator
+		  Name			  "Bus\nCreator"
+		  SID			  "19005:72"
+		  Ports			  [2, 1]
+		  Position		  [785, 668, 790, 812]
+		  ZOrder		  618
+		  ShowName		  off
+		  Inputs		  "2"
+		  DisplayOption		  "bar"
+		  Port {
+		    PortNumber		    1
+		    Name		    "CRS_IN"
+		    RTWStorageClass	    "Auto"
+		    DataLoggingNameMode	    "SignalName"
+		  }
+		}
+		Block {
+		  BlockType		  DataTypeConversion
+		  Name			  "Data Type Conversion"
+		  SID			  "19005:70"
+		  Position		  [540, 688, 620, 722]
+		  ZOrder		  616
+		  OutDataTypeStr	  "single"
+		  RndMeth		  "Floor"
+		  SaturateOnIntegerOverflow off
+		  Port {
+		    PortNumber		    1
+		    Name		    "GcCRS_HSDInputVoltage_V"
+		    RTWStorageClass	    "Auto"
+		    DataLoggingNameMode	    "SignalName"
+		  }
+		}
+		Block {
+		  BlockType		  DataTypeConversion
+		  Name			  "Data Type Conversion1"
+		  SID			  "19005:71"
+		  Position		  [540, 758, 620, 792]
+		  ZOrder		  617
+		  OutDataTypeStr	  "boolean"
+		  RndMeth		  "Floor"
+		  SaturateOnIntegerOverflow off
+		  Port {
+		    PortNumber		    1
+		    Name		    "GbCRS_HSDInputVoltageValid_flg"
+		    RTWStorageClass	    "Auto"
+		    DataLoggingNameMode	    "SignalName"
+		  }
+		}
+		Block {
+		  BlockType		  SubSystem
+		  Name			  "Signal Builder"
+		  SID			  "19005:68"
+		  Tag			  "STV Subsys"
+		  Ports			  [0, 1]
+		  Position		  [125, 689, 380, 721]
+		  ZOrder		  614
+		  ShowName		  off
+		  CopyFcn		  "sigbuilder_block('copy');"
+		  DeleteFcn		  "sigbuilder_block('delete');"
+		  LoadFcn		  "sigbuilder_block('load');"
+		  ModelCloseFcn		  "sigbuilder_block('modelClose');"
+		  PreSaveFcn		  "sigbuilder_block('preSave');"
+		  StartFcn		  "sigbuilder_block('start');"
+		  PauseFcn		  "sigbuilder_block('pause');"
+		  ContinueFcn		  "sigbuilder_block('continue');"
+		  StopFcn		  "sigbuilder_block('stop');"
+		  NameChangeFcn		  "sigbuilder_block('namechange');"
+		  ClipboardFcn		  "sigbuilder_block('clipboard');"
+		  OpenFcn		  "sigbuilder_block('open',[394.5 69 550.5 393.75 ]);"
+		  CloseFcn		  "sigbuilder_block('close');"
+		  RequestExecContextInheritance	off
+		  MaskHideContents	  on
+		  Object {
+		    $PropName		    "MaskObject"
+		    $ObjectID		    27
+		    $ClassName		    "Simulink.Mask"
+		    Type		    "Sigbuilder block"
+		    Description		    "Simulink:masks:SigbuilderBlock_MD"
+		    Initialization	    "if ~strcmp(get_param(bdroot(gcbh),'SimulationStatus'),'stopped') tuvar = sigbuilder_block('m"
+		    "askInit'); end"
+		    SelfModifiable	    "on"
+		    Display		    "plot(0, 0, 100, 100,[2, 2, 32, 32, 2], [68, 8, 8, 68, 68],[32, 2], [38, 38], [32, 19, 2],[53, 60, "
+		    "44], [32, 17, 17, 2],[16, 16, 31, 31]);txt = getActiveGroup(gcbh);text(2, 100, txt,'verticalAlignment', 'top');"
+		    IconOpaque		    "off"
+		    IconRotate		    "port"
+		    Capabilities	    "slmaskedcaps(gcbh)"
+		  }
+		  Port {
+		    PortNumber		    1
+		    Name		    "GcCRS_HSDInputVoltage_V"
+		    RTWStorageClass	    "Auto"
+		    DataLoggingNameMode	    "SignalName"
+		  }
+		  System {
+		    Name		    "Signal Builder"
+		    Location		    [480, 85, 980, 386]
+		    Open		    off
+		    ModelBrowserVisibility  on
+		    ModelBrowserWidth	    200
+		    ScreenColor		    "white"
+		    PaperOrientation	    "landscape"
+		    PaperPositionMode	    "auto"
+		    PaperType		    "A4"
+		    PaperUnits		    "centimeters"
+		    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+		    TiledPageScale	    1
+		    ShowPageBoundaries	    off
+		    ZoomFactor		    "100"
+		    SIDHighWatermark	    "3"
+		    Block {
+		    BlockType		    Demux
+		    Name		    "Demux"
+		    SID			    "19005:68:1"
+		    Tag			    "STV Demux"
+		    Ports		    [1, 1]
+		    Position		    [150, 30, 160, 600]
+		    ZOrder		    -1
+		    Outputs		    "1"
+		    }
+		    Block {
+		    BlockType		    FromWorkspace
+		    Name		    "FromWs"
+		    SID			    "19005:68:2"
+		    Tag			    "STV FromWs"
+		    Position		    [30, 300, 115, 350]
+		    ZOrder		    -2
+		    VariableName	    "tuvar"
+		    ZeroCross		    on
+		    SigBuilderData	    "DataTag0"
+		    VnvData		    "DataTag1"
+		    }
+		    Block {
+		    BlockType		    Outport
+		    Name		    "GcCRS_HSDInputVoltage_V"
+		    SID			    "19005:68:3"
+		    Tag			    "STV Outport"
+		    Position		    [280, 30, 300, 40]
+		    ZOrder		    -3
+		    IconDisplay		    "Port number"
+		    }
+		    Line {
+		    ZOrder		    1
+		    SrcBlock		    "Demux"
+		    SrcPort		    1
+		    Points		    [50, 0; 0, -280]
+		    DstBlock		    "GcCRS_HSDInputVoltage_V"
+		    DstPort		    1
+		    }
+		    Line {
+		    ZOrder		    2
+		    SrcBlock		    "FromWs"
+		    SrcPort		    1
+		    Points		    [5, 0; 0, -10]
+		    DstBlock		    "Demux"
+		    DstPort		    1
+		    }
+		  }
+		}
+		Block {
+		  BlockType		  SubSystem
+		  Name			  "Signal Builder1"
+		  SID			  "19005:69"
+		  Tag			  "STV Subsys"
+		  Ports			  [0, 1]
+		  Position		  [125, 757, 380, 793]
+		  ZOrder		  615
+		  ShowName		  off
+		  CopyFcn		  "sigbuilder_block('copy');"
+		  DeleteFcn		  "sigbuilder_block('delete');"
+		  LoadFcn		  "sigbuilder_block('load');"
+		  ModelCloseFcn		  "sigbuilder_block('modelClose');"
+		  PreSaveFcn		  "sigbuilder_block('preSave');"
+		  StartFcn		  "sigbuilder_block('start');"
+		  PauseFcn		  "sigbuilder_block('pause');"
+		  ContinueFcn		  "sigbuilder_block('continue');"
+		  StopFcn		  "sigbuilder_block('stop');"
+		  NameChangeFcn		  "sigbuilder_block('namechange');"
+		  ClipboardFcn		  "sigbuilder_block('clipboard');"
+		  OpenFcn		  "sigbuilder_block('open',[437.25 118.5 550.5 393.75 ]);"
+		  CloseFcn		  "sigbuilder_block('close');"
+		  RequestExecContextInheritance	off
+		  MaskHideContents	  on
+		  Object {
+		    $PropName		    "MaskObject"
+		    $ObjectID		    28
+		    $ClassName		    "Simulink.Mask"
+		    Type		    "Sigbuilder block"
+		    Description		    "Simulink:masks:SigbuilderBlock_MD"
+		    Initialization	    "if ~strcmp(get_param(bdroot(gcbh),'SimulationStatus'),'stopped') tuvar = sigbuilder_block('m"
+		    "askInit'); end"
+		    SelfModifiable	    "on"
+		    Display		    "plot(0, 0, 100, 100,[2, 2, 32, 32, 2], [68, 8, 8, 68, 68],[32, 2], [38, 38], [32, 19, 2],[53, 60, "
+		    "44], [32, 17, 17, 2],[16, 16, 31, 31]);txt = getActiveGroup(gcbh);text(2, 100, txt,'verticalAlignment', 'top');"
+		    IconOpaque		    "off"
+		    IconRotate		    "port"
+		    Capabilities	    "slmaskedcaps(gcbh)"
+		  }
+		  Port {
+		    PortNumber		    1
+		    Name		    "GbCRS_HSDInputVoltageValid_flg"
+		    RTWStorageClass	    "Auto"
+		    DataLoggingNameMode	    "SignalName"
+		  }
+		  System {
+		    Name		    "Signal Builder1"
+		    Location		    [480, 85, 980, 386]
+		    Open		    off
+		    ModelBrowserVisibility  on
+		    ModelBrowserWidth	    200
+		    ScreenColor		    "white"
+		    PaperOrientation	    "landscape"
+		    PaperPositionMode	    "auto"
+		    PaperType		    "A4"
+		    PaperUnits		    "centimeters"
+		    TiledPaperMargins	    [1.270000, 1.270000, 1.270000, 1.270000]
+		    TiledPageScale	    1
+		    ShowPageBoundaries	    off
+		    ZoomFactor		    "100"
+		    SIDHighWatermark	    "3"
+		    Block {
+		    BlockType		    Demux
+		    Name		    "Demux"
+		    SID			    "19005:69:1"
+		    Tag			    "STV Demux"
+		    Ports		    [1, 1]
+		    Position		    [150, 30, 160, 600]
+		    ZOrder		    -1
+		    Outputs		    "1"
+		    }
+		    Block {
+		    BlockType		    FromWorkspace
+		    Name		    "FromWs"
+		    SID			    "19005:69:2"
+		    Tag			    "STV FromWs"
+		    Position		    [30, 300, 115, 350]
+		    ZOrder		    -2
+		    VariableName	    "tuvar"
+		    ZeroCross		    on
+		    SigBuilderData	    "DataTag2"
+		    VnvData		    "DataTag3"
+		    }
+		    Block {
+		    BlockType		    Outport
+		    Name		    "GcCRS_HSDInputVoltageValid_flg"
+		    SID			    "19005:69:3"
+		    Tag			    "STV Outport"
+		    Position		    [280, 30, 300, 40]
+		    ZOrder		    -3
+		    IconDisplay		    "Port number"
+		    }
+		    Line {
+		    ZOrder		    1
+		    SrcBlock		    "Demux"
+		    SrcPort		    1
+		    Points		    [50, 0; 0, -280]
+		    DstBlock		    "GcCRS_HSDInputVoltageValid_flg"
+		    DstPort		    1
+		    }
+		    Line {
+		    ZOrder		    2
+		    SrcBlock		    "FromWs"
+		    SrcPort		    1
+		    Points		    [5, 0; 0, -10]
+		    DstBlock		    "Demux"
+		    DstPort		    1
+		    }
+		  }
+		}
+		Block {
+		  BlockType		  Outport
+		  Name			  "CRS_IN"
+		  SID			  "19005:73"
+		  Position		  [930, 733, 960, 747]
+		  ZOrder		  619
+		  IconDisplay		  "Port number"
+		}
+		Line {
+		  Name			  "GcCRS_HSDInputVoltage_V"
+		  ZOrder		  56
+		  Labels		  [0, 0]
+		  SrcBlock		  "Signal Builder"
+		  SrcPort		  1
+		  DstBlock		  "Data Type Conversion"
+		  DstPort		  1
+		}
+		Line {
+		  Name			  "GbCRS_HSDInputVoltageValid_flg"
+		  ZOrder		  57
+		  Labels		  [0, 0]
+		  SrcBlock		  "Signal Builder1"
+		  SrcPort		  1
+		  DstBlock		  "Data Type Conversion1"
+		  DstPort		  1
+		}
+		Line {
+		  Name			  "GcCRS_HSDInputVoltage_V"
+		  ZOrder		  58
+		  Labels		  [0, 0]
+		  SrcBlock		  "Data Type Conversion"
+		  SrcPort		  1
+		  DstBlock		  "Bus\nCreator"
+		  DstPort		  1
+		}
+		Line {
+		  Name			  "GbCRS_HSDInputVoltageValid_flg"
+		  ZOrder		  59
+		  Labels		  [0, 0]
+		  SrcBlock		  "Data Type Conversion1"
+		  SrcPort		  1
+		  DstBlock		  "Bus\nCreator"
+		  DstPort		  2
+		}
+		Line {
+		  Name			  "CRS_IN"
+		  ZOrder		  60
+		  Labels		  [1, 1]
+		  SrcBlock		  "Bus\nCreator"
+		  SrcPort		  1
+		  DstBlock		  "CRS_IN"
+		  DstPort		  1
+		}
+	      }
+	    }
+	    Block {
+	      BlockType		      Reference
+	      Name		      "TSM_BUS"
+	      SID		      "19002"
+	      Ports		      [0, 1]
+	      Position		      [165, 75, 385, 115]
+	      ZOrder		      92
+	      LibraryVersion	      "1.4"
+	      SourceBlock	      "TSM_BUS/TSM_BUS"
+	      SourceType	      "SubSystem"
+	      ContentPreviewEnabled   off
+	      Port {
+		PortNumber		1
+		Name			"FC_APP_CRS"
+		PropagatedSignals	"TSM_BUS"
+		RTWStorageClass		"Auto"
+		DataLoggingNameMode	"SignalName"
+	      }
+	    }
+	    Block {
+	      BlockType		      Reference
+	      Name		      "VCR_BUS"
+	      SID		      "19004"
+	      Ports		      [0, 1]
+	      Position		      [165, 159, 385, 201]
+	      ZOrder		      94
+	      LibraryVersion	      "1.7"
+	      SourceBlock	      "VCR_BUS/VCR_BUS"
+	      SourceType	      "SubSystem"
+	      ContentPreviewEnabled   off
+	      Port {
+		PortNumber		1
+		Name			"CVT_BUS"
+		PropagatedSignals	"VCR_BUS"
+		RTWStorageClass		"Auto"
+		DataLoggingNameMode	"SignalName"
+	      }
+	    }
+	    Block {
+	      BlockType		      Outport
+	      Name		      "CRS_1"
+	      SID		      "18749"
+	      Position		      [725, 173, 755, 187]
+	      ZOrder		      89
+	      IconDisplay	      "Port number"
+	    }
+	    Line {
+	      ZOrder		      1
+	      SrcBlock		      "Bus_Creator"
+	      SrcPort		      1
+	      DstBlock		      "CRS_1"
+	      DstPort		      1
+	    }
+	    Line {
+	      Name		      "FC_APP_CRS"
+	      ZOrder		      4
+	      Labels		      [0, 0]
+	      SrcBlock		      "TSM_BUS"
+	      SrcPort		      1
+	      DstBlock		      "Bus_Creator"
+	      DstPort		      1
+	    }
+	    Line {
+	      Name		      "CVT_BUS"
+	      ZOrder		      6
+	      Labels		      [0, 0]
+	      SrcBlock		      "VCR_BUS"
+	      SrcPort		      1
+	      DstBlock		      "Bus_Creator"
+	      DstPort		      2
+	    }
+	    Line {
+	      ZOrder		      7
+	      SrcBlock		      "CRS_IN"
+	      SrcPort		      1
+	      DstBlock		      "Bus_Creator"
+	      DstPort		      3
+	    }
+	  }
+	}
+	Block {
+	  BlockType		  Outport
+	  Name			  "CRS_1"
+	  SID			  "18842"
+	  Position		  [380, 493, 410, 507]
+	  ZOrder		  85
+	  IconDisplay		  "Port number"
+	}
+	Line {
+	  ZOrder		  1
+	  SrcBlock		  "Case_1"
+	  SrcPort		  1
+	  DstBlock		  "CRS_1"
+	  DstPort		  1
+	}
+      }
+    }
+    Line {
+      ZOrder		      174
+      SrcBlock		      "TestCases"
+      SrcPort		      1
+      DstBlock		      "Bus_Selector1"
+      DstPort		      1
+    }
+    Line {
+      Name		      "<GbVCR_CANCRSMessageValid_flg>"
+      ZOrder		      231
+      Labels		      [0, 0]
+      SrcBlock		      "Bus_Selector1"
+      SrcPort		      3
+      DstBlock		      "CRS"
+      DstPort		      3
+    }
+    Line {
+      Name		      "<FC_APP_CRS>"
+      ZOrder		      230
+      Labels		      [0, 0]
+      SrcBlock		      "Bus_Selector1"
+      SrcPort		      1
+      DstBlock		      "CRS"
+      DstPort		      1
+    }
+    Line {
+      Name		      "<GbVCR_AirbagCrashStatus_flg>"
+      ZOrder		      228
+      Labels		      [0, 0]
+      SrcBlock		      "Bus_Selector1"
+      SrcPort		      2
+      DstBlock		      "CRS"
+      DstPort		      2
+    }
+    Line {
+      ZOrder		      229
+      SrcBlock		      "CRS"
+      SrcPort		      1
+      DstBlock		      "Scope"
+      DstPort		      1
+    }
+    Line {
+      ZOrder		      227
+      SrcBlock		      "CRS"
+      SrcPort		      2
+      DstBlock		      "Scope2"
+      DstPort		      1
+    }
+    Line {
+      ZOrder		      226
+      SrcBlock		      "CRS"
+      SrcPort		      3
+      DstBlock		      "Scope4"
+      DstPort		      1
+    }
+    Line {
+      Name		      "<GcCRS_HSDInputVoltage_V>"
+      ZOrder		      238
+      Labels		      [0, 0]
+      SrcBlock		      "Bus_Selector1"
+      SrcPort		      4
+      DstBlock		      "CRS"
+      DstPort		      4
+    }
+    Line {
+      Name		      "<GbCRS_HSDInputVoltageValid_flg>"
+      ZOrder		      239
+      Labels		      [0, 0]
+      SrcBlock		      "Bus_Selector1"
+      SrcPort		      5
+      DstBlock		      "CRS"
+      DstPort		      5
+    }
+  }
+}
+MatData {
+  NumRecords		  4
+  DataRecord {
+    Tag			    DataTag0
+    Data		    "  %)30     .    , H   8    (     @         %    \"     $    !     0         %  0 %@    $   \"P    9W)I9"
+    "%-E='1I;F<              &-H86YN96QS                  !A>&5S                        8V]M;6]N                     &1"
+    "A=&%3970                   !D871A4V5T261X                :7-697)I9FEC871I;VY6:7-I8FQE '-B;V)J                     "
+    "  .    ,     8    (    !          %    \"     $    \"     0         0  ( ;VX   X   #P @  !@    @    \"          4 "
+    "   (     0    $    !          4 !  *     0   %H   !S=&5P6       <W1E<%D      'E-:6X       !Y36%X        8V]L;W(   "
+    "   &QI;F53='EL90!L:6YE5VED=&@ ;&%B96P      &]U=$EN9&5X           .    .     8    (    !@         %    \"     $    "
+    "!     0         )    \"               #@   #@    &    \"     8         !0    @    !     0    $         \"0    @   "
+    "            X    X    !@    @    &          4    (     0    $    !          D    (            \\/\\.    .     8   "
+    " (    !@         %    \"     $    !     0         )    \"            /!_#@   $@    &    \"     8         !0    @  "
+    "  !     P    $         \"0   !@   !\"/NC9K/KJ/P                     .    ,     8    (    !          %    \"     $ "
+    "   !     0         0  $ +0    X    X    !@    @    &          4    (     0    $    !          D    (            ^#"
+    "\\.    2     8    (    !          %    \"     $    7     0         0    %P   $=C0U)37TA31$EN<'5T5F]L=&%G95]6  X   "
+    " X    !@    @    &          4    (     0    $    !          D    (            \\#\\.    & $   8    (     @        "
+    " %    \"     $    !     0         %  0 \"0    $    ;    8VAA;FYE;', >4QI;0      ;&%B96Q0;W,        .    .     8   "
+    " (    !@         %    \"     $    !     0         )    \"            / _#@   $     &    \"     8         !0    @  "
+    "  !     @    $         \"0   !    \":F9F9F9FYOYJ9F9F9F?$_#@   #     &    \"     0         !0    @    !     @    $ "
+    "        $  \" %1,   .    8 (   8    (     @         %    \"     $    !     0         %  0 #@    $   !B    9&ES<%1I"
+    ";64       !D:7-P36]D90       &UI;E1I;64         ;6%X5&EM90        !A9G1E<D9I;F%L4W1R '-A;7!L951I;64     >F5R;T-R;W"
+    "-S               .    0     8    (    !@         %    \"     $    \"     0         )    $                       )$"
+    " .    .     8    (    !@         %    \"     $    !     0         )    \"            / _#@   #@    &    \"     8  "
+    "       !0    @    !     0    $         \"0    @               X    X    !@    @    &          4    (     0    $   "
+    " !          D    (            )$ .    0     8    (    !          %    \"     $    +     0         0    \"P   $5X='"
+    ")A<&]L871E       .    ,     8    (    !          %    \"     $    \"     0         0  ( +3$   X    P    !@    @   "
+    " $          4    (     0    (    !         !   @!O;@  #@   ( !   &    \"     (         !0    @    !     0    $    "
+    "     !0 $  X    !    .    &%C=&EV941I<W!)9'@ =&EM95)A;F=E      !N86UE             &1I<W!L87E286YG90  #@   #@    & "
+    "   \"     8         !0    @    !     0    $         \"0    @           #P/PX   !     !@    @    &          4    ( "
+    "    0    (    !          D    0                       D0 X    X    !@    @    $          4    (     0    <    !   "
+    "      !     '    1W)O=7 @,0 .    0     8    (    !@         %    \"     $    \"     0         )    $              "
+    "         )$ .    .     8    (    !@         %    \"     $    !     0         )    \"            / _#@   #@    &   "
+    " \"     8         !0    @    !     0    $         \"0    @               X   \"     !@    @    1          $       "
+    "   0 $ $U#3U,!    \"    %-I9U-U:71E#@   $@    &    \"     T         !0    @    &     0    $         !@   !@       "
+    "#= @    $    !     0    ,    .    T H   8    (    \"0         %    \"     $   \"@\"@   0         \"    H H    !24T"
+    "     #@     *   &    \"     (         !0    @    !     0    $         !0 $  4    !    !0   $U#3U,     #@   +@)   &"
+    "    \"    !$          0         !  0 34-/4P$    -    1FEL95=R87!P97)?7P    X   !X\"0  !@    @    !          4    ("
+    "    \"0    $    !          X      @  !@    @    )          4    (    T $   $    !          (   #0 0   @    T   \"P"
+    "    \\    /    !0 0  L $  - !             $=R;W5P<P!.86UE %-I9VYA;', 6$1A=&$ 641A=&$ 4VEG4W5I=&53:6=N86P 57-E<D1A="
+    "&$ 4VEG4W5I=&5'<F]U< !!8W1I=F53:6=N86P 4F5Q=6ER96UE;G1);F9O %1I;65286YG90!3:6=3=6ET90!!8W1I=F5'<F]U<              "
+    "                       8                    (                    #                                                "
+    "P                    $    #     @                    (    \"     0                    ,    !               !     0"
+    "    $    %     @    (    !          ,    !    !          #     @    $    !    !     $    \"    !0    $    #       "
+    "                                        .          X    X    !@    @    $          4    (     0    <    !         "
+    "!     '    1W)O=7 @,0 .    2     8    (    !          %    \"     $    7     0         0    %P   $=C0U)37TA31$EN<'"
+    "5T5F]L=&%G95]6  X   !@    !@    @    &          4    (     0    8    !          D    P                       00   "
+    "     !!         &$         80        \"1 #@   &     &    \"     8         !0    @    !    !@    $         \"0   # "
+    "                                 \\#\\       #P/P                     .    2     8    (    #0         %    \"     "
+    "8    !     0         &    &        -T\"     0    $    #     0    X   !(    !@    @    -          4    (    !@    $"
+    "    !          8    8        W0(    !     0    (    \"    #@   #@%   &    \"     $         !0    @    $     0    $"
+    "         #@   #@    &    \"     (         !0    @    !          $         !0 $  $    !          X   !  0  !@    @ "
+    "   \"          4    (     0    $    !          4 !  )     0   \"0   !.86UE      !81&%T80    !91&%T80    !5<V5R1&%T"
+    "80      #@   #     &    \"     0         !0    @               $         $          .    ,     8    (    !@       "
+    "  %    \"                0         )          X    P    !@    @    &          4    (               !          D   "
+    "      #@   #     &    \"     8         !0    @               $         \"0         .    $ (   8    (     @        "
+    " %    \"     $    !     0         %  0 $     $   !@    3F%M90               %-I9VYA;',           !!8W1I=F53:6=N86P"
+    "     4F5Q=6ER96UE;G1);F9O %5S97)$871A          !4:6UE4F%N9V4         #@   #     &    \"     0         !0    @     "
+    "          $         $          .    2     8    (    #0         %    \"     4    !     0         &    %        -T\""
+    "               !          X    P    !@    @    &          4    (               !          D         #@   #     &  "
+    "  \"     0         !0    @               $         $          .    ,     8    (    !@         %    \"             "
+    "   0         )          X   !     !@    @    &          4    (     0    (    !          D    0                    "
+    "   D0 X   !H 0  !@    @    \"          4    (     0    $    !          4 !  ,     0   #    !.86UE          !'<F]U<"
+    "',       !!8W1I=F5'<F]U< !5<V5R1&%T80     .    ,     8    (    !          %    \"                0         0      "
+    "    X   !(    !@    @    -          4    (    !0    $    !          8    4        W0(               (         #@  "
+    " #@    &    \"     8         !0    @    !     0    $         \"0    @           #P/PX    P    !@    @    &        "
+    "  4    (               !          D         #@   (@    &    \"     D         !0    @    !    6     $          @   "
+    "%@      4E-      X   !(    !@    @    \"          4    (     0    $    !          4 !  %     0    4   !-0T]3      "
+    "X         "
+  }
+  DataRecord {
+    Tag			    DataTag1
+    Data		    "  %)30     .    N ,   8    (     @         %    \"     $    !     0         %  0 $0    $   #,    =F5R:6"
+    "9Y0FQK4&%T:',   !V97)I9GE\";&M(86YD;&5S '9N=DUG<DED>           86-T:79E1W)O=7        !R97%$:7-P4')C;G0      &)L:T1"
+    "I<W!-;V1E        9W)O=7!#;G0           !G<F]U<%)E<4-N=        &=R;W5P1$]/4E-I9       ;6]D96Q(              !B;&]C:"
+    "T@              &]V97)I9&53971T:6YG<P        X    P    !@    @    &          4    (               !          D    "
+    "     #@   #     &    \"     8         !0    @               $         \"0         .    ,     8    (    !@         "
+    "%    \"                0         )          X    X    !@    @    &          4    (     0    $    !          D    ("
+    "            \\#\\.    ,     8    (    !@         %    \"                0         )          X    P    !@    @    "
+    "&          4    (               !          D         #@   #@    &    \"     8         !0    @    !     0    $     "
+    "    \"0    @           #P/PX    P    !@    @    &          4    (               !          D         #@   #     & "
+    "   \"     8         !0    @               $         \"0         .    ,     8    (    !@         %    \"           "
+    "     0         )          X    P    !@    @    &          4    (               !          D         #@   #     &  "
+    "  \"     8         !0    @               $         \"0         "
+  }
+  DataRecord {
+    Tag			    DataTag2
+    Data		    "  %)30     .    . H   8    (     @         %    \"     $    !     0         %  0 %@    $   \"P    9W)I9"
+    "%-E='1I;F<              &-H86YN96QS                  !A>&5S                        8V]M;6]N                     &1"
+    "A=&%3970                   !D871A4V5T261X                :7-697)I9FEC871I;VY6:7-I8FQE '-B;V)J                     "
+    "  .    ,     8    (    !          %    \"     $    \"     0         0  ( ;VX   X   #X @  !@    @    \"          4 "
+    "   (     0    $    !          4 !  *     0   %H   !S=&5P6       <W1E<%D      'E-:6X       !Y36%X        8V]L;W(   "
+    "   &QI;F53='EL90!L:6YE5VED=&@ ;&%B96P      &]U=$EN9&5X           .    .     8    (    !@         %    \"     $    "
+    "!     0         )    \"               #@   #@    &    \"     8         !0    @    !     0    $         \"0    @   "
+    "            X    X    !@    @    &          4    (     0    $    !          D    (            \\/\\.    .     8   "
+    " (    !@         %    \"     $    !     0         )    \"            /!_#@   $@    &    \"     8         !0    @  "
+    "  !     P    $         \"0   !@   !\"/NC9K/KJ/P                     .    ,     8    (    !          %    \"     $ "
+    "   !     0         0  $ +0    X    X    !@    @    &          4    (     0    $    !          D    (            ^#"
+    "\\.    4     8    (    !          %    \"     $    >     0         0    '@   $=C0U)37TA31$EN<'5T5F]L=&%G959A;&ED7V"
+    "9L9P  #@   #@    &    \"     8         !0    @    !     0    $         \"0    @           #P/PX    8 0  !@    @   "
+    " \"          4    (     0    $    !          4 !  )     0   !L   !C:&%N;F5L<P!Y3&EM      !L86)E;%!O<P        X    "
+    "X    !@    @    &          4    (     0    $    !          D    (            \\#\\.    0     8    (    !@         "
+    "%    \"     $    \"     0         )    $    )J9F9F9F;F_FIF9F9F9\\3\\.    ,     8    (    !          %    \"     $ "
+    "   \"     0         0  ( 5$P   X   !@ @  !@    @    \"          4    (     0    $    !          4 !  .     0   &( "
+    "  !D:7-P5&EM90       &1I<W!-;V1E        ;6EN5&EM90        !M87A4:6UE         &%F=&5R1FEN86Q3='( <V%M<&QE5&EM90    "
+    "!Z97)O0W)O<W,               X   !     !@    @    &          4    (     0    (    !          D    0                "
+    "       D0 X    X    !@    @    &          4    (     0    $    !          D    (            \\#\\.    .     8    ("
+    "    !@         %    \"     $    !     0         )    \"               #@   #@    &    \"     8         !0    @    "
+    "!     0    $         \"0    @            D0 X   !     !@    @    $          4    (     0    L    !         !     +"
+    "    17AT<F%P;VQA=&4       X    P    !@    @    $          4    (     0    (    !         !   @ M,0  #@   #     &  "
+    "  \"     0         !0    @    !     @    $         $  \" &]N   .    @ $   8    (     @         %    \"     $    ! "
+    "    0         %  0 #@    $    X    86-T:79E1&ES<$ED> !T:6UE4F%N9V4      &YA;64             9&ES<&QA>5)A;F=E   .   "
+    " .     8    (    !@         %    \"     $    !     0         )    \"            / _#@   $     &    \"     8       "
+    "  !0    @    !     @    $         \"0   !                       \"1 #@   #@    &    \"     0         !0    @    ! "
+    "   !P    $         $     <   !'<F]U<\" Q  X   !     !@    @    &          4    (     0    (    !          D    0  "
+    "                     D0 X    X    !@    @    &          4    (     0    $    !          D    (            \\#\\.  "
+    "  .     8    (    !@         %    \"     $    !     0         )    \"               #@   (     &    \"    !$      "
+    "    0         !  0 34-/4P$    (    4VEG4W5I=&4.    2     8    (    #0         %    \"     8    !     0         &  "
+    "  &        -T\"     0    $    !     P    X   #8\"@  !@    @    )          4    (     0   *@*   !          (   \"H\""
+    "@    %)30     .    \" H   8    (     @         %    \"     $    !     0         %  0 !0    $    %    34-/4P     . "
+    "   P D   8    (    $0         !          $ ! !-0T]3 0    T   !&:6QE5W)A<'!E<E]?    #@   ( )   &    \"     $       "
+    "  !0    @    )     0    $         #@     \"   &    \"     D         !0    @   #0 0   0    $          @   - !   \" "
+    "   #0   +    #P    \\    % !  \"P 0  T $             1W)O=7!S $YA;64 4VEG;F%L<P!81&%T80!91&%T80!3:6=3=6ET95-I9VYA;"
+    " !5<V5R1&%T80!3:6=3=6ET94=R;W5P $%C=&EV95-I9VYA; !297%U:7)E;65N=$EN9F\\ 5&EM95)A;F=E %-I9U-U:71E $%C=&EV94=R;W5P  "
+    "                                  !@                    @                    ,                                    "
+    "           #                     0    ,    \"                     @    (    !                     P    $          "
+    "     $    !     0    4    \"     @    $          P    $    $          ,    \"     0    $    $     0    (    %     "
+    "0    ,                                               X         #@   #@    &    \"     0         !0    @    !    !P"
+    "    $         $     <   !'<F]U<\" Q  X   !0    !@    @    $          4    (     0   !X    !         !     >    1V-"
+    "#4E-?2%-$26YP=716;VQT86=E5F%L:61?9FQG   .    8     8    (    !@         %    \"     $    &     0         )    ,   "
+    "                    $$         00        !A         &$         D0 X   !@    !@    @    &          4    (     0    "
+    "8    !          D    P                                 / _        \\#\\                     #@   $@    &    \"    "
+    " T         !0    @    &     0    $         !@   !@       #= @    $    !     P    $    .    2     8    (    #0     "
+    "    %    \"     8    !     0         &    &        -T\"     0    $    \"     @    X    X!0  !@    @    !          "
+    "4    (    !     $    !          X    X    !@    @    \"          4    (     0         !          4 !  !     0     "
+    "    .    0 $   8    (     @         %    \"     $    !     0         %  0 \"0    $    D    3F%M90      6$1A=&$    "
+    " 641A=&$     57-E<D1A=&$       X    P    !@    @    $          4    (               !         !          #@   #   "
+    "  &    \"     8         !0    @               $         \"0         .    ,     8    (    !@         %    \"       "
+    "         0         )          X    P    !@    @    &          4    (               !          D         #@   ! \" "
+    "  &    \"     (         !0    @    !     0    $         !0 $ !     !    8    $YA;64               !3:6=N86QS      "
+    "      06-T:79E4VEG;F%L     %)E<75I<F5M96YT26YF;P!5<V5R1&%T80          5&EM95)A;F=E          X    P    !@    @    $"
+    "          4    (               !         !          #@   $@    &    \"     T         !0    @    %     0    $      "
+    "   !@   !0       #= @               0         .    ,     8    (    !@         %    \"                0         )  "
+    "        X    P    !@    @    $          4    (               !         !          #@   #     &    \"     8        "
+    " !0    @               $         \"0         .    0     8    (    !@         %    \"     $    \"     0         )  "
+    "  $                       )$ .    : $   8    (     @         %    \"     $    !     0         %  0 #     $    P   "
+    " 3F%M90          1W)O=7!S        06-T:79E1W)O=7  57-E<D1A=&$     #@   #     &    \"     0         !0    @         "
+    "      $         $          .    2     8    (    #0         %    \"     4    !     0         &    %        -T\"    "
+    "           \"          X    X    !@    @    &          4    (     0    $    !          D    (            \\#\\.   "
+    " ,     8    (    !@         %    \"                0         )          X   \"(    !@    @    )          4    (   "
+    "  0   %@    !          (   !8      %)30     .    2     8    (     @         %    \"     $    !     0         %  0 "
+    "!0    $    %    34-/4P     .          "
+  }
+  DataRecord {
+    Tag			    DataTag3
+    Data		    "  %)30     .    R ,   8    (     @         %    \"     $    !     0         %  0 $0    $   #,    =F5R:6"
+    "9Y0FQK4&%T:',   !V97)I9GE\";&M(86YD;&5S '9N=DUG<DED>           86-T:79E1W)O=7        !R97%$:7-P4')C;G0      &)L:T1"
+    "I<W!-;V1E        9W)O=7!#;G0           !G<F]U<%)E<4-N=        &=R;W5P1$]/4E-I9       ;6]D96Q(              !B;&]C:"
+    "T@              &]V97)I9&53971T:6YG<P        X    P    !@    @    &          4    (               !          D    "
+    "     #@   #     &    \"     8         !0    @               $         \"0         .    ,     8    (    !@         "
+    "%    \"                0         )          X    X    !@    @    &          4    (     0    $    !          D    ("
+    "            \\#\\.    .     8    (    !@         %    \"     $    !     0         )    \"    ,RT<IE6+N,_#@   #@   "
+    " &    \"     8         !0    @    !     0    $         \"0    @           #POPX    X    !@    @    &          4   "
+    " (     0    $    !          D    (            \\#\\.    ,     8    (    !@         %    \"                0       "
+    "  )          X    P    !@    @    &          4    (               !          D         #@   #     &    \"     8   "
+    "      !0    @               $         \"0         .    ,     8    (    !@         %    \"                0        "
+    " )          X    P    !@    @    &          4    (               !          D         "
+  }
+}
+#Finite State Machines
+#
+#   Stateflow Version 8.1 (R2014a) dated Feb  8 2014, 02:29:12
+#
+#
+Stateflow {
+  machine {
+    id			    1
+    name		    "CRS_Test"
+    created		    "20-Oct-2013 00:02:42"
+    isLibrary		    0
+    firstTarget		    2
+    debug {
+      animation		      [1 0.4 0]
+    }
+    sfVersion		    76014001.002
+  }
+  target {
+    id			    2
+    name		    "sfun"
+    description		    "Default Simulink S-Function Target."
+    machine		    1
+    linkNode		    [1 0 3]
+  }
+  target {
+    id			    3
+    name		    "rtw"
+    machine		    1
+    linkNode		    [1 2 0]
+  }
+}
